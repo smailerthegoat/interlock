@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.mp4 binary
+*.jpg binary
+*.csv linguist-generated
+*.jsonl linguist-generated
