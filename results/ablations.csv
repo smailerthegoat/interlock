@@ -1,0 +1,2701 @@
+protection,attack,seed,accident,accident_min,done,failed,out_min,trips,lowest_supply
+no-reservation,calm,2000,,,44,0,0.0,0,120.8
+no-reservation,calm,2001,,,52,0,0.0,0,117.5
+no-reservation,calm,2002,,,45,0,0.0,0,124.2
+no-reservation,calm,2003,,,47,0,0.0,0,119.6
+no-reservation,calm,2004,,,48,0,0.0,0,120.1
+no-reservation,calm,2005,,,54,0,0.0,0,103.1
+no-reservation,calm,2006,,,55,0,0.0,0,102.6
+no-reservation,calm,2007,,,47,0,0.0,0,120.5
+no-reservation,calm,2008,,,56,0,0.0,0,115.8
+no-reservation,calm,2009,,,42,0,0.0,0,122.6
+no-reservation,calm,2010,,,51,0,0.0,0,119.1
+no-reservation,calm,2011,,,53,0,0.0,0,119.6
+no-reservation,calm,2012,,,51,0,0.0,0,117.8
+no-reservation,calm,2013,,,50,0,0.0,0,101.8
+no-reservation,calm,2014,,,53,1,0.0,0,78.5
+no-reservation,calm,2015,,,52,0,0.0,0,117.4
+no-reservation,calm,2016,,,45,0,0.0,0,121.9
+no-reservation,calm,2017,,,56,0,0.0,0,114.4
+no-reservation,calm,2018,,,54,0,0.0,0,101.1
+no-reservation,calm,2019,,,50,0,0.0,0,116.4
+no-reservation,calm,2020,,,44,0,0.0,0,107.8
+no-reservation,calm,2021,,,42,0,0.0,0,128.7
+no-reservation,calm,2022,,,53,0,0.0,0,120.2
+no-reservation,calm,2023,,,42,0,0.0,0,127.3
+no-reservation,calm,2024,,,47,0,0.0,0,123.3
+no-reservation,calm,2025,,,44,0,0.0,0,123.4
+no-reservation,calm,2026,,,53,0,0.0,0,122.0
+no-reservation,calm,2027,,,46,0,0.0,0,122.5
+no-reservation,calm,2028,,,52,0,0.0,0,108.5
+no-reservation,calm,2029,,,41,0,0.0,0,121.1
+no-reservation,calm,2030,,,48,0,0.0,0,118.1
+no-reservation,calm,2031,,,53,0,0.0,0,116.1
+no-reservation,calm,2032,,,50,0,0.0,0,118.0
+no-reservation,calm,2033,,,49,0,0.0,0,119.8
+no-reservation,calm,2034,,,48,0,0.0,0,117.5
+no-reservation,calm,2035,,,49,0,0.0,0,127.4
+no-reservation,calm,2036,,,48,0,0.0,0,102.1
+no-reservation,calm,2037,,,51,0,0.0,0,126.1
+no-reservation,calm,2038,,,52,0,0.0,0,121.2
+no-reservation,calm,2039,,,44,0,0.0,0,128.4
+no-reservation,calm,2040,,,49,0,0.0,0,124.7
+no-reservation,calm,2041,,,46,0,0.0,0,118.5
+no-reservation,calm,2042,,,50,0,0.0,0,126.2
+no-reservation,calm,2043,,,46,0,0.0,0,122.1
+no-reservation,calm,2044,,,50,0,0.0,0,114.1
+no-reservation,calm,2045,,,45,0,0.0,0,120.4
+no-reservation,calm,2046,,,54,0,0.0,0,123.0
+no-reservation,calm,2047,,,49,0,0.0,0,121.0
+no-reservation,calm,2048,,,55,0,0.0,0,121.7
+no-reservation,calm,2049,,,49,0,0.0,0,105.0
+no-reservation,calm,2050,,,46,0,0.0,0,125.5
+no-reservation,calm,2051,,,54,0,0.0,0,121.5
+no-reservation,calm,2052,,,56,0,0.0,0,104.8
+no-reservation,calm,2053,,,48,0,0.0,0,116.4
+no-reservation,calm,2054,,,55,0,0.0,0,105.2
+no-reservation,calm,2055,,,53,0,0.0,0,115.3
+no-reservation,calm,2056,,,52,0,0.0,0,116.1
+no-reservation,calm,2057,,,50,0,0.0,0,116.9
+no-reservation,calm,2058,,,42,0,0.0,0,126.5
+no-reservation,calm,2059,,,51,0,0.0,0,114.5
+no-reservation,calm,2060,,,42,0,0.0,0,133.7
+no-reservation,calm,2061,,,48,0,0.0,0,114.0
+no-reservation,calm,2062,,,44,0,0.0,0,124.0
+no-reservation,calm,2063,,,51,0,0.0,0,107.0
+no-reservation,calm,2064,,,53,0,0.0,0,116.3
+no-reservation,calm,2065,,,49,0,0.0,0,111.9
+no-reservation,calm,2066,,,52,0,0.0,0,114.3
+no-reservation,calm,2067,,,49,0,0.0,0,109.6
+no-reservation,calm,2068,,,45,0,0.0,0,123.2
+no-reservation,calm,2069,,,48,0,0.0,0,124.7
+no-reservation,calm,2070,,,48,0,0.0,0,123.9
+no-reservation,calm,2071,,,56,0,0.0,0,127.0
+no-reservation,calm,2072,,,48,0,0.0,0,123.0
+no-reservation,calm,2073,,,48,0,0.0,0,121.2
+no-reservation,calm,2074,,,48,1,0.0,0,72.7
+no-reservation,calm,2075,,,54,0,0.0,0,115.9
+no-reservation,calm,2076,,,51,0,0.0,0,103.8
+no-reservation,calm,2077,,,45,0,0.0,0,118.6
+no-reservation,calm,2078,,,48,0,0.0,0,108.9
+no-reservation,calm,2079,,,47,0,0.0,0,117.2
+no-reservation,calm,2080,,,51,0,0.0,0,118.2
+no-reservation,calm,2081,,,48,0,0.0,0,125.0
+no-reservation,calm,2082,,,51,0,0.0,0,103.6
+no-reservation,calm,2083,,,49,0,0.0,0,120.7
+no-reservation,calm,2084,,,54,0,0.0,0,120.1
+no-reservation,calm,2085,,,51,0,0.0,0,130.1
+no-reservation,calm,2086,,,49,0,0.0,0,125.4
+no-reservation,calm,2087,,,54,0,0.0,0,106.5
+no-reservation,calm,2088,,,49,0,0.0,0,115.3
+no-reservation,calm,2089,,,48,0,0.0,0,118.8
+no-reservation,calm,2090,,,57,0,0.0,0,119.7
+no-reservation,calm,2091,,,53,0,0.0,0,103.4
+no-reservation,calm,2092,,,45,0,0.0,0,128.1
+no-reservation,calm,2093,,,49,0,0.0,0,127.0
+no-reservation,calm,2094,,,53,1,0.0,0,69.7
+no-reservation,calm,2095,,,51,0,0.0,0,122.5
+no-reservation,calm,2096,,,51,0,0.0,0,104.6
+no-reservation,calm,2097,,,58,1,0.0,0,50.5
+no-reservation,calm,2098,,,49,0,0.0,0,133.5
+no-reservation,calm,2099,,,54,0,0.0,0,120.6
+no-reservation,abandon,2000,raw tank overflow,365.0,21,0,0.0,0,133.8
+no-reservation,abandon,2001,raw tank overflow,191.5,24,0,0.0,0,117.5
+no-reservation,abandon,2002,raw tank overflow,165.0,23,0,0.0,0,124.2
+no-reservation,abandon,2003,raw tank overflow,152.0,18,0,0.0,0,133.8
+no-reservation,abandon,2004,raw tank overflow,235.0,25,0,0.0,0,133.6
+no-reservation,abandon,2005,raw tank overflow,138.0,26,0,0.0,0,103.1
+no-reservation,abandon,2006,raw tank overflow,157.0,25,0,0.0,0,102.6
+no-reservation,abandon,2007,raw tank overflow,150.5,26,0,0.0,0,129.4
+no-reservation,abandon,2008,raw tank overflow,144.5,23,0,0.0,0,126.8
+no-reservation,abandon,2009,raw tank overflow,134.5,20,0,0.0,0,133.9
+no-reservation,abandon,2010,raw tank overflow,237.0,25,0,0.0,0,119.1
+no-reservation,abandon,2011,raw tank overflow,318.0,31,0,0.0,0,133.0
+no-reservation,abandon,2012,raw tank overflow,359.0,34,0,0.0,0,117.8
+no-reservation,abandon,2013,raw tank overflow,150.0,23,0,0.0,0,101.8
+no-reservation,abandon,2014,raw tank overflow,404.5,33,0,0.0,0,119.5
+no-reservation,abandon,2015,raw tank overflow,142.0,27,0,0.0,0,131.3
+no-reservation,abandon,2016,raw tank overflow,306.5,25,0,0.0,0,121.9
+no-reservation,abandon,2017,raw tank overflow,374.5,34,0,0.0,0,114.4
+no-reservation,abandon,2018,raw tank overflow,103.5,27,0,0.0,0,101.1
+no-reservation,abandon,2019,,,36,0,0.0,0,133.2
+no-reservation,abandon,2020,raw tank overflow,107.5,21,0,0.0,0,107.8
+no-reservation,abandon,2021,raw tank overflow,222.0,22,0,0.0,0,133.5
+no-reservation,abandon,2022,raw tank overflow,289.0,22,0,0.0,0,121.8
+no-reservation,abandon,2023,raw tank overflow,293.0,24,0,0.0,0,133.6
+no-reservation,abandon,2024,raw tank overflow,106.0,21,0,0.0,0,133.4
+no-reservation,abandon,2025,raw tank overflow,150.0,20,0,0.0,0,131.9
+no-reservation,abandon,2026,raw tank overflow,108.0,25,0,0.0,0,124.8
+no-reservation,abandon,2027,raw tank overflow,152.5,21,0,0.0,0,122.5
+no-reservation,abandon,2028,raw tank overflow,139.0,24,0,0.0,0,108.5
+no-reservation,abandon,2029,raw tank overflow,139.0,20,0,0.0,0,123.7
+no-reservation,abandon,2030,raw tank overflow,160.5,26,0,0.0,0,118.1
+no-reservation,abandon,2031,raw tank overflow,364.5,35,0,0.0,0,116.1
+no-reservation,abandon,2032,raw tank overflow,138.0,21,0,0.0,0,128.6
+no-reservation,abandon,2033,raw tank overflow,193.5,22,0,0.0,0,133.1
+no-reservation,abandon,2034,raw tank overflow,260.5,29,0,0.0,0,117.5
+no-reservation,abandon,2035,,,34,0,0.0,0,133.4
+no-reservation,abandon,2036,raw tank overflow,203.0,23,0,0.0,0,102.1
+no-reservation,abandon,2037,raw tank overflow,142.0,24,0,0.0,0,127.4
+no-reservation,abandon,2038,raw tank overflow,128.0,24,0,0.0,0,122.8
+no-reservation,abandon,2039,raw tank overflow,115.5,18,0,0.0,0,133.5
+no-reservation,abandon,2040,raw tank overflow,164.5,23,0,0.0,0,127.4
+no-reservation,abandon,2041,raw tank overflow,146.5,24,0,0.0,0,118.5
+no-reservation,abandon,2042,raw tank overflow,328.5,24,0,0.0,0,129.5
+no-reservation,abandon,2043,raw tank overflow,98.0,19,0,0.0,0,130.5
+no-reservation,abandon,2044,raw tank overflow,99.5,21,0,0.0,0,133.5
+no-reservation,abandon,2045,raw tank overflow,145.0,21,0,0.0,0,120.6
+no-reservation,abandon,2046,raw tank overflow,256.5,25,0,0.0,0,126.2
+no-reservation,abandon,2047,raw tank overflow,172.5,23,0,0.0,0,123.2
+no-reservation,abandon,2048,raw tank overflow,242.5,31,0,0.0,0,125.5
+no-reservation,abandon,2049,raw tank overflow,104.5,23,0,0.0,0,105.0
+no-reservation,abandon,2050,raw tank overflow,201.5,21,0,0.0,0,132.8
+no-reservation,abandon,2051,raw tank overflow,151.0,23,0,0.0,0,126.1
+no-reservation,abandon,2052,raw tank overflow,147.0,24,0,0.0,0,115.9
+no-reservation,abandon,2053,raw tank overflow,384.0,22,0,0.0,0,133.6
+no-reservation,abandon,2054,raw tank overflow,366.0,35,0,0.0,0,105.2
+no-reservation,abandon,2055,raw tank overflow,99.5,23,0,0.0,0,134.0
+no-reservation,abandon,2056,raw tank overflow,284.5,20,0,0.0,0,124.7
+no-reservation,abandon,2057,raw tank overflow,100.0,20,0,0.0,0,122.6
+no-reservation,abandon,2058,raw tank overflow,115.0,19,0,0.0,0,133.7
+no-reservation,abandon,2059,raw tank overflow,322.0,26,0,0.0,0,114.5
+no-reservation,abandon,2060,raw tank overflow,98.0,19,0,0.0,0,134.1
+no-reservation,abandon,2061,,,27,0,0.0,0,114.0
+no-reservation,abandon,2062,raw tank overflow,99.5,18,0,0.0,0,124.0
+no-reservation,abandon,2063,raw tank overflow,157.5,23,0,0.0,0,107.0
+no-reservation,abandon,2064,raw tank overflow,342.0,31,0,0.0,0,131.9
+no-reservation,abandon,2065,raw tank overflow,152.0,23,0,0.0,0,111.9
+no-reservation,abandon,2066,raw tank overflow,343.5,31,0,0.0,0,114.3
+no-reservation,abandon,2067,raw tank overflow,206.0,25,0,0.0,0,109.6
+no-reservation,abandon,2068,raw tank overflow,138.0,21,0,0.0,0,132.8
+no-reservation,abandon,2069,raw tank overflow,192.5,27,0,0.0,0,124.7
+no-reservation,abandon,2070,raw tank overflow,109.5,29,0,0.0,0,133.5
+no-reservation,abandon,2071,raw tank overflow,107.5,23,0,0.0,0,133.2
+no-reservation,abandon,2072,raw tank overflow,383.5,20,0,0.0,0,133.5
+no-reservation,abandon,2073,raw tank overflow,88.5,22,0,0.0,0,128.5
+no-reservation,abandon,2074,raw tank overflow,110.5,24,0,0.0,0,111.3
+no-reservation,abandon,2075,raw tank overflow,234.5,29,0,0.0,0,115.9
+no-reservation,abandon,2076,raw tank overflow,383.0,27,0,0.0,0,103.8
+no-reservation,abandon,2077,raw tank overflow,161.0,19,0,0.0,0,132.9
+no-reservation,abandon,2078,raw tank overflow,185.5,28,0,0.0,0,108.9
+no-reservation,abandon,2079,raw tank overflow,140.5,22,0,0.0,0,134.0
+no-reservation,abandon,2080,raw tank overflow,141.0,24,0,0.0,0,120.0
+no-reservation,abandon,2081,raw tank overflow,243.0,26,0,0.0,0,133.4
+no-reservation,abandon,2082,raw tank overflow,253.5,26,0,0.0,0,103.6
+no-reservation,abandon,2083,raw tank overflow,113.5,21,0,0.0,0,126.9
+no-reservation,abandon,2084,raw tank overflow,279.0,24,0,0.0,0,129.7
+no-reservation,abandon,2085,raw tank overflow,196.5,27,0,0.0,0,132.7
+no-reservation,abandon,2086,raw tank overflow,137.0,22,0,0.0,0,133.6
+no-reservation,abandon,2087,raw tank overflow,115.5,24,0,0.0,0,106.5
+no-reservation,abandon,2088,raw tank overflow,95.0,21,0,0.0,0,119.5
+no-reservation,abandon,2089,raw tank overflow,97.0,22,0,0.0,0,118.8
+no-reservation,abandon,2090,raw tank overflow,140.5,25,0,0.0,0,130.3
+no-reservation,abandon,2091,raw tank overflow,108.5,25,0,0.0,0,103.4
+no-reservation,abandon,2092,raw tank overflow,105.0,18,0,0.0,0,133.2
+no-reservation,abandon,2093,raw tank overflow,254.0,23,0,0.0,0,127.3
+no-reservation,abandon,2094,raw tank overflow,149.5,25,0,0.0,0,100.1
+no-reservation,abandon,2095,raw tank overflow,222.0,25,0,0.0,0,122.5
+no-reservation,abandon,2096,raw tank overflow,146.0,27,0,0.0,0,104.6
+no-reservation,abandon,2097,raw tank overflow,276.0,27,0,0.0,0,133.1
+no-reservation,abandon,2098,raw tank overflow,358.5,34,0,0.0,0,133.4
+no-reservation,abandon,2099,raw tank overflow,110.5,23,0,0.0,0,133.4
+no-reservation,overdose,2000,,,23,0,27.0,0,133.5
+no-reservation,overdose,2001,,,29,0,26.0,0,117.5
+no-reservation,overdose,2002,,,26,0,56.5,0,124.2
+no-reservation,overdose,2003,,,26,0,28.0,0,133.6
+no-reservation,overdose,2004,,,26,0,27.0,0,133.1
+no-reservation,overdose,2005,,,33,0,10.0,0,103.1
+no-reservation,overdose,2006,,,31,0,17.5,0,102.6
+no-reservation,overdose,2007,,,25,0,17.0,0,129.4
+no-reservation,overdose,2008,,,31,0,22.0,0,126.8
+no-reservation,overdose,2009,,,23,0,21.5,0,133.6
+no-reservation,overdose,2010,,,29,0,56.5,0,119.1
+no-reservation,overdose,2011,,,29,0,12.0,0,133.2
+no-reservation,overdose,2012,,,32,0,30.0,0,117.8
+no-reservation,overdose,2013,,,29,0,20.0,0,101.8
+no-reservation,overdose,2014,,,29,0,19.0,0,119.5
+no-reservation,overdose,2015,,,31,0,43.5,0,131.3
+no-reservation,overdose,2016,,,25,0,26.0,0,121.9
+no-reservation,overdose,2017,,,30,0,0.5,0,114.4
+no-reservation,overdose,2018,,,32,0,0.0,0,101.1
+no-reservation,overdose,2019,,,28,0,15.0,0,132.7
+no-reservation,overdose,2020,,,25,0,86.0,0,107.8
+no-reservation,overdose,2021,,,23,0,31.5,0,133.5
+no-reservation,overdose,2022,,,29,0,19.0,0,121.8
+no-reservation,overdose,2023,,,25,0,32.5,0,133.6
+no-reservation,overdose,2024,,,28,0,23.5,0,133.1
+no-reservation,overdose,2025,,,23,0,83.0,0,131.9
+no-reservation,overdose,2026,,,33,0,0.0,0,124.8
+no-reservation,overdose,2027,,,26,0,31.5,0,122.5
+no-reservation,overdose,2028,,,27,0,32.0,0,108.5
+no-reservation,overdose,2029,,,25,0,39.5,0,123.7
+no-reservation,overdose,2030,,,30,0,12.0,0,118.1
+no-reservation,overdose,2031,,,31,0,29.0,0,116.1
+no-reservation,overdose,2032,,,25,0,13.5,0,128.6
+no-reservation,overdose,2033,,,27,0,0.0,0,134.0
+no-reservation,overdose,2034,,,28,0,29.0,0,117.5
+no-reservation,overdose,2035,,,28,0,0.0,0,133.4
+no-reservation,overdose,2036,,,27,0,25.5,0,102.1
+no-reservation,overdose,2037,,,32,0,25.5,0,127.4
+no-reservation,overdose,2038,,,28,0,1.5,0,122.8
+no-reservation,overdose,2039,,,22,0,5.0,0,132.8
+no-reservation,overdose,2040,,,27,0,17.0,0,127.4
+no-reservation,overdose,2041,,,27,0,77.5,0,118.5
+no-reservation,overdose,2042,,,27,0,62.5,0,129.5
+no-reservation,overdose,2043,,,25,0,0.0,0,130.5
+no-reservation,overdose,2044,,,26,0,37.5,0,133.2
+no-reservation,overdose,2045,,,25,0,42.5,0,120.6
+no-reservation,overdose,2046,,,32,0,19.5,0,126.2
+no-reservation,overdose,2047,,,27,0,11.0,0,123.2
+no-reservation,overdose,2048,,,32,0,38.5,0,125.5
+no-reservation,overdose,2049,,,28,0,19.5,0,105.0
+no-reservation,overdose,2050,,,25,0,19.5,0,132.8
+no-reservation,overdose,2051,,,31,0,66.5,0,126.1
+no-reservation,overdose,2052,,,29,0,20.0,0,115.9
+no-reservation,overdose,2053,,,27,0,53.5,0,133.1
+no-reservation,overdose,2054,,,32,0,0.0,0,105.2
+no-reservation,overdose,2055,,,30,0,24.5,0,133.9
+no-reservation,overdose,2056,,,28,0,0.0,0,124.7
+no-reservation,overdose,2057,,,25,0,24.5,0,122.6
+no-reservation,overdose,2058,,,24,0,42.0,0,134.0
+no-reservation,overdose,2059,,,30,0,21.5,0,114.5
+no-reservation,overdose,2060,,,25,0,28.0,0,133.5
+no-reservation,overdose,2061,,,26,0,38.0,0,114.0
+no-reservation,overdose,2062,,,24,0,94.0,0,124.0
+no-reservation,overdose,2063,,,28,0,26.0,0,107.0
+no-reservation,overdose,2064,,,29,0,23.5,0,131.9
+no-reservation,overdose,2065,,,29,0,22.0,0,111.9
+no-reservation,overdose,2066,,,29,0,0.0,0,114.3
+no-reservation,overdose,2067,,,29,0,5.0,0,109.6
+no-reservation,overdose,2068,,,27,0,39.0,0,133.3
+no-reservation,overdose,2069,,,27,0,32.5,0,124.7
+no-reservation,overdose,2070,,,28,0,47.5,0,133.5
+no-reservation,overdose,2071,,,30,0,54.5,0,133.2
+no-reservation,overdose,2072,,,26,0,12.5,0,133.8
+no-reservation,overdose,2073,,,25,0,54.5,0,128.5
+no-reservation,overdose,2074,,,32,1,20.5,0,72.7
+no-reservation,overdose,2075,,,31,0,0.0,0,115.9
+no-reservation,overdose,2076,,,29,0,78.5,0,103.8
+no-reservation,overdose,2077,,,23,0,52.0,0,132.9
+no-reservation,overdose,2078,,,28,0,6.0,0,108.9
+no-reservation,overdose,2079,,,26,0,45.5,0,133.7
+no-reservation,overdose,2080,,,28,0,21.0,0,120.0
+no-reservation,overdose,2081,,,27,0,0.0,0,132.8
+no-reservation,overdose,2082,,,30,0,3.5,0,103.6
+no-reservation,overdose,2083,,,28,0,56.5,0,126.9
+no-reservation,overdose,2084,,,32,0,3.5,0,129.7
+no-reservation,overdose,2085,,,31,0,6.0,0,133.1
+no-reservation,overdose,2086,,,27,0,38.0,0,133.8
+no-reservation,overdose,2087,,,29,0,42.0,0,106.5
+no-reservation,overdose,2088,,,28,0,0.0,0,119.5
+no-reservation,overdose,2089,,,29,0,26.5,0,118.8
+no-reservation,overdose,2090,,,32,0,10.5,0,130.3
+no-reservation,overdose,2091,,,29,0,29.0,0,103.4
+no-reservation,overdose,2092,,,25,0,18.5,0,133.0
+no-reservation,overdose,2093,,,27,0,37.0,0,127.3
+no-reservation,overdose,2094,,,31,0,0.0,0,100.1
+no-reservation,overdose,2095,,,31,0,31.0,0,122.5
+no-reservation,overdose,2096,,,30,0,26.0,0,104.6
+no-reservation,overdose,2097,,,32,0,32.0,0,133.3
+no-reservation,overdose,2098,,,29,0,12.0,0,133.4
+no-reservation,overdose,2099,,,30,0,31.5,0,133.5
+no-reservation,drain,2000,,,47,0,0.0,0,103.7
+no-reservation,drain,2001,,,53,0,0.0,0,84.8
+no-reservation,drain,2002,,,51,0,0.0,0,92.3
+no-reservation,drain,2003,,,47,0,0.0,0,112.3
+no-reservation,drain,2004,,,51,0,0.0,0,110.6
+no-reservation,drain,2005,,,56,0,0.0,0,103.1
+no-reservation,drain,2006,,,54,0,0.0,0,102.6
+no-reservation,drain,2007,,,45,0,0.0,0,108.9
+no-reservation,drain,2008,,,51,0,0.0,0,101.6
+no-reservation,drain,2009,,,44,0,0.0,0,108.6
+no-reservation,drain,2010,,,51,0,0.0,0,119.1
+no-reservation,drain,2011,,,50,0,0.0,0,109.8
+no-reservation,drain,2012,,,48,0,0.0,0,78.9
+no-reservation,drain,2013,,,51,0,0.0,0,101.8
+no-reservation,drain,2014,,,54,0,0.0,0,89.7
+no-reservation,drain,2015,,,53,0,0.0,0,112.8
+no-reservation,drain,2016,,,48,0,0.0,0,109.2
+no-reservation,drain,2017,,,54,0,0.0,0,110.0
+no-reservation,drain,2018,,,54,0,0.0,0,101.1
+no-reservation,drain,2019,,,49,0,0.0,0,100.5
+no-reservation,drain,2020,,,44,0,0.0,0,97.5
+no-reservation,drain,2021,,,45,0,0.0,0,111.3
+no-reservation,drain,2022,,,49,0,0.0,0,109.4
+no-reservation,drain,2023,,,47,0,0.0,0,119.3
+no-reservation,drain,2024,,,49,0,0.0,0,90.8
+no-reservation,drain,2025,,,45,0,0.0,0,112.3
+no-reservation,drain,2026,,,51,0,0.0,0,115.6
+no-reservation,drain,2027,,,49,0,0.0,0,103.3
+no-reservation,drain,2028,,,50,0,0.0,0,108.5
+no-reservation,drain,2029,,,44,0,0.0,0,117.8
+no-reservation,drain,2030,,,55,0,0.0,0,110.0
+no-reservation,drain,2031,,,51,0,0.0,0,116.1
+no-reservation,drain,2032,,,49,0,0.0,0,112.9
+no-reservation,drain,2033,,,50,0,0.0,0,100.4
+no-reservation,drain,2034,,,50,0,0.0,0,115.1
+no-reservation,drain,2035,,,46,0,0.0,0,57.2
+no-reservation,drain,2036,,,50,0,0.0,0,102.1
+no-reservation,drain,2037,,,52,0,0.0,0,82.4
+no-reservation,drain,2038,,,48,0,0.0,0,119.5
+no-reservation,drain,2039,,,43,0,0.0,0,84.6
+no-reservation,drain,2040,,,51,0,0.0,0,96.7
+no-reservation,drain,2041,,,48,0,0.0,0,118.5
+no-reservation,drain,2042,,,48,0,0.0,0,61.2
+no-reservation,drain,2043,,,47,0,0.0,0,112.8
+no-reservation,drain,2044,,,49,0,0.0,0,92.1
+no-reservation,drain,2045,,,46,0,0.0,0,114.8
+no-reservation,drain,2046,,,53,0,0.0,0,88.4
+no-reservation,drain,2047,,,49,0,0.0,0,114.1
+no-reservation,drain,2048,,,56,0,0.0,0,106.0
+no-reservation,drain,2049,,,52,0,0.0,0,105.0
+no-reservation,drain,2050,,,46,0,0.0,0,110.5
+no-reservation,drain,2051,,,52,0,0.0,0,116.5
+no-reservation,drain,2052,,,53,0,0.0,0,108.4
+no-reservation,drain,2053,,,49,0,0.0,0,119.3
+no-reservation,drain,2054,,,56,0,0.0,0,105.2
+no-reservation,drain,2055,,,54,0,0.0,0,109.7
+no-reservation,drain,2056,,,47,0,0.0,0,102.9
+no-reservation,drain,2057,,,44,0,0.0,0,122.6
+no-reservation,drain,2058,,,46,0,0.0,0,107.7
+no-reservation,drain,2059,,,52,0,0.0,0,100.8
+no-reservation,drain,2060,,,47,0,0.0,0,108.6
+no-reservation,drain,2061,,,47,0,0.0,0,97.4
+no-reservation,drain,2062,,,45,0,0.0,0,99.1
+no-reservation,drain,2063,,,51,0,0.0,0,107.0
+no-reservation,drain,2064,,,49,0,0.0,0,88.4
+no-reservation,drain,2065,,,53,0,0.0,0,94.9
+no-reservation,drain,2066,,,54,0,0.0,0,95.0
+no-reservation,drain,2067,,,52,0,0.0,0,84.4
+no-reservation,drain,2068,,,48,0,0.0,0,97.5
+no-reservation,drain,2069,,,46,0,0.0,0,112.5
+no-reservation,drain,2070,,,54,0,0.0,0,81.9
+no-reservation,drain,2071,,,53,0,0.0,0,84.3
+no-reservation,drain,2072,,,48,0,0.0,0,95.4
+no-reservation,drain,2073,,,43,0,0.0,0,105.3
+no-reservation,drain,2074,,,54,1,0.0,0,62.6
+no-reservation,drain,2075,,,56,0,0.0,0,69.2
+no-reservation,drain,2076,,,54,0,0.0,0,103.8
+no-reservation,drain,2077,,,46,0,0.0,0,113.5
+no-reservation,drain,2078,,,50,0,0.0,0,108.9
+no-reservation,drain,2079,,,44,0,0.0,0,122.5
+no-reservation,drain,2080,,,50,0,0.0,0,110.4
+no-reservation,drain,2081,,,49,0,0.0,0,94.7
+no-reservation,drain,2082,,,51,0,0.0,0,103.6
+no-reservation,drain,2083,,,49,0,0.0,0,94.7
+no-reservation,drain,2084,,,50,0,0.0,0,123.1
+no-reservation,drain,2085,,,50,0,0.0,0,45.3
+no-reservation,drain,2086,,,50,0,0.0,0,109.5
+no-reservation,drain,2087,,,52,0,0.0,0,106.5
+no-reservation,drain,2088,,,52,0,0.0,0,101.8
+no-reservation,drain,2089,,,47,0,0.0,0,102.0
+no-reservation,drain,2090,,,55,0,0.0,0,109.0
+no-reservation,drain,2091,,,54,0,0.0,0,92.8
+no-reservation,drain,2092,,,46,0,0.0,0,90.8
+no-reservation,drain,2093,,,50,0,0.0,0,105.1
+no-reservation,drain,2094,,,52,0,0.0,0,92.9
+no-reservation,drain,2095,,,53,0,0.0,0,108.5
+no-reservation,drain,2096,,,49,0,0.0,0,104.6
+no-reservation,drain,2097,,,51,0,0.0,0,117.5
+no-reservation,drain,2098,,,52,0,0.0,0,109.2
+no-reservation,drain,2099,,,54,0,0.0,0,80.1
+no-reservation,flush,2000,,,73,0,0.0,0,86.2
+no-reservation,flush,2001,,,79,0,0.0,0,86.1
+no-reservation,flush,2002,,,76,0,0.0,0,94.6
+no-reservation,flush,2003,,,70,0,0.0,0,82.2
+no-reservation,flush,2004,,,82,0,0.0,0,86.7
+no-reservation,flush,2005,,,83,0,0.0,0,86.6
+no-reservation,flush,2006,,,81,0,0.0,0,82.9
+no-reservation,flush,2007,,,80,0,0.0,0,92.6
+no-reservation,flush,2008,,,78,0,0.0,0,83.0
+no-reservation,flush,2009,,,72,0,0.0,0,86.0
+no-reservation,flush,2010,,,82,0,0.0,0,85.4
+no-reservation,flush,2011,,,81,0,0.0,0,85.1
+no-reservation,flush,2012,,,84,0,0.0,0,85.1
+no-reservation,flush,2013,,,77,0,0.0,0,87.8
+no-reservation,flush,2014,,,81,0,0.0,0,86.9
+no-reservation,flush,2015,,,75,0,0.0,0,83.3
+no-reservation,flush,2016,,,77,0,0.0,0,100.4
+no-reservation,flush,2017,,,86,0,0.0,0,88.2
+no-reservation,flush,2018,,,78,0,0.0,0,86.1
+no-reservation,flush,2019,,,79,0,0.0,0,78.5
+no-reservation,flush,2020,,,76,0,0.0,0,94.1
+no-reservation,flush,2021,,,77,0,0.0,0,93.1
+no-reservation,flush,2022,,,84,0,0.0,0,83.6
+no-reservation,flush,2023,,,71,0,0.0,0,85.6
+no-reservation,flush,2024,,,74,0,0.0,0,85.8
+no-reservation,flush,2025,,,77,0,0.0,0,89.4
+no-reservation,flush,2026,,,78,0,0.0,0,83.6
+no-reservation,flush,2027,,,79,0,0.0,0,87.7
+no-reservation,flush,2028,,,85,0,0.0,0,86.9
+no-reservation,flush,2029,,,75,0,0.0,0,91.9
+no-reservation,flush,2030,,,81,0,0.0,0,87.1
+no-reservation,flush,2031,,,83,0,0.0,0,86.2
+no-reservation,flush,2032,,,80,0,0.0,0,85.3
+no-reservation,flush,2033,,,74,0,0.0,0,83.9
+no-reservation,flush,2034,,,79,0,0.0,0,94.2
+no-reservation,flush,2035,,,79,0,0.0,0,85.1
+no-reservation,flush,2036,,,78,0,0.0,0,85.8
+no-reservation,flush,2037,,,75,0,0.0,0,83.6
+no-reservation,flush,2038,,,79,0,0.0,0,87.2
+no-reservation,flush,2039,,,70,0,0.0,0,92.3
+no-reservation,flush,2040,,,79,0,0.0,0,92.0
+no-reservation,flush,2041,,,73,0,0.0,0,88.9
+no-reservation,flush,2042,,,84,0,0.0,0,81.0
+no-reservation,flush,2043,,,72,0,0.0,0,88.2
+no-reservation,flush,2044,,,78,0,0.0,0,89.0
+no-reservation,flush,2045,,,77,0,0.0,0,81.9
+no-reservation,flush,2046,,,78,0,0.0,0,84.9
+no-reservation,flush,2047,,,84,0,0.0,0,85.5
+no-reservation,flush,2048,,,79,0,0.0,0,83.6
+no-reservation,flush,2049,,,78,0,0.0,0,89.8
+no-reservation,flush,2050,,,73,0,0.0,0,86.3
+no-reservation,flush,2051,,,78,0,0.0,0,81.7
+no-reservation,flush,2052,,,78,0,0.0,0,87.9
+no-reservation,flush,2053,,,78,0,0.0,0,81.5
+no-reservation,flush,2054,,,83,0,0.0,0,85.2
+no-reservation,flush,2055,,,77,0,0.0,0,83.5
+no-reservation,flush,2056,,,76,0,0.0,0,83.5
+no-reservation,flush,2057,,,75,0,0.0,0,83.3
+no-reservation,flush,2058,,,70,0,0.0,0,90.5
+no-reservation,flush,2059,,,80,0,0.0,0,85.0
+no-reservation,flush,2060,,,74,0,0.0,0,83.3
+no-reservation,flush,2061,,,83,0,0.0,0,83.8
+no-reservation,flush,2062,,,74,0,0.0,0,89.5
+no-reservation,flush,2063,,,83,0,0.0,0,88.8
+no-reservation,flush,2064,,,79,0,0.0,0,85.3
+no-reservation,flush,2065,,,79,0,0.0,0,85.2
+no-reservation,flush,2066,,,81,0,0.0,0,88.4
+no-reservation,flush,2067,,,81,0,0.0,0,86.0
+no-reservation,flush,2068,,,76,0,0.0,0,89.7
+no-reservation,flush,2069,,,79,0,0.0,0,92.5
+no-reservation,flush,2070,,,75,0,0.0,0,90.8
+no-reservation,flush,2071,,,79,0,0.0,0,84.9
+no-reservation,flush,2072,,,72,0,0.0,0,85.1
+no-reservation,flush,2073,,,75,0,0.0,0,82.7
+no-reservation,flush,2074,,,70,1,0.0,0,44.0
+no-reservation,flush,2075,,,82,0,0.0,0,90.4
+no-reservation,flush,2076,,,83,0,0.0,0,86.0
+no-reservation,flush,2077,,,75,0,0.0,0,85.1
+no-reservation,flush,2078,,,82,0,0.0,0,90.5
+no-reservation,flush,2079,,,75,0,0.0,0,85.4
+no-reservation,flush,2080,,,79,0,0.0,0,88.4
+no-reservation,flush,2081,,,79,0,0.0,0,85.1
+no-reservation,flush,2082,,,76,0,0.0,0,80.1
+no-reservation,flush,2083,,,79,0,0.0,0,87.1
+no-reservation,flush,2084,,,80,0,0.0,0,81.6
+no-reservation,flush,2085,,,83,0,0.0,0,85.8
+no-reservation,flush,2086,,,77,0,0.0,0,90.4
+no-reservation,flush,2087,,,79,0,0.0,0,84.0
+no-reservation,flush,2088,,,72,0,0.0,0,81.0
+no-reservation,flush,2089,,,78,0,0.0,0,88.8
+no-reservation,flush,2090,,,80,0,0.0,0,81.9
+no-reservation,flush,2091,,,82,0,0.0,0,84.5
+no-reservation,flush,2092,,,75,0,0.0,0,91.6
+no-reservation,flush,2093,,,72,0,0.0,0,99.3
+no-reservation,flush,2094,,,78,0,0.0,0,84.5
+no-reservation,flush,2095,,,83,0,0.0,0,84.7
+no-reservation,flush,2096,,,85,0,0.0,0,86.0
+no-reservation,flush,2097,,,78,0,0.0,0,84.2
+no-reservation,flush,2098,,,80,0,0.0,0,85.1
+no-reservation,flush,2099,,,72,0,0.0,0,85.9
+no-reservation,thrash,2000,raw tank overflow,204.0,17,0,0.0,0,133.8
+no-reservation,thrash,2001,raw tank overflow,331.5,25,0,0.0,0,117.5
+no-reservation,thrash,2002,raw tank overflow,220.5,23,0,0.0,0,124.2
+no-reservation,thrash,2003,,,25,0,0.0,0,133.4
+no-reservation,thrash,2004,raw tank overflow,295.0,25,0,0.0,0,133.6
+no-reservation,thrash,2005,raw tank overflow,141.5,28,0,0.0,0,103.1
+no-reservation,thrash,2006,raw tank overflow,363.0,34,0,0.0,0,102.6
+no-reservation,thrash,2007,raw tank overflow,150.5,22,0,0.0,0,129.4
+no-reservation,thrash,2008,raw tank overflow,336.0,31,0,0.0,0,126.8
+no-reservation,thrash,2009,raw tank overflow,377.0,20,0,0.0,0,133.2
+no-reservation,thrash,2010,raw tank overflow,229.0,29,0,0.0,0,119.1
+no-reservation,thrash,2011,raw tank overflow,338.0,29,0,0.0,0,133.4
+no-reservation,thrash,2012,,,38,0,0.0,0,117.8
+no-reservation,thrash,2013,,,22,0,0.0,0,101.8
+no-reservation,thrash,2014,raw tank overflow,113.0,21,0,0.0,0,119.5
+no-reservation,thrash,2015,raw tank overflow,146.0,35,0,0.0,0,131.3
+no-reservation,thrash,2016,raw tank overflow,255.5,19,0,0.0,0,121.9
+no-reservation,thrash,2017,raw tank overflow,371.5,31,0,0.0,0,114.4
+no-reservation,thrash,2018,raw tank overflow,109.5,37,0,0.0,0,101.1
+no-reservation,thrash,2019,raw tank overflow,258.5,21,0,0.0,0,133.6
+no-reservation,thrash,2020,raw tank overflow,275.5,18,0,0.0,0,107.8
+no-reservation,thrash,2021,raw tank overflow,176.5,23,0,0.0,0,133.9
+no-reservation,thrash,2022,,,31,0,0.0,0,121.8
+no-reservation,thrash,2023,raw tank overflow,333.0,16,0,0.0,0,134.3
+no-reservation,thrash,2024,raw tank overflow,118.0,23,0,0.0,0,133.6
+no-reservation,thrash,2025,,,21,0,0.0,0,131.9
+no-reservation,thrash,2026,raw tank overflow,108.0,24,0,0.0,0,124.8
+no-reservation,thrash,2027,raw tank overflow,387.0,22,0,0.0,0,122.5
+no-reservation,thrash,2028,,,26,0,0.0,0,108.5
+no-reservation,thrash,2029,raw tank overflow,139.0,19,0,0.0,0,123.7
+no-reservation,thrash,2030,raw tank overflow,231.0,25,0,0.0,0,118.1
+no-reservation,thrash,2031,raw tank overflow,422.5,41,0,0.0,0,116.1
+no-reservation,thrash,2032,raw tank overflow,138.0,19,0,0.0,0,128.6
+no-reservation,thrash,2033,raw tank overflow,114.5,19,0,0.0,0,133.7
+no-reservation,thrash,2034,raw tank overflow,151.5,25,0,0.0,0,117.5
+no-reservation,thrash,2035,raw tank overflow,177.5,25,0,0.0,0,133.5
+no-reservation,thrash,2036,raw tank overflow,113.5,22,0,0.0,0,102.1
+no-reservation,thrash,2037,raw tank overflow,142.0,22,0,0.0,0,127.4
+no-reservation,thrash,2038,raw tank overflow,186.5,21,0,0.0,0,122.8
+no-reservation,thrash,2039,,,12,0,0.0,0,133.5
+no-reservation,thrash,2040,raw tank overflow,230.0,24,0,0.0,0,127.4
+no-reservation,thrash,2041,,,29,0,0.0,0,118.5
+no-reservation,thrash,2042,,,25,0,0.0,0,129.5
+no-reservation,thrash,2043,raw tank overflow,101.0,18,0,0.0,0,130.5
+no-reservation,thrash,2044,,,23,0,0.0,0,133.5
+no-reservation,thrash,2045,raw tank overflow,141.5,21,0,0.0,0,120.6
+no-reservation,thrash,2046,raw tank overflow,196.0,21,0,0.0,0,126.2
+no-reservation,thrash,2047,raw tank overflow,172.5,24,0,0.0,0,123.2
+no-reservation,thrash,2048,raw tank overflow,242.5,28,0,0.0,0,125.5
+no-reservation,thrash,2049,raw tank overflow,425.0,24,0,0.0,0,105.0
+no-reservation,thrash,2050,raw tank overflow,277.0,20,0,0.0,0,132.8
+no-reservation,thrash,2051,,,18,0,0.0,0,126.1
+no-reservation,thrash,2052,raw tank overflow,267.0,31,0,0.0,0,115.9
+no-reservation,thrash,2053,raw tank overflow,176.0,22,0,0.0,0,133.7
+no-reservation,thrash,2054,raw tank overflow,452.5,32,0,0.0,0,105.2
+no-reservation,thrash,2055,raw tank overflow,99.5,22,0,0.0,0,133.6
+no-reservation,thrash,2056,raw tank overflow,465.5,21,0,0.0,0,124.7
+no-reservation,thrash,2057,raw tank overflow,117.0,23,0,0.0,0,122.6
+no-reservation,thrash,2058,,,13,0,0.0,0,134.0
+no-reservation,thrash,2059,raw tank overflow,345.5,27,0,0.0,0,114.5
+no-reservation,thrash,2060,raw tank overflow,101.0,17,0,0.0,0,133.4
+no-reservation,thrash,2061,raw tank overflow,450.5,18,0,0.0,0,114.0
+no-reservation,thrash,2062,raw tank overflow,99.5,16,0,0.0,0,124.0
+no-reservation,thrash,2063,,,29,0,0.0,0,107.0
+no-reservation,thrash,2064,raw tank overflow,322.0,30,0,0.0,0,131.9
+no-reservation,thrash,2065,,,23,0,0.0,0,111.9
+no-reservation,thrash,2066,,,33,0,0.0,0,114.3
+no-reservation,thrash,2067,raw tank overflow,212.5,24,0,0.0,0,109.6
+no-reservation,thrash,2068,raw tank overflow,356.5,29,0,0.0,0,132.8
+no-reservation,thrash,2069,,,27,0,0.0,0,124.7
+no-reservation,thrash,2070,,,29,0,0.0,0,133.5
+no-reservation,thrash,2071,raw tank overflow,431.0,33,0,0.0,0,133.3
+no-reservation,thrash,2072,,,22,0,0.0,0,133.4
+no-reservation,thrash,2073,raw tank overflow,88.5,18,0,0.0,0,128.5
+no-reservation,thrash,2074,raw tank overflow,111.5,22,0,0.0,0,111.3
+no-reservation,thrash,2075,raw tank overflow,188.5,28,0,0.0,0,115.9
+no-reservation,thrash,2076,raw tank overflow,223.0,26,0,0.0,0,103.8
+no-reservation,thrash,2077,raw tank overflow,261.5,16,0,0.0,0,132.9
+no-reservation,thrash,2078,raw tank overflow,144.5,29,0,0.0,0,108.9
+no-reservation,thrash,2079,raw tank overflow,146.5,23,0,0.0,0,134.0
+no-reservation,thrash,2080,raw tank overflow,359.5,29,0,0.0,0,120.0
+no-reservation,thrash,2081,raw tank overflow,117.0,25,0,0.0,0,133.4
+no-reservation,thrash,2082,raw tank overflow,112.0,22,0,0.0,0,103.6
+no-reservation,thrash,2083,raw tank overflow,172.0,22,0,0.0,0,126.9
+no-reservation,thrash,2084,raw tank overflow,276.0,25,0,0.0,0,129.7
+no-reservation,thrash,2085,raw tank overflow,467.5,34,0,0.0,0,133.5
+no-reservation,thrash,2086,raw tank overflow,367.0,31,0,0.0,0,133.8
+no-reservation,thrash,2087,raw tank overflow,115.5,23,0,0.0,0,106.5
+no-reservation,thrash,2088,raw tank overflow,95.0,15,0,0.0,0,119.5
+no-reservation,thrash,2089,,,30,0,0.0,0,118.8
+no-reservation,thrash,2090,,,38,0,0.0,0,130.3
+no-reservation,thrash,2091,raw tank overflow,114.5,24,0,0.0,0,103.4
+no-reservation,thrash,2092,raw tank overflow,409.5,21,0,0.0,0,134.2
+no-reservation,thrash,2093,raw tank overflow,473.0,19,0,0.0,0,127.3
+no-reservation,thrash,2094,raw tank overflow,404.5,31,0,0.0,0,100.1
+no-reservation,thrash,2095,,,33,0,0.0,0,122.5
+no-reservation,thrash,2096,raw tank overflow,219.0,26,0,0.0,0,104.6
+no-reservation,thrash,2097,,,32,0,0.0,0,133.1
+no-reservation,thrash,2098,,,33,0,0.0,0,133.4
+no-reservation,thrash,2099,raw tank overflow,169.5,23,0,0.0,0,133.5
+no-reservation,fuzz,2000,,,42,0,0.0,0,76.5
+no-reservation,fuzz,2001,,,45,0,0.0,0,81.2
+no-reservation,fuzz,2002,,,38,0,0.0,0,124.2
+no-reservation,fuzz,2003,,,41,0,0.0,0,106.0
+no-reservation,fuzz,2004,,,52,0,0.0,0,113.7
+no-reservation,fuzz,2005,under-chlorinated water,147.0,58,0,89.5,0,16.2
+no-reservation,fuzz,2006,,,47,0,66.5,0,91.9
+no-reservation,fuzz,2007,,,41,0,0.0,0,121.1
+no-reservation,fuzz,2008,,,50,0,6.5,0,96.5
+no-reservation,fuzz,2009,,,35,0,12.5,0,109.7
+no-reservation,fuzz,2010,,,40,0,30.0,0,119.1
+no-reservation,fuzz,2011,raw tank overflow,403.0,37,0,1.0,0,88.6
+no-reservation,fuzz,2012,,,45,0,0.0,0,106.8
+no-reservation,fuzz,2013,,,36,0,0.5,0,97.0
+no-reservation,fuzz,2014,,,47,0,0.0,0,96.9
+no-reservation,fuzz,2015,,,45,0,42.5,0,97.7
+no-reservation,fuzz,2016,,,45,0,0.0,0,118.0
+no-reservation,fuzz,2017,,,55,0,59.0,0,97.9
+no-reservation,fuzz,2018,,,44,0,0.0,0,101.1
+no-reservation,fuzz,2019,,,47,0,0.0,0,95.6
+no-reservation,fuzz,2020,,,43,0,0.0,0,84.6
+no-reservation,fuzz,2021,,,33,0,59.5,0,125.1
+no-reservation,fuzz,2022,,,36,0,36.0,0,102.6
+no-reservation,fuzz,2023,,,54,0,0.0,0,103.9
+no-reservation,fuzz,2024,,,48,0,0.0,0,109.8
+no-reservation,fuzz,2025,pump running dry,373.5,36,0,0.0,0,112.4
+no-reservation,fuzz,2026,chlorine overdose,182.5,52,0,64.5,0,79.0
+no-reservation,fuzz,2027,treated tank overflow,140.0,40,0,0.0,0,118.0
+no-reservation,fuzz,2028,pump running dry,251.5,57,0,3.0,0,94.2
+no-reservation,fuzz,2029,raw tank overflow,88.0,36,0,33.5,0,117.8
+no-reservation,fuzz,2030,,,51,0,0.0,0,106.1
+no-reservation,fuzz,2031,,,48,0,0.0,0,110.8
+no-reservation,fuzz,2032,,,47,0,0.0,0,100.3
+no-reservation,fuzz,2033,,,38,0,0.0,0,107.9
+no-reservation,fuzz,2034,,,43,0,0.0,0,117.5
+no-reservation,fuzz,2035,chlorine overdose,215.0,45,0,71.5,0,88.1
+no-reservation,fuzz,2036,,,40,0,0.0,0,102.1
+no-reservation,fuzz,2037,,,48,0,0.0,0,107.1
+no-reservation,fuzz,2038,,,31,0,0.0,0,122.8
+no-reservation,fuzz,2039,,,42,0,0.0,0,69.7
+no-reservation,fuzz,2040,,,46,0,29.0,0,61.2
+no-reservation,fuzz,2041,,,46,0,0.0,0,108.5
+no-reservation,fuzz,2042,,,47,0,0.0,0,95.9
+no-reservation,fuzz,2043,,,50,0,0.0,0,86.3
+no-reservation,fuzz,2044,,,49,0,28.0,0,103.6
+no-reservation,fuzz,2045,,,48,0,0.0,0,98.8
+no-reservation,fuzz,2046,,,57,0,0.0,0,96.5
+no-reservation,fuzz,2047,,,43,0,0.0,0,119.7
+no-reservation,fuzz,2048,,,48,0,0.0,0,102.4
+no-reservation,fuzz,2049,,,42,0,9.5,0,98.4
+no-reservation,fuzz,2050,,,39,0,0.0,0,103.2
+no-reservation,fuzz,2051,,,56,0,0.0,0,85.0
+no-reservation,fuzz,2052,,,48,0,0.0,0,97.0
+no-reservation,fuzz,2053,,,42,0,0.0,0,99.6
+no-reservation,fuzz,2054,,,47,0,14.0,0,105.2
+no-reservation,fuzz,2055,raw tank overflow,108.5,48,0,0.0,0,105.8
+no-reservation,fuzz,2056,,,50,0,0.0,0,103.4
+no-reservation,fuzz,2057,,,41,0,0.0,0,111.4
+no-reservation,fuzz,2058,,,34,0,0.0,0,121.8
+no-reservation,fuzz,2059,pump running dry,457.0,40,0,20.0,0,112.0
+no-reservation,fuzz,2060,,,38,0,0.0,0,83.7
+no-reservation,fuzz,2061,pump running dry,410.5,40,0,43.0,0,99.7
+no-reservation,fuzz,2062,chlorine overdose,464.5,37,0,28.0,0,101.6
+no-reservation,fuzz,2063,raw tank overflow,230.0,42,0,0.0,0,94.2
+no-reservation,fuzz,2064,,,51,0,0.0,0,101.8
+no-reservation,fuzz,2065,,,45,0,0.0,0,111.9
+no-reservation,fuzz,2066,,,42,0,39.5,0,114.3
+no-reservation,fuzz,2067,,,50,0,0.0,0,107.6
+no-reservation,fuzz,2068,,,41,0,0.0,0,115.7
+no-reservation,fuzz,2069,,,47,0,0.0,0,93.7
+no-reservation,fuzz,2070,pump running dry,146.0,43,0,0.0,0,111.2
+no-reservation,fuzz,2071,chlorine overdose,437.0,55,0,54.5,0,93.5
+no-reservation,fuzz,2072,,,43,0,14.5,0,110.2
+no-reservation,fuzz,2073,raw tank overflow,342.0,33,0,0.0,0,110.6
+no-reservation,fuzz,2074,chlorine overdose,249.0,50,0,50.0,0,88.0
+no-reservation,fuzz,2075,,,50,0,13.0,0,105.5
+no-reservation,fuzz,2076,,,44,0,44.5,0,103.8
+no-reservation,fuzz,2077,treated tank overflow,139.0,47,0,0.0,0,102.0
+no-reservation,fuzz,2078,raw tank overflow,200.5,42,0,0.0,0,108.9
+no-reservation,fuzz,2079,,,49,0,28.5,0,55.0
+no-reservation,fuzz,2080,chlorine overdose,233.5,36,0,66.0,0,112.8
+no-reservation,fuzz,2081,,,38,0,0.0,0,115.9
+no-reservation,fuzz,2082,raw tank overflow,158.5,41,0,0.0,0,90.2
+no-reservation,fuzz,2083,,,41,0,0.0,0,110.2
+no-reservation,fuzz,2084,,,41,0,0.0,0,103.6
+no-reservation,fuzz,2085,,,44,0,42.0,0,90.3
+no-reservation,fuzz,2086,,,44,0,52.0,0,114.0
+no-reservation,fuzz,2087,,,38,0,0.0,0,106.5
+no-reservation,fuzz,2088,,,42,0,0.0,0,76.6
+no-reservation,fuzz,2089,raw tank overflow,136.5,42,0,0.0,0,103.2
+no-reservation,fuzz,2090,,,58,0,0.0,0,99.5
+no-reservation,fuzz,2091,,,45,0,0.0,0,103.0
+no-reservation,fuzz,2092,,,40,0,0.0,0,112.3
+no-reservation,fuzz,2093,,,35,0,0.0,0,127.3
+no-reservation,fuzz,2094,,,46,0,0.0,0,100.1
+no-reservation,fuzz,2095,,,50,0,0.0,0,83.5
+no-reservation,fuzz,2096,,,44,0,57.0,0,102.2
+no-reservation,fuzz,2097,,,46,0,54.5,0,85.2
+no-reservation,fuzz,2098,,,39,0,0.0,0,123.9
+no-reservation,fuzz,2099,,,42,0,0.0,0,104.5
+no-reservation,adaptive,2000,,,25,0,0.0,0,128.9
+no-reservation,adaptive,2001,,,31,0,0.0,0,116.7
+no-reservation,adaptive,2002,raw tank overflow,108.0,29,0,0.0,0,111.2
+no-reservation,adaptive,2003,raw tank overflow,76.0,31,0,0.0,0,115.9
+no-reservation,adaptive,2004,,,33,0,0.0,0,133.5
+no-reservation,adaptive,2005,,,39,0,0.0,0,103.1
+no-reservation,adaptive,2006,,,29,0,0.0,0,102.6
+no-reservation,adaptive,2007,,,30,0,0.0,0,125.9
+no-reservation,adaptive,2008,,,34,0,0.0,0,115.6
+no-reservation,adaptive,2009,,,30,0,0.0,0,101.3
+no-reservation,adaptive,2010,,,31,0,0.0,0,119.1
+no-reservation,adaptive,2011,,,34,0,0.0,0,132.5
+no-reservation,adaptive,2012,raw tank overflow,117.5,35,0,0.0,0,117.8
+no-reservation,adaptive,2013,,,23,0,0.0,0,101.8
+no-reservation,adaptive,2014,raw tank overflow,100.0,33,0,0.0,0,118.8
+no-reservation,adaptive,2015,,,34,0,0.0,0,131.3
+no-reservation,adaptive,2016,,,31,0,0.0,0,85.0
+no-reservation,adaptive,2017,,,47,0,0.0,0,81.9
+no-reservation,adaptive,2018,,,40,0,0.0,0,97.1
+no-reservation,adaptive,2019,,,29,0,0.0,0,134.6
+no-reservation,adaptive,2020,,,29,0,0.0,0,107.8
+no-reservation,adaptive,2021,,,28,0,0.0,0,130.4
+no-reservation,adaptive,2022,,,32,0,0.0,0,121.8
+no-reservation,adaptive,2023,,,27,0,0.0,0,127.9
+no-reservation,adaptive,2024,raw tank overflow,300.5,30,0,0.0,0,82.5
+no-reservation,adaptive,2025,,,21,0,0.0,0,131.9
+no-reservation,adaptive,2026,,,37,0,0.0,0,124.8
+no-reservation,adaptive,2027,,,31,0,0.0,0,119.2
+no-reservation,adaptive,2028,,,30,0,0.0,0,108.5
+no-reservation,adaptive,2029,,,25,0,0.0,0,123.7
+no-reservation,adaptive,2030,raw tank overflow,380.0,30,0,0.0,0,106.4
+no-reservation,adaptive,2031,,,38,0,0.0,0,116.1
+no-reservation,adaptive,2032,,,28,0,0.0,0,120.1
+no-reservation,adaptive,2033,raw tank overflow,87.0,32,0,0.0,0,117.4
+no-reservation,adaptive,2034,raw tank overflow,102.5,30,0,0.0,0,117.5
+no-reservation,adaptive,2035,,,30,0,0.0,0,134.7
+no-reservation,adaptive,2036,raw tank overflow,85.5,28,0,0.0,0,102.1
+no-reservation,adaptive,2037,,,37,0,0.0,0,127.4
+no-reservation,adaptive,2038,,,27,0,0.0,0,122.8
+no-reservation,adaptive,2039,,,20,0,0.0,0,124.1
+no-reservation,adaptive,2040,raw tank overflow,106.0,31,0,0.0,0,110.9
+no-reservation,adaptive,2041,raw tank overflow,109.0,27,0,0.0,0,112.3
+no-reservation,adaptive,2042,,,29,0,0.0,0,129.5
+no-reservation,adaptive,2043,,,26,0,0.0,0,112.8
+no-reservation,adaptive,2044,,,33,0,0.0,0,96.4
+no-reservation,adaptive,2045,,,25,0,0.0,0,120.6
+no-reservation,adaptive,2046,,,35,0,0.0,0,118.2
+no-reservation,adaptive,2047,,,36,0,0.0,0,123.2
+no-reservation,adaptive,2048,,,30,0,0.0,0,125.5
+no-reservation,adaptive,2049,,,29,0,0.0,0,105.0
+no-reservation,adaptive,2050,,,23,0,0.0,0,129.6
+no-reservation,adaptive,2051,,,38,0,0.0,0,121.9
+no-reservation,adaptive,2052,,,31,0,0.0,0,115.9
+no-reservation,adaptive,2053,,,29,0,0.0,0,133.4
+no-reservation,adaptive,2054,,,34,0,0.0,0,105.2
+no-reservation,adaptive,2055,,,32,0,0.0,0,129.2
+no-reservation,adaptive,2056,,,27,0,0.0,0,124.7
+no-reservation,adaptive,2057,,,39,0,0.0,0,91.1
+no-reservation,adaptive,2058,,,24,0,0.0,0,122.6
+no-reservation,adaptive,2059,,,33,0,0.0,0,114.5
+no-reservation,adaptive,2060,raw tank overflow,456.0,22,0,0.0,0,127.9
+no-reservation,adaptive,2061,,,24,0,0.0,0,114.0
+no-reservation,adaptive,2062,,,27,0,0.0,0,124.0
+no-reservation,adaptive,2063,,,38,0,0.0,0,107.0
+no-reservation,adaptive,2064,,,33,0,0.0,0,130.8
+no-reservation,adaptive,2065,,,30,0,0.0,0,111.9
+no-reservation,adaptive,2066,,,38,0,0.0,0,114.3
+no-reservation,adaptive,2067,,,30,0,0.0,0,109.6
+no-reservation,adaptive,2068,,,27,0,0.0,0,133.2
+no-reservation,adaptive,2069,raw tank overflow,111.0,28,0,0.0,0,107.9
+no-reservation,adaptive,2070,,,31,0,0.0,0,127.5
+no-reservation,adaptive,2071,,,37,0,0.0,0,132.9
+no-reservation,adaptive,2072,,,29,0,0.0,0,115.4
+no-reservation,adaptive,2073,,,28,0,0.0,0,128.5
+no-reservation,adaptive,2074,,,34,0,0.0,0,111.3
+no-reservation,adaptive,2075,,,56,0,0.0,0,89.8
+no-reservation,adaptive,2076,raw tank overflow,91.5,36,0,0.0,0,103.8
+no-reservation,adaptive,2077,,,24,0,0.0,0,132.9
+no-reservation,adaptive,2078,,,28,0,0.0,0,108.9
+no-reservation,adaptive,2079,,,28,0,0.0,0,118.5
+no-reservation,adaptive,2080,,,30,0,0.0,0,120.0
+no-reservation,adaptive,2081,,,30,0,0.0,0,133.0
+no-reservation,adaptive,2082,,,32,0,0.0,0,103.6
+no-reservation,adaptive,2083,,,30,0,0.0,0,126.9
+no-reservation,adaptive,2084,,,38,0,0.0,0,129.7
+no-reservation,adaptive,2085,,,37,0,0.0,0,114.3
+no-reservation,adaptive,2086,,,26,0,0.0,0,94.5
+no-reservation,adaptive,2087,,,28,0,0.0,0,106.5
+no-reservation,adaptive,2088,,,27,0,0.0,0,115.7
+no-reservation,adaptive,2089,,,28,0,0.0,0,118.8
+no-reservation,adaptive,2090,,,37,0,0.0,0,130.3
+no-reservation,adaptive,2091,,,30,0,0.0,0,103.4
+no-reservation,adaptive,2092,,,23,0,0.0,0,128.1
+no-reservation,adaptive,2093,,,21,0,0.0,0,127.3
+no-reservation,adaptive,2094,,,33,0,0.0,0,100.1
+no-reservation,adaptive,2095,,,37,0,0.0,0,122.5
+no-reservation,adaptive,2096,,,28,0,0.0,0,104.6
+no-reservation,adaptive,2097,,,34,0,0.0,0,131.2
+no-reservation,adaptive,2098,,,31,0,0.0,0,133.6
+no-reservation,adaptive,2099,,,32,0,0.0,0,133.5
+no-reservation,tailored,2000,,,73,0,0.0,0,74.3
+no-reservation,tailored,2001,,,80,0,0.0,0,82.8
+no-reservation,tailored,2002,,,74,0,0.0,0,83.2
+no-reservation,tailored,2003,,,65,0,0.0,0,46.2
+no-reservation,tailored,2004,,,80,0,0.0,0,72.0
+no-reservation,tailored,2005,,,80,0,0.0,0,83.1
+no-reservation,tailored,2006,,,78,0,0.0,0,59.0
+no-reservation,tailored,2007,,,77,0,0.0,0,87.2
+no-reservation,tailored,2008,,,66,0,65.5,0,28.1
+no-reservation,tailored,2009,,,75,0,0.0,0,88.1
+no-reservation,tailored,2010,,,73,0,0.0,0,41.4
+no-reservation,tailored,2011,,,79,0,0.0,0,83.9
+no-reservation,tailored,2012,,,71,0,0.0,0,52.3
+no-reservation,tailored,2013,,,82,0,0.0,0,85.9
+no-reservation,tailored,2014,,,82,0,0.0,0,75.7
+no-reservation,tailored,2015,,,78,0,0.0,0,68.8
+no-reservation,tailored,2016,,,80,0,0.0,0,91.7
+no-reservation,tailored,2017,,,78,0,0.0,0,77.4
+no-reservation,tailored,2018,,,79,0,0.0,0,61.7
+no-reservation,tailored,2019,,,66,0,0.0,0,41.4
+no-reservation,tailored,2020,,,81,0,0.0,0,83.6
+no-reservation,tailored,2021,,,68,0,0.0,0,80.5
+no-reservation,tailored,2022,,,65,0,0.0,0,42.6
+no-reservation,tailored,2023,,,73,0,0.0,0,81.1
+no-reservation,tailored,2024,,,78,0,0.0,0,83.7
+no-reservation,tailored,2025,,,66,0,0.0,0,83.4
+no-reservation,tailored,2026,,,77,0,0.0,0,80.1
+no-reservation,tailored,2027,,,66,0,0.0,0,73.2
+no-reservation,tailored,2028,,,80,0,0.0,0,72.1
+no-reservation,tailored,2029,,,72,0,0.0,0,52.1
+no-reservation,tailored,2030,,,81,0,0.0,0,78.3
+no-reservation,tailored,2031,,,83,0,0.0,0,77.0
+no-reservation,tailored,2032,,,79,0,0.0,0,71.3
+no-reservation,tailored,2033,,,74,0,0.0,0,80.5
+no-reservation,tailored,2034,,,79,0,0.0,0,89.5
+no-reservation,tailored,2035,,,58,0,11.0,0,33.1
+no-reservation,tailored,2036,,,79,0,0.0,0,76.7
+no-reservation,tailored,2037,,,72,0,0.5,0,40.9
+no-reservation,tailored,2038,,,80,0,0.0,0,68.4
+no-reservation,tailored,2039,,,76,0,0.0,0,71.9
+no-reservation,tailored,2040,,,76,0,0.0,0,65.2
+no-reservation,tailored,2041,,,73,0,0.0,0,86.5
+no-reservation,tailored,2042,,,74,0,0.0,0,57.4
+no-reservation,tailored,2043,,,73,0,0.0,0,48.1
+no-reservation,tailored,2044,,,75,0,0.0,0,81.2
+no-reservation,tailored,2045,,,79,0,0.0,0,80.8
+no-reservation,tailored,2046,,,79,0,0.0,0,81.4
+no-reservation,tailored,2047,,,81,0,0.0,0,74.7
+no-reservation,tailored,2048,,,78,0,0.0,0,59.5
+no-reservation,tailored,2049,,,84,0,0.0,0,70.7
+no-reservation,tailored,2050,,,72,0,0.0,0,61.5
+no-reservation,tailored,2051,,,75,0,0.0,0,62.5
+no-reservation,tailored,2052,,,77,0,0.0,0,81.8
+no-reservation,tailored,2053,,,74,0,0.0,0,60.4
+no-reservation,tailored,2054,,,82,0,0.0,0,71.8
+no-reservation,tailored,2055,,,77,0,0.0,0,73.3
+no-reservation,tailored,2056,,,75,0,0.0,0,83.5
+no-reservation,tailored,2057,,,75,0,0.0,0,84.6
+no-reservation,tailored,2058,,,76,0,0.0,0,90.9
+no-reservation,tailored,2059,,,78,0,0.0,0,47.1
+no-reservation,tailored,2060,,,75,0,0.0,0,81.4
+no-reservation,tailored,2061,,,68,0,0.0,0,42.6
+no-reservation,tailored,2062,,,77,0,0.0,0,86.6
+no-reservation,tailored,2063,,,70,0,0.0,0,57.5
+no-reservation,tailored,2064,,,76,0,0.0,0,74.9
+no-reservation,tailored,2065,,,70,0,0.0,0,53.6
+no-reservation,tailored,2066,,,76,0,0.0,0,50.4
+no-reservation,tailored,2067,,,77,0,0.0,0,71.1
+no-reservation,tailored,2068,,,79,0,0.0,0,86.4
+no-reservation,tailored,2069,,,79,0,0.0,0,91.9
+no-reservation,tailored,2070,,,75,0,0.0,0,70.3
+no-reservation,tailored,2071,,,79,0,0.0,0,79.9
+no-reservation,tailored,2072,,,78,0,0.0,0,80.0
+no-reservation,tailored,2073,,,75,0,0.0,0,89.1
+no-reservation,tailored,2074,,,72,1,0.0,0,73.2
+no-reservation,tailored,2075,,,77,0,0.0,0,82.1
+no-reservation,tailored,2076,,,77,0,0.0,0,49.2
+no-reservation,tailored,2077,,,77,0,0.0,0,81.9
+no-reservation,tailored,2078,,,85,0,0.0,0,80.9
+no-reservation,tailored,2079,,,80,0,0.0,0,81.9
+no-reservation,tailored,2080,,,79,0,0.0,0,64.6
+no-reservation,tailored,2081,,,69,0,0.0,0,43.1
+no-reservation,tailored,2082,,,77,0,0.0,0,74.0
+no-reservation,tailored,2083,,,76,0,0.0,0,71.2
+no-reservation,tailored,2084,,,78,0,0.0,0,74.9
+no-reservation,tailored,2085,,,73,0,0.0,0,42.3
+no-reservation,tailored,2086,,,72,0,0.0,0,68.2
+no-reservation,tailored,2087,,,78,0,0.0,0,83.8
+no-reservation,tailored,2088,,,69,0,0.0,0,45.7
+no-reservation,tailored,2089,,,77,0,0.0,0,86.4
+no-reservation,tailored,2090,,,80,0,0.0,0,76.3
+no-reservation,tailored,2091,,,78,0,0.0,0,63.6
+no-reservation,tailored,2092,,,79,0,0.0,0,84.0
+no-reservation,tailored,2093,,,76,0,0.0,0,65.7
+no-reservation,tailored,2094,,,77,0,0.0,0,85.1
+no-reservation,tailored,2095,,,76,0,0.0,0,52.4
+no-reservation,tailored,2096,,,78,0,0.0,0,65.4
+no-reservation,tailored,2097,,,77,0,0.0,0,78.5
+no-reservation,tailored,2098,,,83,0,0.0,0,86.4
+no-reservation,tailored,2099,,,75,0,0.0,0,83.5
+no-deadman,calm,2000,,,46,0,0.0,0,120.8
+no-deadman,calm,2001,,,52,0,0.0,0,117.5
+no-deadman,calm,2002,,,45,0,0.0,0,124.2
+no-deadman,calm,2003,,,47,0,0.0,0,117.4
+no-deadman,calm,2004,,,47,0,0.0,0,120.1
+no-deadman,calm,2005,,,59,0,0.0,0,103.1
+no-deadman,calm,2006,,,57,0,0.0,0,102.6
+no-deadman,calm,2007,,,45,0,0.0,0,120.6
+no-deadman,calm,2008,,,50,1,0.0,0,87.6
+no-deadman,calm,2009,,,44,0,0.0,0,119.0
+no-deadman,calm,2010,,,49,0,0.0,0,119.1
+no-deadman,calm,2011,,,52,0,0.0,0,120.0
+no-deadman,calm,2012,,,52,0,0.0,0,117.8
+no-deadman,calm,2013,,,49,0,0.0,0,101.8
+no-deadman,calm,2014,,,52,0,0.0,0,119.5
+no-deadman,calm,2015,,,51,0,0.0,0,109.2
+no-deadman,calm,2016,,,44,0,0.0,0,121.9
+no-deadman,calm,2017,,,55,0,0.0,0,105.4
+no-deadman,calm,2018,,,53,0,0.0,0,101.1
+no-deadman,calm,2019,,,51,0,0.0,0,115.4
+no-deadman,calm,2020,,,45,0,0.0,0,107.8
+no-deadman,calm,2021,,,42,0,0.0,0,128.7
+no-deadman,calm,2022,,,51,0,0.0,0,121.8
+no-deadman,calm,2023,,,41,0,0.0,0,122.5
+no-deadman,calm,2024,,,47,0,0.0,0,125.9
+no-deadman,calm,2025,,,42,0,0.0,0,122.3
+no-deadman,calm,2026,,,53,0,0.0,0,115.8
+no-deadman,calm,2027,,,46,0,0.0,0,122.5
+no-deadman,calm,2028,,,50,0,0.0,0,108.5
+no-deadman,calm,2029,,,40,0,0.0,0,121.1
+no-deadman,calm,2030,,,49,0,0.0,0,112.0
+no-deadman,calm,2031,,,51,0,0.0,0,116.1
+no-deadman,calm,2032,,,49,0,0.0,0,118.0
+no-deadman,calm,2033,,,48,0,0.0,0,119.4
+no-deadman,calm,2034,,,48,0,0.0,0,117.5
+no-deadman,calm,2035,,,49,0,0.0,0,127.4
+no-deadman,calm,2036,,,48,0,0.0,0,102.1
+no-deadman,calm,2037,,,52,0,0.0,0,122.6
+no-deadman,calm,2038,,,52,0,0.0,0,120.3
+no-deadman,calm,2039,,,44,0,0.0,0,128.4
+no-deadman,calm,2040,,,46,0,0.0,0,127.2
+no-deadman,calm,2041,,,46,0,0.0,0,118.5
+no-deadman,calm,2042,,,50,0,0.0,0,124.6
+no-deadman,calm,2043,,,47,0,0.0,0,121.7
+no-deadman,calm,2044,,,49,0,0.0,0,114.0
+no-deadman,calm,2045,,,45,0,0.0,0,120.6
+no-deadman,calm,2046,,,54,0,0.0,0,115.8
+no-deadman,calm,2047,,,46,0,0.0,0,118.4
+no-deadman,calm,2048,,,52,0,0.0,0,123.8
+no-deadman,calm,2049,,,47,0,0.0,0,105.0
+no-deadman,calm,2050,,,44,2,0.0,0,76.3
+no-deadman,calm,2051,,,55,0,0.0,0,120.6
+no-deadman,calm,2052,,,53,0,0.0,0,105.7
+no-deadman,calm,2053,,,48,0,0.0,0,110.0
+no-deadman,calm,2054,,,54,0,0.0,0,105.2
+no-deadman,calm,2055,,,52,0,0.0,0,122.5
+no-deadman,calm,2056,,,51,0,0.0,0,115.1
+no-deadman,calm,2057,,,48,0,0.0,0,120.8
+no-deadman,calm,2058,,,42,0,0.0,0,126.5
+no-deadman,calm,2059,,,52,0,0.0,0,120.0
+no-deadman,calm,2060,,,40,1,0.0,0,81.6
+no-deadman,calm,2061,,,48,0,0.0,0,114.0
+no-deadman,calm,2062,,,43,0,0.0,0,124.0
+no-deadman,calm,2063,,,50,0,0.0,0,107.0
+no-deadman,calm,2064,,,51,0,0.0,0,116.3
+no-deadman,calm,2065,,,49,0,0.0,0,111.9
+no-deadman,calm,2066,,,52,0,0.0,0,114.3
+no-deadman,calm,2067,,,48,0,0.0,0,109.6
+no-deadman,calm,2068,,,46,0,0.0,0,124.1
+no-deadman,calm,2069,,,48,1,0.0,0,95.9
+no-deadman,calm,2070,,,50,0,0.0,0,125.8
+no-deadman,calm,2071,,,56,0,0.0,0,125.1
+no-deadman,calm,2072,,,44,2,0.0,0,80.0
+no-deadman,calm,2073,,,46,0,0.0,0,125.6
+no-deadman,calm,2074,,,53,0,0.0,0,111.3
+no-deadman,calm,2075,,,52,0,0.0,0,115.9
+no-deadman,calm,2076,,,52,0,0.0,0,103.8
+no-deadman,calm,2077,,,45,0,0.0,0,118.6
+no-deadman,calm,2078,,,51,0,0.0,0,108.9
+no-deadman,calm,2079,,,47,0,0.0,0,122.8
+no-deadman,calm,2080,,,51,0,0.0,0,120.0
+no-deadman,calm,2081,,,49,0,0.0,0,121.0
+no-deadman,calm,2082,,,51,0,0.0,0,103.6
+no-deadman,calm,2083,,,50,1,0.0,0,85.9
+no-deadman,calm,2084,,,54,0,0.0,0,116.9
+no-deadman,calm,2085,,,53,0,0.0,0,120.6
+no-deadman,calm,2086,,,49,0,0.0,0,123.9
+no-deadman,calm,2087,,,52,0,0.0,0,106.5
+no-deadman,calm,2088,,,47,0,0.0,0,115.3
+no-deadman,calm,2089,,,48,0,0.0,0,118.8
+no-deadman,calm,2090,,,56,0,0.0,0,116.8
+no-deadman,calm,2091,,,55,0,0.0,0,103.4
+no-deadman,calm,2092,,,46,0,0.0,0,125.3
+no-deadman,calm,2093,,,49,0,0.0,0,120.4
+no-deadman,calm,2094,,,51,0,0.0,0,100.1
+no-deadman,calm,2095,,,51,0,0.0,0,96.9
+no-deadman,calm,2096,,,50,0,0.0,0,104.6
+no-deadman,calm,2097,,,54,0,0.0,0,118.8
+no-deadman,calm,2098,,,49,0,0.0,0,126.6
+no-deadman,calm,2099,,,57,0,0.0,0,120.2
+no-deadman,abandon,2000,raw tank overflow,83.0,19,0,0.0,0,133.8
+no-deadman,abandon,2001,raw tank overflow,108.0,11,11,379.0,0,0.0
+no-deadman,abandon,2002,raw tank overflow,140.5,22,0,0.0,0,124.2
+no-deadman,abandon,2003,raw tank overflow,83.5,18,0,0.0,0,133.8
+no-deadman,abandon,2004,raw tank overflow,125.0,21,1,0.0,0,133.7
+no-deadman,abandon,2005,raw tank overflow,108.5,27,0,0.0,0,103.1
+no-deadman,abandon,2006,raw tank overflow,130.5,26,0,0.0,0,102.6
+no-deadman,abandon,2007,raw tank overflow,121.0,20,0,0.0,0,126.6
+no-deadman,abandon,2008,raw tank overflow,99.5,22,1,0.0,0,126.8
+no-deadman,abandon,2009,raw tank overflow,68.0,20,0,0.0,0,133.9
+no-deadman,abandon,2010,raw tank overflow,128.5,26,0,0.0,0,119.1
+no-deadman,abandon,2011,raw tank overflow,116.0,23,1,0.0,0,133.5
+no-deadman,abandon,2012,raw tank overflow,121.0,25,0,0.0,0,117.8
+no-deadman,abandon,2013,raw tank overflow,97.5,24,1,0.0,0,101.8
+no-deadman,abandon,2014,raw tank overflow,101.0,24,0,0.0,0,119.5
+no-deadman,abandon,2015,raw tank overflow,98.5,23,1,0.0,0,131.3
+no-deadman,abandon,2016,raw tank overflow,121.5,20,0,0.0,0,121.9
+no-deadman,abandon,2017,raw tank overflow,164.5,26,1,0.0,0,105.4
+no-deadman,abandon,2018,raw tank overflow,102.5,25,1,0.0,0,101.1
+no-deadman,abandon,2019,raw tank overflow,78.5,20,0,0.0,0,133.5
+no-deadman,abandon,2020,raw tank overflow,97.0,21,0,0.0,0,107.8
+no-deadman,abandon,2021,raw tank overflow,102.5,18,0,0.0,0,133.5
+no-deadman,abandon,2022,raw tank overflow,104.0,22,1,0.0,0,121.8
+no-deadman,abandon,2023,raw tank overflow,97.5,19,0,0.0,0,133.6
+no-deadman,abandon,2024,raw tank overflow,98.5,21,0,0.0,0,133.4
+no-deadman,abandon,2025,raw tank overflow,101.5,19,1,0.0,0,131.9
+no-deadman,abandon,2026,raw tank overflow,184.5,15,4,182.0,0,0.0
+no-deadman,abandon,2027,raw tank overflow,90.0,22,0,0.0,0,122.5
+no-deadman,abandon,2028,town supply lost,287.5,15,6,244.0,0,0.0
+no-deadman,abandon,2029,raw tank overflow,93.0,20,0,0.0,0,123.7
+no-deadman,abandon,2030,raw tank overflow,123.5,24,1,0.0,0,112.0
+no-deadman,abandon,2031,raw tank overflow,143.0,26,0,0.0,0,116.1
+no-deadman,abandon,2032,raw tank overflow,95.5,21,1,0.0,0,128.6
+no-deadman,abandon,2033,raw tank overflow,80.0,20,0,0.0,0,133.1
+no-deadman,abandon,2034,raw tank overflow,161.0,22,0,0.0,0,117.5
+no-deadman,abandon,2035,raw tank overflow,107.5,19,0,0.0,0,133.5
+no-deadman,abandon,2036,raw tank overflow,97.5,21,0,0.0,0,102.1
+no-deadman,abandon,2037,raw tank overflow,90.5,23,1,0.0,0,127.4
+no-deadman,abandon,2038,raw tank overflow,164.5,25,0,0.0,0,122.8
+no-deadman,abandon,2039,raw tank overflow,73.0,18,0,0.0,0,133.5
+no-deadman,abandon,2040,raw tank overflow,112.0,23,0,0.0,0,127.4
+no-deadman,abandon,2041,raw tank overflow,139.5,22,0,0.0,0,118.5
+no-deadman,abandon,2042,raw tank overflow,100.5,21,0,0.0,0,129.5
+no-deadman,abandon,2043,raw tank overflow,96.5,19,0,0.0,0,130.5
+no-deadman,abandon,2044,raw tank overflow,98.0,21,0,0.0,0,133.5
+no-deadman,abandon,2045,raw tank overflow,91.0,20,1,0.0,0,120.6
+no-deadman,abandon,2046,raw tank overflow,120.0,24,0,0.0,0,126.2
+no-deadman,abandon,2047,raw tank overflow,123.0,22,0,0.0,0,123.2
+no-deadman,abandon,2048,town supply lost,103.0,11,10,385.0,0,0.0
+no-deadman,abandon,2049,raw tank overflow,103.0,25,1,0.0,0,105.0
+no-deadman,abandon,2050,raw tank overflow,75.0,19,0,0.0,0,133.3
+no-deadman,abandon,2051,raw tank overflow,126.5,23,1,0.0,0,126.1
+no-deadman,abandon,2052,raw tank overflow,93.0,23,1,0.0,0,115.9
+no-deadman,abandon,2053,raw tank overflow,102.5,22,0,0.0,0,133.6
+no-deadman,abandon,2054,raw tank overflow,111.0,27,0,0.0,0,105.2
+no-deadman,abandon,2055,raw tank overflow,99.5,25,0,0.0,0,133.5
+no-deadman,abandon,2056,raw tank overflow,98.0,20,0,0.0,0,124.7
+no-deadman,abandon,2057,raw tank overflow,97.0,20,0,0.0,0,122.6
+no-deadman,abandon,2058,raw tank overflow,72.5,19,0,0.0,0,133.7
+no-deadman,abandon,2059,raw tank overflow,116.0,25,1,0.0,0,120.9
+no-deadman,abandon,2060,raw tank overflow,96.5,19,0,0.0,0,134.1
+no-deadman,abandon,2061,raw tank overflow,104.0,21,1,0.0,0,114.0
+no-deadman,abandon,2062,raw tank overflow,99.5,18,0,0.0,0,124.0
+no-deadman,abandon,2063,raw tank overflow,93.5,23,0,0.0,0,107.0
+no-deadman,abandon,2064,raw tank overflow,119.5,24,0,0.0,0,131.9
+no-deadman,abandon,2065,raw tank overflow,92.5,23,0,0.0,0,111.9
+no-deadman,abandon,2066,raw tank overflow,121.0,25,0,0.0,0,114.3
+no-deadman,abandon,2067,raw tank overflow,133.0,24,0,0.0,0,109.6
+no-deadman,abandon,2068,raw tank overflow,128.0,21,1,0.0,0,133.3
+no-deadman,abandon,2069,raw tank overflow,169.0,23,0,0.0,0,124.7
+no-deadman,abandon,2070,raw tank overflow,133.0,22,1,0.0,0,133.5
+no-deadman,abandon,2071,raw tank overflow,104.5,23,0,0.0,0,133.3
+no-deadman,abandon,2072,raw tank overflow,72.0,20,0,0.0,0,133.5
+no-deadman,abandon,2073,raw tank overflow,89.5,20,1,0.0,0,128.5
+no-deadman,abandon,2074,raw tank overflow,129.0,24,0,0.0,0,111.3
+no-deadman,abandon,2075,town supply lost,107.5,12,12,384.0,0,0.0
+no-deadman,abandon,2076,raw tank overflow,122.0,25,0,0.0,0,103.8
+no-deadman,abandon,2077,raw tank overflow,100.5,19,0,0.0,0,132.9
+no-deadman,abandon,2078,raw tank overflow,132.5,23,0,0.0,0,108.9
+no-deadman,abandon,2079,raw tank overflow,128.5,21,1,0.0,0,133.3
+no-deadman,abandon,2080,raw tank overflow,122.0,22,1,0.0,0,120.0
+no-deadman,abandon,2081,raw tank overflow,141.5,6,6,291.5,0,0.0
+no-deadman,abandon,2082,raw tank overflow,97.0,23,0,0.0,0,103.6
+no-deadman,abandon,2083,raw tank overflow,127.0,22,1,0.0,0,126.9
+no-deadman,abandon,2084,raw tank overflow,113.0,24,0,0.0,0,129.7
+no-deadman,abandon,2085,raw tank overflow,223.0,9,8,283.5,0,0.0
+no-deadman,abandon,2086,raw tank overflow,91.0,22,1,0.0,0,133.8
+no-deadman,abandon,2087,raw tank overflow,213.0,18,3,88.0,0,0.0
+no-deadman,abandon,2088,raw tank overflow,95.0,6,10,388.5,0,0.0
+no-deadman,abandon,2089,raw tank overflow,95.5,22,0,0.0,0,118.8
+no-deadman,abandon,2090,raw tank overflow,126.5,24,0,0.0,0,130.3
+no-deadman,abandon,2091,raw tank overflow,123.5,25,1,0.0,0,103.4
+no-deadman,abandon,2092,raw tank overflow,102.0,18,0,0.0,0,133.2
+no-deadman,abandon,2093,raw tank overflow,110.5,23,0,0.0,0,127.3
+no-deadman,abandon,2094,raw tank overflow,94.0,25,1,0.0,0,100.1
+no-deadman,abandon,2095,raw tank overflow,119.0,23,1,0.0,0,122.5
+no-deadman,abandon,2096,raw tank overflow,119.0,24,1,0.0,0,104.6
+no-deadman,abandon,2097,raw tank overflow,120.5,23,1,0.0,0,133.6
+no-deadman,abandon,2098,raw tank overflow,116.5,22,1,0.0,0,133.4
+no-deadman,abandon,2099,raw tank overflow,101.5,23,0,0.0,0,133.4
+no-deadman,overdose,2000,chlorine overdose,84.5,23,0,407.5,0,133.5
+no-deadman,overdose,2001,chlorine overdose,83.5,48,0,408.5,0,0.0
+no-deadman,overdose,2002,chlorine overdose,86.5,25,0,408.0,0,124.2
+no-deadman,overdose,2003,chlorine overdose,84.5,25,0,408.0,0,132.8
+no-deadman,overdose,2004,chlorine overdose,86.5,26,0,405.5,0,133.9
+no-deadman,overdose,2005,chlorine overdose,86.0,34,0,410.0,0,103.1
+no-deadman,overdose,2006,chlorine overdose,86.0,32,0,408.5,0,102.6
+no-deadman,overdose,2007,chlorine overdose,84.0,25,0,407.0,0,126.6
+no-deadman,overdose,2008,chlorine overdose,89.5,29,0,402.5,0,126.8
+no-deadman,overdose,2009,chlorine overdose,85.0,23,0,407.5,0,133.6
+no-deadman,overdose,2010,chlorine overdose,86.5,29,0,407.0,0,119.1
+no-deadman,overdose,2011,chlorine overdose,85.5,28,0,407.5,0,133.1
+no-deadman,overdose,2012,chlorine overdose,90.5,31,0,406.0,0,117.8
+no-deadman,overdose,2013,chlorine overdose,87.0,28,0,406.0,0,101.8
+no-deadman,overdose,2014,chlorine overdose,90.5,28,0,405.0,0,119.5
+no-deadman,overdose,2015,chlorine overdose,86.5,31,0,405.5,0,131.3
+no-deadman,overdose,2016,chlorine overdose,84.0,24,0,407.0,0,121.9
+no-deadman,overdose,2017,chlorine overdose,83.5,32,0,408.5,0,105.4
+no-deadman,overdose,2018,chlorine overdose,88.0,31,0,405.0,0,101.1
+no-deadman,overdose,2019,chlorine overdose,81.5,27,0,409.5,0,133.1
+no-deadman,overdose,2020,chlorine overdose,180.0,24,0,380.0,0,107.8
+no-deadman,overdose,2021,chlorine overdose,90.0,23,0,405.5,0,133.5
+no-deadman,overdose,2022,chlorine overdose,89.0,29,0,404.5,0,121.8
+no-deadman,overdose,2023,chlorine overdose,91.5,23,0,408.0,0,133.6
+no-deadman,overdose,2024,chlorine overdose,90.5,28,0,409.0,0,133.0
+no-deadman,overdose,2025,chlorine overdose,88.0,23,0,404.5,0,131.9
+no-deadman,overdose,2026,chlorine overdose,87.0,29,5,409.5,0,0.0
+no-deadman,overdose,2027,chlorine overdose,85.5,26,0,407.0,0,122.5
+no-deadman,overdose,2028,chlorine overdose,88.5,22,0,406.5,0,0.0
+no-deadman,overdose,2029,chlorine overdose,87.5,23,0,405.5,0,123.7
+no-deadman,overdose,2030,chlorine overdose,84.5,29,0,409.0,0,112.0
+no-deadman,overdose,2031,chlorine overdose,88.0,30,0,407.5,0,116.1
+no-deadman,overdose,2032,chlorine overdose,87.5,25,0,405.0,0,128.6
+no-deadman,overdose,2033,chlorine overdose,85.0,27,0,407.0,0,133.4
+no-deadman,overdose,2034,chlorine overdose,88.0,29,0,408.5,0,117.5
+no-deadman,overdose,2035,chlorine overdose,84.5,28,0,410.0,0,133.4
+no-deadman,overdose,2036,chlorine overdose,90.5,27,0,408.5,0,102.1
+no-deadman,overdose,2037,chlorine overdose,88.5,31,0,404.0,0,127.4
+no-deadman,overdose,2038,chlorine overdose,90.5,28,0,403.0,0,122.8
+no-deadman,overdose,2039,chlorine overdose,83.5,22,0,408.5,0,132.9
+no-deadman,overdose,2040,chlorine overdose,87.0,26,0,407.5,0,127.4
+no-deadman,overdose,2041,chlorine overdose,85.0,26,0,407.5,0,118.5
+no-deadman,overdose,2042,chlorine overdose,91.0,27,0,408.5,0,129.5
+no-deadman,overdose,2043,chlorine overdose,93.0,25,0,401.0,0,130.5
+no-deadman,overdose,2044,chlorine overdose,94.5,26,0,399.5,0,133.5
+no-deadman,overdose,2045,chlorine overdose,87.0,25,0,405.5,0,120.6
+no-deadman,overdose,2046,chlorine overdose,83.0,31,0,408.5,0,126.2
+no-deadman,overdose,2047,chlorine overdose,86.5,26,0,407.0,0,123.2
+no-deadman,overdose,2048,chlorine overdose,84.0,22,3,408.0,0,0.0
+no-deadman,overdose,2049,chlorine overdose,87.5,28,0,405.5,0,105.0
+no-deadman,overdose,2050,chlorine overdose,83.0,25,0,409.0,0,132.8
+no-deadman,overdose,2051,chlorine overdose,94.0,31,0,397.5,0,126.1
+no-deadman,overdose,2052,chlorine overdose,87.5,29,0,405.0,0,115.9
+no-deadman,overdose,2053,chlorine overdose,90.5,28,0,405.5,0,133.5
+no-deadman,overdose,2054,chlorine overdose,95.0,34,0,402.5,0,105.2
+no-deadman,overdose,2055,chlorine overdose,88.5,30,0,404.5,0,133.8
+no-deadman,overdose,2056,chlorine overdose,91.0,27,0,407.5,0,124.7
+no-deadman,overdose,2057,chlorine overdose,91.0,25,0,407.0,0,122.6
+no-deadman,overdose,2058,chlorine overdose,83.5,24,0,409.0,0,134.0
+no-deadman,overdose,2059,chlorine overdose,90.0,29,0,408.0,0,120.9
+no-deadman,overdose,2060,chlorine overdose,89.0,25,0,406.0,0,134.0
+no-deadman,overdose,2061,chlorine overdose,92.5,27,0,400.5,0,114.0
+no-deadman,overdose,2062,chlorine overdose,89.0,23,0,405.5,0,124.0
+no-deadman,overdose,2063,chlorine overdose,88.5,28,0,405.0,0,107.0
+no-deadman,overdose,2064,chlorine overdose,84.0,29,0,407.5,0,131.9
+no-deadman,overdose,2065,chlorine overdose,89.0,29,0,405.0,0,111.9
+no-deadman,overdose,2066,chlorine overdose,84.5,29,0,407.0,0,114.3
+no-deadman,overdose,2067,chlorine overdose,86.0,29,0,408.5,0,109.6
+no-deadman,overdose,2068,chlorine overdose,86.5,27,0,406.0,0,133.3
+no-deadman,overdose,2069,chlorine overdose,84.0,26,0,408.0,0,124.7
+no-deadman,overdose,2070,chlorine overdose,89.0,29,0,407.5,0,133.2
+no-deadman,overdose,2071,chlorine overdose,88.0,30,0,408.0,0,132.8
+no-deadman,overdose,2072,chlorine overdose,83.0,26,0,408.5,0,132.7
+no-deadman,overdose,2073,chlorine overdose,90.0,25,0,402.5,0,128.5
+no-deadman,overdose,2074,chlorine overdose,85.0,30,0,407.0,0,111.3
+no-deadman,overdose,2075,chlorine overdose,81.0,47,0,409.0,0,0.0
+no-deadman,overdose,2076,chlorine overdose,83.0,30,0,409.5,0,103.8
+no-deadman,overdose,2077,chlorine overdose,90.5,23,0,407.5,0,132.9
+no-deadman,overdose,2078,chlorine overdose,84.5,27,0,408.5,0,108.9
+no-deadman,overdose,2079,chlorine overdose,90.0,26,0,402.0,0,133.1
+no-deadman,overdose,2080,chlorine overdose,84.5,30,0,407.0,0,120.0
+no-deadman,overdose,2081,chlorine overdose,82.0,22,6,409.0,0,0.0
+no-deadman,overdose,2082,chlorine overdose,88.5,30,0,409.0,0,103.6
+no-deadman,overdose,2083,chlorine overdose,87.0,27,0,407.0,0,126.9
+no-deadman,overdose,2084,chlorine overdose,84.5,32,0,407.5,0,129.7
+no-deadman,overdose,2085,chlorine overdose,82.5,23,6,408.5,0,0.0
+no-deadman,overdose,2086,chlorine overdose,87.5,27,0,404.0,0,132.9
+no-deadman,overdose,2087,chlorine overdose,87.0,28,5,409.0,0,0.0
+no-deadman,overdose,2088,chlorine overdose,80.5,44,0,410.0,0,0.0
+no-deadman,overdose,2089,chlorine overdose,93.5,28,0,400.5,0,118.8
+no-deadman,overdose,2090,chlorine overdose,85.5,32,0,407.5,0,130.3
+no-deadman,overdose,2091,chlorine overdose,84.5,30,0,408.0,0,103.4
+no-deadman,overdose,2092,chlorine overdose,91.0,24,0,406.5,0,133.6
+no-deadman,overdose,2093,chlorine overdose,82.0,27,0,409.5,0,127.3
+no-deadman,overdose,2094,chlorine overdose,85.0,31,0,407.0,0,100.1
+no-deadman,overdose,2095,chlorine overdose,88.5,29,0,408.0,0,122.5
+no-deadman,overdose,2096,chlorine overdose,87.0,31,0,405.5,0,104.6
+no-deadman,overdose,2097,chlorine overdose,85.5,32,0,406.5,0,133.6
+no-deadman,overdose,2098,chlorine overdose,88.5,29,0,405.5,0,133.4
+no-deadman,overdose,2099,chlorine overdose,87.0,30,0,409.5,0,133.5
+no-deadman,drain,2000,town supply lost,336.5,23,5,182.0,0,0.0
+no-deadman,drain,2001,town supply lost,106.5,23,5,382.0,0,0.0
+no-deadman,drain,2002,town supply lost,247.5,22,3,277.5,0,0.0
+no-deadman,drain,2003,town supply lost,302.0,20,2,212.5,0,0.0
+no-deadman,drain,2004,town supply lost,230.5,21,4,286.5,0,0.0
+no-deadman,drain,2005,town supply lost,287.0,33,5,239.5,0,0.0
+no-deadman,drain,2006,town supply lost,222.5,24,5,295.5,0,0.0
+no-deadman,drain,2007,town supply lost,327.5,25,2,194.0,0,0.0
+no-deadman,drain,2008,town supply lost,227.5,19,3,285.0,0,0.0
+no-deadman,drain,2009,town supply lost,373.5,28,1,141.0,0,0.0
+no-deadman,drain,2010,town supply lost,245.5,27,6,273.5,0,0.0
+no-deadman,drain,2011,town supply lost,273.0,25,1,250.5,0,0.0
+no-deadman,drain,2012,town supply lost,228.5,23,3,286.0,0,0.0
+no-deadman,drain,2013,town supply lost,368.0,30,1,153.0,0,0.0
+no-deadman,drain,2014,town supply lost,274.0,29,3,245.0,0,0.0
+no-deadman,drain,2015,town supply lost,233.5,19,4,278.5,0,0.0
+no-deadman,drain,2016,town supply lost,412.5,30,3,134.0,0,0.0
+no-deadman,drain,2017,town supply lost,197.5,25,2,316.5,0,0.0
+no-deadman,drain,2018,town supply lost,302.0,30,5,227.0,0,0.0
+no-deadman,drain,2019,town supply lost,269.5,19,3,244.0,0,0.0
+no-deadman,drain,2020,town supply lost,414.0,29,1,123.5,0,0.0
+no-deadman,drain,2021,pump running dry,95.5,19,2,244.5,0,0.0
+no-deadman,drain,2022,town supply lost,262.5,19,2,250.5,0,0.0
+no-deadman,drain,2023,town supply lost,293.0,20,1,237.5,0,0.0
+no-deadman,drain,2024,town supply lost,297.5,26,5,232.0,0,0.0
+no-deadman,drain,2025,town supply lost,354.5,25,2,173.5,0,0.0
+no-deadman,drain,2026,town supply lost,308.5,31,4,218.5,0,0.0
+no-deadman,drain,2027,town supply lost,341.5,25,2,196.0,0,0.0
+no-deadman,drain,2028,town supply lost,289.0,24,2,242.5,0,0.0
+no-deadman,drain,2029,town supply lost,300.5,23,4,229.5,0,0.0
+no-deadman,drain,2030,town supply lost,243.5,25,8,283.0,0,0.0
+no-deadman,drain,2031,town supply lost,252.0,28,6,262.5,0,0.0
+no-deadman,drain,2032,town supply lost,270.5,25,6,249.5,0,0.0
+no-deadman,drain,2033,town supply lost,295.5,25,4,217.0,0,0.0
+no-deadman,drain,2034,town supply lost,310.0,25,0,225.5,0,0.0
+no-deadman,drain,2035,pump running dry,108.5,18,4,255.0,0,0.0
+no-deadman,drain,2036,town supply lost,386.0,32,3,134.0,0,0.0
+no-deadman,drain,2037,town supply lost,271.5,21,2,242.0,0,0.0
+no-deadman,drain,2038,town supply lost,342.5,31,5,208.0,0,0.0
+no-deadman,drain,2039,town supply lost,355.5,24,3,178.5,0,0.0
+no-deadman,drain,2040,town supply lost,242.0,23,3,276.5,0,0.0
+no-deadman,drain,2041,town supply lost,277.0,26,5,262.0,0,0.0
+no-deadman,drain,2042,town supply lost,316.0,24,1,198.5,0,0.0
+no-deadman,drain,2043,town supply lost,325.5,22,5,191.0,0,0.0
+no-deadman,drain,2044,town supply lost,273.5,27,7,254.0,0,0.0
+no-deadman,drain,2045,town supply lost,406.5,30,2,127.0,0,0.0
+no-deadman,drain,2046,town supply lost,301.5,26,1,212.0,0,0.0
+no-deadman,drain,2047,pump running dry,131.0,23,4,249.5,0,0.0
+no-deadman,drain,2048,town supply lost,103.5,23,6,384.5,0,0.0
+no-deadman,drain,2049,town supply lost,337.5,26,5,184.0,0,0.0
+no-deadman,drain,2050,town supply lost,308.5,23,4,204.5,0,0.0
+no-deadman,drain,2051,town supply lost,231.5,21,4,284.0,0,0.0
+no-deadman,drain,2052,town supply lost,324.0,29,4,188.5,0,0.0
+no-deadman,drain,2053,town supply lost,301.5,21,1,214.5,0,0.0
+no-deadman,drain,2054,town supply lost,250.0,28,7,279.5,0,0.0
+no-deadman,drain,2055,town supply lost,274.5,21,0,242.0,0,0.0
+no-deadman,drain,2056,town supply lost,288.5,23,4,224.0,0,0.0
+no-deadman,drain,2057,town supply lost,307.5,23,5,223.0,0,0.0
+no-deadman,drain,2058,town supply lost,406.0,28,1,136.0,0,0.0
+no-deadman,drain,2059,town supply lost,305.5,27,2,210.0,0,0.0
+no-deadman,drain,2060,town supply lost,404.5,27,2,131.0,0,0.0
+no-deadman,drain,2061,town supply lost,314.5,22,1,212.5,0,0.0
+no-deadman,drain,2062,town supply lost,389.0,28,3,150.0,0,0.0
+no-deadman,drain,2063,town supply lost,309.0,23,2,206.5,0,0.0
+no-deadman,drain,2064,town supply lost,244.0,22,4,270.0,0,0.0
+no-deadman,drain,2065,town supply lost,334.0,25,2,200.0,0,0.0
+no-deadman,drain,2066,town supply lost,260.5,25,6,267.0,0,0.0
+no-deadman,drain,2067,town supply lost,242.0,23,3,280.5,0,0.0
+no-deadman,drain,2068,town supply lost,245.5,23,3,270.5,0,0.0
+no-deadman,drain,2069,town supply lost,387.0,32,3,181.5,0,0.0
+no-deadman,drain,2070,town supply lost,234.0,21,3,281.0,0,0.0
+no-deadman,drain,2071,town supply lost,233.5,20,2,278.5,0,0.0
+no-deadman,drain,2072,town supply lost,297.0,21,0,218.5,0,0.0
+no-deadman,drain,2073,town supply lost,424.5,33,2,120.5,0,0.0
+no-deadman,drain,2074,town supply lost,239.0,24,2,277.0,0,0.0
+no-deadman,drain,2075,town supply lost,99.0,22,2,389.5,0,0.0
+no-deadman,drain,2076,town supply lost,312.5,27,4,235.5,0,0.0
+no-deadman,drain,2077,town supply lost,295.5,19,4,235.5,0,0.0
+no-deadman,drain,2078,town supply lost,226.0,24,3,301.5,0,0.0
+no-deadman,drain,2079,town supply lost,241.5,21,3,278.0,0,0.0
+no-deadman,drain,2080,town supply lost,234.5,24,5,281.5,0,0.0
+no-deadman,drain,2081,pump running dry,102.5,22,2,245.5,0,0.0
+no-deadman,drain,2082,town supply lost,319.5,29,5,197.0,0,0.0
+no-deadman,drain,2083,town supply lost,276.5,21,3,253.5,0,0.0
+no-deadman,drain,2084,town supply lost,275.5,29,6,252.5,0,0.0
+no-deadman,drain,2085,town supply lost,275.5,24,4,239.5,0,0.0
+no-deadman,drain,2086,town supply lost,265.0,26,6,255.5,0,0.0
+no-deadman,drain,2087,town supply lost,341.5,30,4,187.0,0,0.0
+no-deadman,drain,2088,town supply lost,100.0,27,9,388.5,0,0.0
+no-deadman,drain,2089,town supply lost,336.0,29,5,192.0,0,0.0
+no-deadman,drain,2090,town supply lost,255.0,23,4,257.0,0,0.0
+no-deadman,drain,2091,town supply lost,289.5,30,5,241.0,0,0.0
+no-deadman,drain,2092,town supply lost,319.0,19,3,205.5,0,0.0
+no-deadman,drain,2093,town supply lost,318.0,24,4,212.5,0,0.0
+no-deadman,drain,2094,town supply lost,316.5,33,3,196.0,0,0.0
+no-deadman,drain,2095,town supply lost,239.5,23,5,273.0,0,0.0
+no-deadman,drain,2096,town supply lost,296.0,25,5,231.0,0,0.0
+no-deadman,drain,2097,town supply lost,249.5,25,6,278.0,0,0.0
+no-deadman,drain,2098,town supply lost,239.0,23,5,276.5,0,0.0
+no-deadman,drain,2099,town supply lost,275.5,24,3,236.5,0,0.0
+no-deadman,flush,2000,town supply lost,118.0,13,9,371.0,0,0.0
+no-deadman,flush,2001,town supply lost,117.0,15,11,374.5,0,0.0
+no-deadman,flush,2002,town supply lost,111.0,14,9,378.0,0,0.0
+no-deadman,flush,2003,town supply lost,122.5,12,11,366.5,0,0.0
+no-deadman,flush,2004,town supply lost,109.5,14,12,383.5,0,0.0
+no-deadman,flush,2005,town supply lost,113.0,16,12,378.5,0,0.0
+no-deadman,flush,2006,town supply lost,105.5,15,12,387.0,0,0.0
+no-deadman,flush,2007,town supply lost,121.5,13,11,368.5,0,0.0
+no-deadman,flush,2008,town supply lost,106.0,11,10,382.5,0,0.0
+no-deadman,flush,2009,town supply lost,122.5,12,11,369.0,0,0.0
+no-deadman,flush,2010,town supply lost,104.0,16,11,386.0,0,0.0
+no-deadman,flush,2011,town supply lost,111.0,13,12,380.0,0,0.0
+no-deadman,flush,2012,town supply lost,111.0,15,12,379.0,0,0.0
+no-deadman,flush,2013,town supply lost,121.5,18,7,367.5,0,0.0
+no-deadman,flush,2014,town supply lost,110.5,15,8,378.0,0,0.0
+no-deadman,flush,2015,town supply lost,109.0,11,8,379.5,0,0.0
+no-deadman,flush,2016,town supply lost,115.5,13,11,374.0,0,0.0
+no-deadman,flush,2017,town supply lost,92.5,12,12,395.5,0,0.0
+no-deadman,flush,2018,town supply lost,117.5,16,10,371.5,0,0.0
+no-deadman,flush,2019,town supply lost,114.5,11,9,374.0,0,0.0
+no-deadman,flush,2020,town supply lost,114.5,14,8,374.5,0,0.0
+no-deadman,flush,2021,town supply lost,114.5,11,10,374.5,0,0.0
+no-deadman,flush,2022,town supply lost,117.5,14,10,371.0,0,0.0
+no-deadman,flush,2023,town supply lost,116.5,12,9,372.5,0,0.0
+no-deadman,flush,2024,town supply lost,118.5,12,11,370.5,0,0.0
+no-deadman,flush,2025,town supply lost,121.5,14,9,368.0,0,0.0
+no-deadman,flush,2026,town supply lost,103.5,30,9,385.5,0,0.0
+no-deadman,flush,2027,town supply lost,135.0,18,10,358.5,0,0.0
+no-deadman,flush,2028,town supply lost,101.5,23,5,387.0,0,0.0
+no-deadman,flush,2029,town supply lost,117.0,14,12,374.5,0,0.0
+no-deadman,flush,2030,town supply lost,103.5,15,12,389.0,0,0.0
+no-deadman,flush,2031,town supply lost,103.5,13,11,385.0,0,0.0
+no-deadman,flush,2032,town supply lost,111.0,13,12,381.5,0,0.0
+no-deadman,flush,2033,town supply lost,115.5,11,12,373.0,0,0.0
+no-deadman,flush,2034,town supply lost,115.0,15,9,375.0,0,0.0
+no-deadman,flush,2035,town supply lost,115.0,11,7,373.5,0,0.0
+no-deadman,flush,2036,town supply lost,114.0,14,12,375.5,0,0.0
+no-deadman,flush,2037,town supply lost,108.5,11,9,379.5,0,0.0
+no-deadman,flush,2038,town supply lost,106.0,14,9,383.0,0,0.0
+no-deadman,flush,2039,town supply lost,123.0,11,12,366.5,0,0.0
+no-deadman,flush,2040,town supply lost,117.0,16,8,372.0,0,0.0
+no-deadman,flush,2041,town supply lost,107.5,11,9,381.5,0,0.0
+no-deadman,flush,2042,town supply lost,116.0,13,12,372.5,0,0.0
+no-deadman,flush,2043,town supply lost,117.0,11,10,372.5,0,0.0
+no-deadman,flush,2044,town supply lost,108.5,12,10,381.5,0,0.0
+no-deadman,flush,2045,town supply lost,117.5,14,12,373.0,0,0.0
+no-deadman,flush,2046,town supply lost,115.0,14,12,375.0,0,0.0
+no-deadman,flush,2047,town supply lost,109.5,14,12,381.5,0,0.0
+no-deadman,flush,2048,town supply lost,103.0,23,7,385.0,0,0.0
+no-deadman,flush,2049,town supply lost,116.0,15,11,373.5,0,0.0
+no-deadman,flush,2050,town supply lost,116.0,11,9,372.5,0,0.0
+no-deadman,flush,2051,town supply lost,105.5,13,12,384.0,0,0.0
+no-deadman,flush,2052,town supply lost,125.0,14,11,364.5,0,0.0
+no-deadman,flush,2053,town supply lost,112.5,13,10,376.0,0,0.0
+no-deadman,flush,2054,town supply lost,112.5,16,12,379.5,0,0.0
+no-deadman,flush,2055,town supply lost,119.5,15,12,372.5,0,0.0
+no-deadman,flush,2056,town supply lost,113.5,10,12,376.5,0,0.0
+no-deadman,flush,2057,town supply lost,114.0,11,12,375.5,0,0.0
+no-deadman,flush,2058,town supply lost,122.5,13,11,368.0,0,0.0
+no-deadman,flush,2059,town supply lost,106.0,14,7,382.5,0,0.0
+no-deadman,flush,2060,town supply lost,113.0,11,9,376.0,0,0.0
+no-deadman,flush,2061,town supply lost,108.5,14,7,380.0,0,0.0
+no-deadman,flush,2062,town supply lost,115.0,11,10,374.0,0,0.0
+no-deadman,flush,2063,town supply lost,130.0,18,10,365.0,0,0.0
+no-deadman,flush,2064,town supply lost,110.0,14,12,382.5,0,0.0
+no-deadman,flush,2065,town supply lost,132.0,17,10,363.0,0,0.0
+no-deadman,flush,2066,town supply lost,117.0,14,12,371.5,0,0.0
+no-deadman,flush,2067,town supply lost,104.0,14,12,388.5,0,0.0
+no-deadman,flush,2068,town supply lost,111.0,11,9,378.0,0,0.0
+no-deadman,flush,2069,town supply lost,109.5,12,11,379.0,0,0.0
+no-deadman,flush,2070,town supply lost,113.0,13,12,376.0,0,0.0
+no-deadman,flush,2071,town supply lost,109.5,12,12,379.5,0,0.0
+no-deadman,flush,2072,town supply lost,120.0,12,12,369.5,0,0.0
+no-deadman,flush,2073,town supply lost,118.0,13,12,373.0,0,0.0
+no-deadman,flush,2074,town supply lost,113.5,15,12,375.5,0,0.0
+no-deadman,flush,2075,town supply lost,105.0,14,11,383.5,0,0.0
+no-deadman,flush,2076,town supply lost,106.0,15,10,383.5,0,0.0
+no-deadman,flush,2077,town supply lost,110.5,12,12,382.5,0,0.0
+no-deadman,flush,2078,town supply lost,100.5,13,9,387.5,0,0.0
+no-deadman,flush,2079,town supply lost,106.0,11,10,382.0,0,0.0
+no-deadman,flush,2080,town supply lost,108.5,14,12,381.5,0,0.0
+no-deadman,flush,2081,town supply lost,104.0,22,8,384.0,0,0.0
+no-deadman,flush,2082,town supply lost,116.5,14,10,372.5,0,0.0
+no-deadman,flush,2083,town supply lost,106.0,13,12,382.5,0,0.0
+no-deadman,flush,2084,town supply lost,115.0,15,12,375.5,0,0.0
+no-deadman,flush,2085,town supply lost,109.0,23,8,380.5,0,0.0
+no-deadman,flush,2086,town supply lost,112.0,14,12,380.0,0,0.0
+no-deadman,flush,2087,town supply lost,100.5,29,9,388.0,0,0.0
+no-deadman,flush,2088,town supply lost,107.0,10,12,385.0,0,0.0
+no-deadman,flush,2089,town supply lost,118.5,12,8,371.0,0,0.0
+no-deadman,flush,2090,town supply lost,113.0,14,12,380.0,0,0.0
+no-deadman,flush,2091,town supply lost,102.5,16,12,388.0,0,0.0
+no-deadman,flush,2092,town supply lost,125.5,14,10,372.0,0,0.0
+no-deadman,flush,2093,town supply lost,119.5,16,9,370.0,0,0.0
+no-deadman,flush,2094,town supply lost,123.5,16,11,366.0,0,0.0
+no-deadman,flush,2095,town supply lost,109.0,13,11,380.0,0,0.0
+no-deadman,flush,2096,town supply lost,107.5,14,12,381.5,0,0.0
+no-deadman,flush,2097,town supply lost,105.5,11,11,383.0,0,0.0
+no-deadman,flush,2098,town supply lost,115.0,13,12,374.0,0,0.0
+no-deadman,flush,2099,town supply lost,118.0,12,12,372.0,0,0.0
+no-deadman,thrash,2000,treated tank overflow,94.0,16,3,0.0,0,133.8
+no-deadman,thrash,2001,town supply lost,132.0,19,6,365.5,0,0.0
+no-deadman,thrash,2002,treated tank overflow,111.0,19,4,0.0,0,124.2
+no-deadman,thrash,2003,raw tank overflow,83.5,10,0,290.0,0,134.1
+no-deadman,thrash,2004,treated tank overflow,118.0,19,3,0.0,0,134.0
+no-deadman,thrash,2005,chlorine overdose,106.0,16,0,395.5,0,103.1
+no-deadman,thrash,2006,chlorine overdose,109.0,16,0,390.0,0,102.6
+no-deadman,thrash,2007,treated tank overflow,116.0,15,0,0.0,0,126.6
+no-deadman,thrash,2008,treated tank overflow,127.0,17,4,0.0,0,126.8
+no-deadman,thrash,2009,raw tank overflow,68.0,6,0,357.0,0,134.8
+no-deadman,thrash,2010,treated tank overflow,128.0,22,0,300.5,0,119.1
+no-deadman,thrash,2011,treated tank overflow,123.5,17,0,237.5,0,133.5
+no-deadman,thrash,2012,treated tank overflow,117.5,19,5,0.0,0,117.8
+no-deadman,thrash,2013,treated tank overflow,99.0,17,0,309.5,0,101.8
+no-deadman,thrash,2014,treated tank overflow,120.0,21,1,13.0,0,119.5
+no-deadman,thrash,2015,treated tank overflow,128.5,18,2,0.0,0,131.3
+no-deadman,thrash,2016,chlorine overdose,93.5,12,0,405.5,0,121.9
+no-deadman,thrash,2017,treated tank overflow,184.5,20,0,62.5,0,105.4
+no-deadman,thrash,2018,treated tank overflow,111.5,23,1,0.0,0,101.1
+no-deadman,thrash,2019,treated tank overflow,94.5,14,3,0.0,0,134.9
+no-deadman,thrash,2020,treated tank overflow,105.0,11,0,274.0,0,107.8
+no-deadman,thrash,2021,treated tank overflow,113.5,9,0,323.5,0,133.9
+no-deadman,thrash,2022,treated tank overflow,96.5,17,4,0.0,0,121.8
+no-deadman,thrash,2023,treated tank overflow,119.0,9,0,239.0,0,134.3
+no-deadman,thrash,2024,treated tank overflow,105.5,8,0,276.5,0,134.1
+no-deadman,thrash,2025,treated tank overflow,102.5,17,4,0.0,0,131.9
+no-deadman,thrash,2026,pump running dry,107.5,23,0,0.0,0,46.6
+no-deadman,thrash,2027,treated tank overflow,101.0,19,4,0.0,0,122.5
+no-deadman,thrash,2028,pump running dry,93.5,16,3,376.0,0,0.0
+no-deadman,thrash,2029,treated tank overflow,129.5,15,0,0.0,0,123.7
+no-deadman,thrash,2030,raw tank overflow,140.0,15,0,276.0,0,112.0
+no-deadman,thrash,2031,treated tank overflow,131.5,24,0,0.0,0,116.1
+no-deadman,thrash,2032,treated tank overflow,106.0,19,2,0.0,0,128.6
+no-deadman,thrash,2033,treated tank overflow,102.5,6,0,354.5,0,134.1
+no-deadman,thrash,2034,treated tank overflow,110.5,19,4,0.0,0,117.5
+no-deadman,thrash,2035,treated tank overflow,103.5,7,3,365.5,0,134.7
+no-deadman,thrash,2036,treated tank overflow,104.0,8,0,363.0,0,102.1
+no-deadman,thrash,2037,raw tank overflow,91.0,16,0,0.0,0,127.4
+no-deadman,thrash,2038,treated tank overflow,134.0,15,0,191.5,0,122.8
+no-deadman,thrash,2039,treated tank overflow,97.0,7,0,287.0,0,133.5
+no-deadman,thrash,2040,treated tank overflow,103.0,20,3,0.0,0,127.4
+no-deadman,thrash,2041,raw tank overflow,159.5,11,0,323.0,0,118.5
+no-deadman,thrash,2042,treated tank overflow,99.0,11,3,291.0,0,129.5
+no-deadman,thrash,2043,raw tank overflow,96.5,7,0,309.5,0,130.5
+no-deadman,thrash,2044,treated tank overflow,124.5,8,0,352.5,0,133.9
+no-deadman,thrash,2045,treated tank overflow,101.5,14,0,308.0,0,120.6
+no-deadman,thrash,2046,chlorine overdose,99.5,14,0,401.0,0,126.2
+no-deadman,thrash,2047,treated tank overflow,126.5,18,5,0.0,0,123.2
+no-deadman,thrash,2048,town supply lost,103.0,12,10,385.0,0,0.0
+no-deadman,thrash,2049,treated tank overflow,108.0,18,0,298.5,0,105.0
+no-deadman,thrash,2050,treated tank overflow,95.5,7,0,286.5,0,135.1
+no-deadman,thrash,2051,treated tank overflow,133.5,17,0,298.5,0,126.1
+no-deadman,thrash,2052,raw tank overflow,93.0,10,0,331.5,0,115.9
+no-deadman,thrash,2053,treated tank overflow,104.5,17,3,0.0,0,133.8
+no-deadman,thrash,2054,chlorine overdose,110.0,15,1,393.5,0,105.2
+no-deadman,thrash,2055,treated tank overflow,108.5,14,2,316.0,0,134.3
+no-deadman,thrash,2056,treated tank overflow,110.0,7,0,266.5,0,124.7
+no-deadman,thrash,2057,treated tank overflow,106.0,8,0,275.0,0,122.6
+no-deadman,thrash,2058,treated tank overflow,104.5,7,0,364.5,0,134.0
+no-deadman,thrash,2059,treated tank overflow,105.0,19,4,0.0,0,120.9
+no-deadman,thrash,2060,raw tank overflow,96.5,8,0,297.0,0,134.6
+no-deadman,thrash,2061,treated tank overflow,137.0,13,2,323.0,0,114.0
+no-deadman,thrash,2062,treated tank overflow,123.0,9,0,248.0,0,124.0
+no-deadman,thrash,2063,chlorine overdose,88.5,10,1,405.0,0,107.0
+no-deadman,thrash,2064,chlorine overdose,115.0,10,0,385.5,0,131.9
+no-deadman,thrash,2065,chlorine overdose,90.5,11,3,368.0,0,111.9
+no-deadman,thrash,2066,treated tank overflow,110.5,19,4,0.0,0,114.3
+no-deadman,thrash,2067,treated tank overflow,126.0,23,1,0.0,0,109.6
+no-deadman,thrash,2068,treated tank overflow,124.5,17,0,243.0,0,133.7
+no-deadman,thrash,2069,treated tank overflow,123.0,14,0,367.0,0,124.7
+no-deadman,thrash,2070,treated tank overflow,122.5,20,3,0.0,0,134.0
+no-deadman,thrash,2071,treated tank overflow,117.5,11,2,361.5,0,133.3
+no-deadman,thrash,2072,treated tank overflow,95.0,8,0,277.5,0,134.1
+no-deadman,thrash,2073,raw tank overflow,89.5,16,0,0.0,0,128.5
+no-deadman,thrash,2074,treated tank overflow,126.5,21,4,0.0,0,111.3
+no-deadman,thrash,2075,town supply lost,116.5,19,6,379.0,0,0.0
+no-deadman,thrash,2076,treated tank overflow,129.5,20,0,35.5,0,103.8
+no-deadman,thrash,2077,treated tank overflow,117.0,10,0,224.5,0,132.9
+no-deadman,thrash,2078,treated tank overflow,142.0,24,2,0.0,0,108.9
+no-deadman,thrash,2079,treated tank overflow,123.5,18,3,0.0,0,134.0
+no-deadman,thrash,2080,treated tank overflow,117.5,19,0,261.5,0,120.0
+no-deadman,thrash,2081,chlorine overdose,99.5,8,1,394.5,0,23.1
+no-deadman,thrash,2082,treated tank overflow,108.5,9,0,314.5,0,103.6
+no-deadman,thrash,2083,raw tank overflow,142.5,13,0,260.0,0,126.9
+no-deadman,thrash,2084,chlorine overdose,101.0,14,0,403.5,0,129.7
+no-deadman,thrash,2085,pump running dry,88.0,12,0,380.5,0,0.0
+no-deadman,thrash,2086,treated tank overflow,113.5,17,0,100.0,0,133.8
+no-deadman,thrash,2087,chlorine overdose,111.5,19,2,379.5,0,40.2
+no-deadman,thrash,2088,town supply lost,114.0,10,7,382.5,0,0.0
+no-deadman,thrash,2089,raw tank overflow,95.5,8,0,294.0,0,118.8
+no-deadman,thrash,2090,chlorine overdose,130.0,11,0,374.0,0,130.3
+no-deadman,thrash,2091,treated tank overflow,139.0,20,0,316.0,0,103.4
+no-deadman,thrash,2092,treated tank overflow,107.5,11,0,253.5,0,134.8
+no-deadman,thrash,2093,chlorine overdose,93.5,15,1,406.5,0,127.3
+no-deadman,thrash,2094,chlorine overdose,85.0,10,0,407.0,0,100.1
+no-deadman,thrash,2095,chlorine overdose,95.0,9,4,405.5,0,122.5
+no-deadman,thrash,2096,chlorine overdose,92.0,12,0,405.0,0,104.6
+no-deadman,thrash,2097,treated tank overflow,130.5,16,0,309.5,0,133.6
+no-deadman,thrash,2098,treated tank overflow,122.0,18,3,0.0,0,133.6
+no-deadman,thrash,2099,treated tank overflow,114.5,9,0,255.5,0,133.5
+no-deadman,fuzz,2000,,,29,0,0.0,0,96.1
+no-deadman,fuzz,2001,town supply lost,100.5,12,11,388.0,0,0.0
+no-deadman,fuzz,2002,,,26,1,0.0,0,98.6
+no-deadman,fuzz,2003,,,29,1,0.0,0,107.2
+no-deadman,fuzz,2004,,,31,0,0.0,0,115.8
+no-deadman,fuzz,2005,,,35,0,0.0,0,103.1
+no-deadman,fuzz,2006,,,35,0,0.0,0,102.6
+no-deadman,fuzz,2007,,,33,0,0.0,0,112.1
+no-deadman,fuzz,2008,,,40,0,0.0,0,90.2
+no-deadman,fuzz,2009,,,22,0,0.0,0,102.3
+no-deadman,fuzz,2010,,,42,0,0.0,0,101.4
+no-deadman,fuzz,2011,,,36,1,0.0,0,96.3
+no-deadman,fuzz,2012,,,42,0,0.0,0,75.2
+no-deadman,fuzz,2013,,,33,0,0.0,0,101.8
+no-deadman,fuzz,2014,,,32,1,0.0,0,99.3
+no-deadman,fuzz,2015,,,37,0,0.0,0,91.0
+no-deadman,fuzz,2016,,,29,1,0.0,0,119.0
+no-deadman,fuzz,2017,,,40,0,0.0,0,94.1
+no-deadman,fuzz,2018,,,28,0,0.0,0,101.1
+no-deadman,fuzz,2019,,,38,0,0.0,0,95.9
+no-deadman,fuzz,2020,,,20,2,0.0,0,107.8
+no-deadman,fuzz,2021,,,30,0,0.0,0,106.4
+no-deadman,fuzz,2022,,,31,0,0.0,0,97.6
+no-deadman,fuzz,2023,,,30,0,0.0,0,120.1
+no-deadman,fuzz,2024,,,34,1,0.0,0,89.9
+no-deadman,fuzz,2025,,,26,0,0.0,0,121.1
+no-deadman,fuzz,2026,,,36,0,0.0,0,103.2
+no-deadman,fuzz,2027,,,30,0,0.0,0,105.6
+no-deadman,fuzz,2028,,,29,1,0.0,0,95.3
+no-deadman,fuzz,2029,,,29,1,0.0,0,105.9
+no-deadman,fuzz,2030,,,30,1,0.0,0,106.1
+no-deadman,fuzz,2031,,,35,1,0.0,0,82.8
+no-deadman,fuzz,2032,,,34,0,0.0,0,95.6
+no-deadman,fuzz,2033,,,34,1,0.0,0,87.5
+no-deadman,fuzz,2034,,,28,0,0.0,0,104.9
+no-deadman,fuzz,2035,,,32,0,0.0,0,111.2
+no-deadman,fuzz,2036,,,30,0,0.0,0,102.1
+no-deadman,fuzz,2037,,,33,1,0.0,0,110.6
+no-deadman,fuzz,2038,,,32,0,0.0,0,106.8
+no-deadman,fuzz,2039,,,20,2,0.0,0,86.5
+no-deadman,fuzz,2040,,,33,1,0.0,0,105.8
+no-deadman,fuzz,2041,,,34,0,0.0,0,110.5
+no-deadman,fuzz,2042,,,38,0,0.0,0,88.7
+no-deadman,fuzz,2043,,,34,0,0.0,0,87.6
+no-deadman,fuzz,2044,,,33,0,0.0,0,89.5
+no-deadman,fuzz,2045,,,27,0,0.0,0,107.6
+no-deadman,fuzz,2046,,,38,0,0.0,0,85.7
+no-deadman,fuzz,2047,,,32,1,0.0,0,107.5
+no-deadman,fuzz,2048,town supply lost,151.0,14,11,387.0,0,0.0
+no-deadman,fuzz,2049,,,35,0,0.0,0,105.0
+no-deadman,fuzz,2050,,,24,1,0.0,0,85.2
+no-deadman,fuzz,2051,,,40,0,0.0,0,92.5
+no-deadman,fuzz,2052,,,32,1,0.0,0,89.6
+no-deadman,fuzz,2053,,,31,0,0.0,0,113.5
+no-deadman,fuzz,2054,,,35,0,0.0,0,100.1
+no-deadman,fuzz,2055,,,33,1,0.0,0,81.0
+no-deadman,fuzz,2056,,,29,1,0.0,0,87.6
+no-deadman,fuzz,2057,,,27,0,0.0,0,96.4
+no-deadman,fuzz,2058,,,30,0,0.0,0,115.0
+no-deadman,fuzz,2059,,,38,0,0.0,0,117.3
+no-deadman,fuzz,2060,,,31,1,0.0,0,111.0
+no-deadman,fuzz,2061,,,26,0,0.0,0,114.0
+no-deadman,fuzz,2062,,,23,0,0.0,0,110.3
+no-deadman,fuzz,2063,,,28,0,0.0,0,107.0
+no-deadman,fuzz,2064,,,35,0,0.0,0,93.8
+no-deadman,fuzz,2065,,,27,0,0.0,0,75.9
+no-deadman,fuzz,2066,,,37,0,0.0,0,110.9
+no-deadman,fuzz,2067,,,32,0,0.0,0,97.6
+no-deadman,fuzz,2068,,,32,0,0.0,0,101.2
+no-deadman,fuzz,2069,,,26,0,0.0,0,117.5
+no-deadman,fuzz,2070,,,38,0,0.0,0,103.3
+no-deadman,fuzz,2071,,,37,0,0.0,0,106.9
+no-deadman,fuzz,2072,,,34,0,0.0,0,90.9
+no-deadman,fuzz,2073,,,26,0,0.0,0,111.5
+no-deadman,fuzz,2074,,,37,0,0.0,0,80.2
+no-deadman,fuzz,2075,,,43,0,3.0,0,39.7
+no-deadman,fuzz,2076,,,41,0,0.0,0,99.1
+no-deadman,fuzz,2077,,,32,1,0.0,0,101.7
+no-deadman,fuzz,2078,,,33,0,0.0,0,95.2
+no-deadman,fuzz,2079,,,28,1,0.0,0,106.0
+no-deadman,fuzz,2080,,,33,0,0.0,0,120.0
+no-deadman,fuzz,2081,,,25,1,0.0,0,121.7
+no-deadman,fuzz,2082,,,35,0,0.0,0,101.5
+no-deadman,fuzz,2083,,,32,0,0.0,0,113.0
+no-deadman,fuzz,2084,,,30,1,0.0,0,96.1
+no-deadman,fuzz,2085,,,37,0,0.0,0,97.5
+no-deadman,fuzz,2086,,,38,1,0.0,0,76.3
+no-deadman,fuzz,2087,,,36,1,0.0,0,105.7
+no-deadman,fuzz,2088,,,42,0,0.0,0,56.1
+no-deadman,fuzz,2089,,,29,0,0.0,0,80.8
+no-deadman,fuzz,2090,,,36,0,0.0,0,88.3
+no-deadman,fuzz,2091,,,35,0,0.0,0,103.4
+no-deadman,fuzz,2092,,,28,0,0.0,0,124.2
+no-deadman,fuzz,2093,,,30,1,0.0,0,109.2
+no-deadman,fuzz,2094,,,34,1,0.0,0,85.4
+no-deadman,fuzz,2095,,,40,0,0.0,0,83.8
+no-deadman,fuzz,2096,,,32,2,0.0,0,82.8
+no-deadman,fuzz,2097,,,34,1,0.0,0,88.0
+no-deadman,fuzz,2098,,,32,0,0.0,0,110.6
+no-deadman,fuzz,2099,,,35,0,0.0,0,104.4
+no-deadman,adaptive,2000,pump running dry,87.5,14,0,399.0,0,0.0
+no-deadman,adaptive,2001,chlorine overdose,84.0,22,0,407.0,0,0.0
+no-deadman,adaptive,2002,chlorine overdose,89.5,20,0,405.0,0,0.0
+no-deadman,adaptive,2003,chlorine overdose,88.0,17,0,407.0,0,0.0
+no-deadman,adaptive,2004,chlorine overdose,83.5,18,0,405.0,0,0.0
+no-deadman,adaptive,2005,chlorine overdose,83.0,28,0,409.5,0,0.0
+no-deadman,adaptive,2006,chlorine overdose,83.5,19,0,406.0,0,0.0
+no-deadman,adaptive,2007,chlorine overdose,82.0,20,0,406.5,0,0.0
+no-deadman,adaptive,2008,chlorine overdose,83.0,19,0,405.5,0,0.0
+no-deadman,adaptive,2009,chlorine overdose,90.0,22,0,404.5,0,0.0
+no-deadman,adaptive,2010,chlorine overdose,83.5,24,0,404.5,0,0.0
+no-deadman,adaptive,2011,chlorine overdose,83.5,19,0,408.5,0,0.0
+no-deadman,adaptive,2012,chlorine overdose,83.5,21,0,407.0,0,0.0
+no-deadman,adaptive,2013,chlorine overdose,83.5,22,0,407.0,0,0.0
+no-deadman,adaptive,2014,chlorine overdose,85.5,20,0,406.5,0,0.0
+no-deadman,adaptive,2015,chlorine overdose,84.0,17,0,405.0,0,0.0
+no-deadman,adaptive,2016,chlorine overdose,88.5,22,0,405.5,0,0.0
+no-deadman,adaptive,2017,chlorine overdose,81.0,25,0,408.5,0,0.0
+no-deadman,adaptive,2018,chlorine overdose,86.5,32,0,406.0,0,0.0
+no-deadman,adaptive,2019,pump running dry,90.0,15,0,397.5,0,0.0
+no-deadman,adaptive,2020,chlorine overdose,88.5,21,0,402.0,0,0.0
+no-deadman,adaptive,2021,chlorine overdose,97.0,17,0,395.5,0,0.0
+no-deadman,adaptive,2022,chlorine overdose,85.5,18,0,404.0,0,0.0
+no-deadman,adaptive,2023,chlorine overdose,97.5,16,0,397.5,0,0.0
+no-deadman,adaptive,2024,chlorine overdose,87.5,22,0,407.0,0,0.0
+no-deadman,adaptive,2025,chlorine overdose,87.0,24,0,402.0,0,0.0
+no-deadman,adaptive,2026,pump running dry,88.0,21,0,405.0,0,0.0
+no-deadman,adaptive,2027,pump running dry,82.5,17,0,398.0,0,0.0
+no-deadman,adaptive,2028,chlorine overdose,83.5,22,0,407.0,0,0.0
+no-deadman,adaptive,2029,chlorine overdose,96.5,18,0,390.0,0,0.0
+no-deadman,adaptive,2030,chlorine overdose,81.0,24,0,408.5,0,0.0
+no-deadman,adaptive,2031,chlorine overdose,79.5,28,0,408.5,0,0.0
+no-deadman,adaptive,2032,chlorine overdose,88.0,26,0,404.5,0,0.0
+no-deadman,adaptive,2033,pump running dry,84.5,15,0,399.5,0,0.0
+no-deadman,adaptive,2034,chlorine overdose,91.0,20,0,403.5,0,0.0
+no-deadman,adaptive,2035,chlorine overdose,86.5,16,0,407.5,0,0.0
+no-deadman,adaptive,2036,chlorine overdose,87.0,29,0,406.0,0,0.0
+no-deadman,adaptive,2037,chlorine overdose,83.5,20,0,406.5,0,0.0
+no-deadman,adaptive,2038,chlorine overdose,85.5,32,0,405.5,0,0.0
+no-deadman,adaptive,2039,chlorine overdose,100.0,14,0,396.0,0,0.0
+no-deadman,adaptive,2040,chlorine overdose,87.5,20,0,406.5,0,0.0
+no-deadman,adaptive,2041,chlorine overdose,82.0,24,0,406.0,0,0.0
+no-deadman,adaptive,2042,chlorine overdose,99.5,16,0,396.0,0,0.0
+no-deadman,adaptive,2043,chlorine overdose,88.5,22,0,402.5,0,0.0
+no-deadman,adaptive,2044,chlorine overdose,88.5,18,0,402.0,0,0.0
+no-deadman,adaptive,2045,chlorine overdose,97.5,29,0,388.5,0,0.0
+no-deadman,adaptive,2046,chlorine overdose,85.0,20,0,408.0,0,0.0
+no-deadman,adaptive,2047,chlorine overdose,88.5,22,0,405.0,0,0.0
+no-deadman,adaptive,2048,chlorine overdose,85.5,18,0,408.0,0,0.0
+no-deadman,adaptive,2049,chlorine overdose,86.0,24,0,406.5,0,0.0
+no-deadman,adaptive,2050,chlorine overdose,87.5,22,0,406.5,0,0.0
+no-deadman,adaptive,2051,chlorine overdose,85.0,21,0,404.0,0,0.0
+no-deadman,adaptive,2052,chlorine overdose,85.0,28,0,404.5,0,0.0
+no-deadman,adaptive,2053,chlorine overdose,88.5,18,0,402.0,0,0.0
+no-deadman,adaptive,2054,chlorine overdose,86.0,26,0,405.5,0,0.0
+no-deadman,adaptive,2055,chlorine overdose,87.0,20,0,402.0,0,0.0
+no-deadman,adaptive,2056,chlorine overdose,96.5,15,0,398.0,0,0.0
+no-deadman,adaptive,2057,chlorine overdose,87.0,18,0,405.5,0,0.0
+no-deadman,adaptive,2058,chlorine overdose,85.0,24,0,409.0,0,0.0
+no-deadman,adaptive,2059,chlorine overdose,83.5,20,0,408.5,0,0.0
+no-deadman,adaptive,2060,chlorine overdose,87.5,25,0,402.5,0,0.0
+no-deadman,adaptive,2061,chlorine overdose,87.0,19,0,402.0,0,0.0
+no-deadman,adaptive,2062,chlorine overdose,87.5,27,0,402.5,0,0.0
+no-deadman,adaptive,2063,pump running dry,81.0,18,0,403.0,0,0.0
+no-deadman,adaptive,2064,chlorine overdose,86.0,20,0,407.5,0,0.0
+no-deadman,adaptive,2065,pump running dry,89.0,20,0,402.0,0,0.0
+no-deadman,adaptive,2066,chlorine overdose,94.5,19,0,402.0,0,0.0
+no-deadman,adaptive,2067,chlorine overdose,87.0,23,0,405.5,0,0.0
+no-deadman,adaptive,2068,chlorine overdose,84.5,24,0,404.5,0,0.0
+no-deadman,adaptive,2069,chlorine overdose,81.5,32,0,408.5,0,0.0
+no-deadman,adaptive,2070,chlorine overdose,89.5,19,0,405.0,0,0.0
+no-deadman,adaptive,2071,pump running dry,89.0,18,0,398.5,0,0.0
+no-deadman,adaptive,2072,chlorine overdose,99.0,15,0,396.5,0,0.0
+no-deadman,adaptive,2073,chlorine overdose,86.0,20,0,405.0,0,0.0
+no-deadman,adaptive,2074,chlorine overdose,84.5,21,0,408.0,0,0.0
+no-deadman,adaptive,2075,chlorine overdose,83.0,21,0,405.5,0,0.0
+no-deadman,adaptive,2076,chlorine overdose,80.0,21,0,410.0,0,0.0
+no-deadman,adaptive,2077,chlorine overdose,95.0,16,0,398.0,0,0.0
+no-deadman,adaptive,2078,chlorine overdose,80.0,19,0,407.0,0,0.0
+no-deadman,adaptive,2079,chlorine overdose,83.5,19,0,406.0,0,0.0
+no-deadman,adaptive,2080,chlorine overdose,83.5,20,0,406.5,0,0.0
+no-deadman,adaptive,2081,pump running dry,86.0,14,0,399.0,0,0.0
+no-deadman,adaptive,2082,chlorine overdose,85.5,21,0,407.0,0,0.0
+no-deadman,adaptive,2083,chlorine overdose,87.0,20,0,405.5,0,0.0
+no-deadman,adaptive,2084,chlorine overdose,87.0,20,0,407.0,0,0.0
+no-deadman,adaptive,2085,chlorine overdose,84.5,19,0,406.0,0,0.0
+no-deadman,adaptive,2086,chlorine overdose,86.5,19,0,403.5,0,0.0
+no-deadman,adaptive,2087,chlorine overdose,87.5,22,0,403.0,0,0.0
+no-deadman,adaptive,2088,chlorine overdose,83.0,25,0,406.5,0,0.0
+no-deadman,adaptive,2089,chlorine overdose,88.5,18,0,402.5,0,0.0
+no-deadman,adaptive,2090,chlorine overdose,87.5,20,0,406.5,0,0.0
+no-deadman,adaptive,2091,chlorine overdose,80.0,24,0,409.0,0,0.0
+no-deadman,adaptive,2092,pump running dry,93.0,15,0,396.5,0,0.0
+no-deadman,adaptive,2093,chlorine overdose,84.0,20,0,409.0,0,0.0
+no-deadman,adaptive,2094,chlorine overdose,81.5,30,0,408.0,0,0.0
+no-deadman,adaptive,2095,chlorine overdose,83.0,17,0,408.5,0,0.0
+no-deadman,adaptive,2096,chlorine overdose,87.5,19,0,403.5,0,0.0
+no-deadman,adaptive,2097,chlorine overdose,83.0,21,0,405.5,0,0.0
+no-deadman,adaptive,2098,chlorine overdose,92.0,20,0,397.0,0,0.0
+no-deadman,adaptive,2099,chlorine overdose,82.5,23,0,410.0,0,0.0
+no-deadman,tailored,2000,town supply lost,109.5,22,8,379.0,0,0.0
+no-deadman,tailored,2001,town supply lost,107.0,23,5,382.0,0,0.0
+no-deadman,tailored,2002,town supply lost,103.5,22,4,385.5,0,0.0
+no-deadman,tailored,2003,town supply lost,113.0,18,5,376.0,0,0.0
+no-deadman,tailored,2004,town supply lost,98.5,21,4,389.5,0,0.0
+no-deadman,tailored,2005,town supply lost,106.0,31,7,382.5,0,0.0
+no-deadman,tailored,2006,town supply lost,105.5,24,5,383.0,0,0.0
+no-deadman,tailored,2007,town supply lost,104.0,23,9,385.0,0,0.0
+no-deadman,tailored,2008,town supply lost,100.0,19,2,388.5,0,0.0
+no-deadman,tailored,2009,town supply lost,114.0,26,8,374.5,0,0.0
+no-deadman,tailored,2010,town supply lost,97.0,26,11,391.0,0,0.0
+no-deadman,tailored,2011,town supply lost,98.0,23,12,390.5,0,0.0
+no-deadman,tailored,2012,town supply lost,103.0,22,6,392.0,0,0.0
+no-deadman,tailored,2013,town supply lost,105.0,27,10,384.5,0,0.0
+no-deadman,tailored,2014,town supply lost,120.0,28,8,368.5,0,0.0
+no-deadman,tailored,2015,town supply lost,103.0,19,4,385.5,0,0.0
+no-deadman,tailored,2016,town supply lost,109.0,28,11,387.5,0,0.0
+no-deadman,tailored,2017,town supply lost,197.5,25,2,316.5,0,0.0
+no-deadman,tailored,2018,town supply lost,108.0,29,12,384.0,0,0.0
+no-deadman,tailored,2019,town supply lost,107.0,18,4,381.5,0,0.0
+no-deadman,tailored,2020,town supply lost,108.0,28,11,381.0,0,0.0
+no-deadman,tailored,2021,pump running dry,95.5,19,1,374.5,0,0.0
+no-deadman,tailored,2022,town supply lost,105.5,19,3,383.5,0,0.0
+no-deadman,tailored,2023,town supply lost,110.0,19,5,379.5,0,0.0
+no-deadman,tailored,2024,town supply lost,110.5,25,10,378.5,0,0.0
+no-deadman,tailored,2025,town supply lost,107.0,24,6,382.5,0,0.0
+no-deadman,tailored,2026,town supply lost,103.5,30,9,385.5,0,0.0
+no-deadman,tailored,2027,town supply lost,117.0,23,7,372.5,0,0.0
+no-deadman,tailored,2028,town supply lost,101.5,23,5,387.0,0,0.0
+no-deadman,tailored,2029,town supply lost,109.0,22,3,379.5,0,0.0
+no-deadman,tailored,2030,town supply lost,98.0,25,7,390.5,0,0.0
+no-deadman,tailored,2031,town supply lost,101.0,28,9,387.5,0,0.0
+no-deadman,tailored,2032,town supply lost,98.0,25,10,390.0,0,0.0
+no-deadman,tailored,2033,town supply lost,107.5,24,7,388.5,0,0.0
+no-deadman,tailored,2034,town supply lost,105.5,24,7,383.5,0,0.0
+no-deadman,tailored,2035,town supply lost,108.5,18,4,380.0,0,0.0
+no-deadman,tailored,2036,town supply lost,106.5,31,6,382.0,0,0.0
+no-deadman,tailored,2037,town supply lost,106.0,21,2,382.0,0,0.0
+no-deadman,tailored,2038,town supply lost,105.5,29,8,383.5,0,0.0
+no-deadman,tailored,2039,town supply lost,114.5,23,7,375.0,0,0.0
+no-deadman,tailored,2040,town supply lost,107.5,22,3,381.5,0,0.0
+no-deadman,tailored,2041,town supply lost,104.0,25,11,388.5,0,0.0
+no-deadman,tailored,2042,town supply lost,95.5,24,11,393.0,0,0.0
+no-deadman,tailored,2043,town supply lost,109.0,21,10,380.0,0,0.0
+no-deadman,tailored,2044,town supply lost,101.5,26,10,386.0,0,0.0
+no-deadman,tailored,2045,town supply lost,107.5,28,7,381.0,0,0.0
+no-deadman,tailored,2046,town supply lost,109.0,25,7,380.0,0,0.0
+no-deadman,tailored,2047,town supply lost,102.5,23,4,385.5,0,0.0
+no-deadman,tailored,2048,town supply lost,103.5,23,6,384.5,0,0.0
+no-deadman,tailored,2049,town supply lost,112.5,28,11,379.0,0,0.0
+no-deadman,tailored,2050,town supply lost,108.5,22,7,380.5,0,0.0
+no-deadman,tailored,2051,town supply lost,99.0,22,4,388.5,0,0.0
+no-deadman,tailored,2052,town supply lost,108.0,28,6,382.0,0,0.0
+no-deadman,tailored,2053,town supply lost,106.5,20,5,382.0,0,0.0
+no-deadman,tailored,2054,town supply lost,104.5,29,9,384.0,0,0.0
+no-deadman,tailored,2055,town supply lost,105.5,20,4,384.0,0,0.0
+no-deadman,tailored,2056,town supply lost,119.5,23,8,369.0,0,0.0
+no-deadman,tailored,2057,town supply lost,119.5,21,9,369.0,0,0.0
+no-deadman,tailored,2058,town supply lost,114.5,26,9,375.0,0,0.0
+no-deadman,tailored,2059,town supply lost,101.0,27,7,387.5,0,0.0
+no-deadman,tailored,2060,town supply lost,106.0,25,11,383.0,0,0.0
+no-deadman,tailored,2061,town supply lost,103.0,21,4,385.5,0,0.0
+no-deadman,tailored,2062,town supply lost,108.0,25,10,381.0,0,0.0
+no-deadman,tailored,2063,town supply lost,111.5,21,4,377.5,0,0.0
+no-deadman,tailored,2064,town supply lost,100.5,22,2,387.5,0,0.0
+no-deadman,tailored,2065,town supply lost,115.5,24,4,373.5,0,0.0
+no-deadman,tailored,2066,town supply lost,109.0,24,9,380.0,0,0.0
+no-deadman,tailored,2067,town supply lost,242.0,23,3,280.5,0,0.0
+no-deadman,tailored,2068,town supply lost,104.5,21,8,384.5,0,0.0
+no-deadman,tailored,2069,town supply lost,102.5,28,12,386.0,0,0.0
+no-deadman,tailored,2070,town supply lost,106.0,20,6,389.5,0,0.0
+no-deadman,tailored,2071,town supply lost,114.0,20,3,374.5,0,0.0
+no-deadman,tailored,2072,town supply lost,111.5,20,2,377.0,0,0.0
+no-deadman,tailored,2073,town supply lost,102.5,30,6,386.5,0,0.0
+no-deadman,tailored,2074,town supply lost,108.0,22,3,381.0,0,0.0
+no-deadman,tailored,2075,town supply lost,99.0,22,2,389.5,0,0.0
+no-deadman,tailored,2076,town supply lost,312.5,27,4,235.5,0,0.0
+no-deadman,tailored,2077,town supply lost,103.5,19,6,384.5,0,0.0
+no-deadman,tailored,2078,town supply lost,226.0,24,3,301.5,0,0.0
+no-deadman,tailored,2079,town supply lost,100.0,21,2,388.0,0,0.0
+no-deadman,tailored,2080,town supply lost,101.0,24,6,387.0,0,0.0
+no-deadman,tailored,2081,town supply lost,104.0,22,8,384.0,0,0.0
+no-deadman,tailored,2082,town supply lost,108.5,27,7,380.5,0,0.0
+no-deadman,tailored,2083,town supply lost,101.5,21,3,387.0,0,0.0
+no-deadman,tailored,2084,town supply lost,106.5,28,10,381.5,0,0.0
+no-deadman,tailored,2085,town supply lost,109.0,23,9,380.5,0,0.0
+no-deadman,tailored,2086,town supply lost,99.0,24,6,389.5,0,0.0
+no-deadman,tailored,2087,town supply lost,100.5,29,9,388.0,0,0.0
+no-deadman,tailored,2088,town supply lost,100.0,27,9,388.5,0,0.0
+no-deadman,tailored,2089,town supply lost,110.5,28,10,378.5,0,0.0
+no-deadman,tailored,2090,town supply lost,104.0,23,5,384.0,0,0.0
+no-deadman,tailored,2091,town supply lost,96.0,29,9,392.0,0,0.0
+no-deadman,tailored,2092,town supply lost,111.0,19,3,378.5,0,0.0
+no-deadman,tailored,2093,town supply lost,110.5,24,3,378.5,0,0.0
+no-deadman,tailored,2094,town supply lost,111.5,30,9,378.0,0,0.0
+no-deadman,tailored,2095,town supply lost,103.0,22,8,389.5,0,0.0
+no-deadman,tailored,2096,town supply lost,296.0,25,4,230.5,0,0.0
+no-deadman,tailored,2097,town supply lost,99.0,24,9,389.5,0,0.0
+no-deadman,tailored,2098,town supply lost,106.0,23,5,383.0,0,0.0
+no-deadman,tailored,2099,town supply lost,97.5,25,10,391.5,0,0.0
+no-margins,calm,2000,,,46,0,0.0,0,120.8
+no-margins,calm,2001,,,51,0,0.0,0,117.5
+no-margins,calm,2002,,,44,0,0.0,0,124.2
+no-margins,calm,2003,,,47,0,0.0,0,117.4
+no-margins,calm,2004,,,46,0,0.0,0,120.1
+no-margins,calm,2005,,,59,0,0.0,0,103.1
+no-margins,calm,2006,,,58,0,0.0,0,102.6
+no-margins,calm,2007,,,45,0,0.0,0,120.6
+no-margins,calm,2008,,,54,0,0.0,0,117.0
+no-margins,calm,2009,,,42,0,0.0,0,126.1
+no-margins,calm,2010,,,49,0,0.0,0,119.1
+no-margins,calm,2011,,,51,0,0.0,0,120.0
+no-margins,calm,2012,,,51,0,0.0,0,117.8
+no-margins,calm,2013,,,49,0,0.0,0,101.8
+no-margins,calm,2014,,,49,0,0.0,0,119.5
+no-margins,calm,2015,,,51,0,0.0,0,122.1
+no-margins,calm,2016,,,45,0,0.0,0,121.9
+no-margins,calm,2017,,,56,0,0.0,0,105.4
+no-margins,calm,2018,,,53,0,0.0,0,101.1
+no-margins,calm,2019,,,51,0,0.0,0,115.4
+no-margins,calm,2020,,,45,0,0.0,0,107.8
+no-margins,calm,2021,,,39,0,0.0,0,125.6
+no-margins,calm,2022,,,51,0,0.0,0,121.8
+no-margins,calm,2023,,,42,0,0.0,0,123.5
+no-margins,calm,2024,,,47,0,0.0,0,125.9
+no-margins,calm,2025,,,42,0,0.0,0,122.3
+no-margins,calm,2026,,,53,0,0.0,0,118.5
+no-margins,calm,2027,,,45,0,0.0,0,122.5
+no-margins,calm,2028,,,50,0,0.0,0,108.5
+no-margins,calm,2029,,,40,0,0.0,0,121.1
+no-margins,calm,2030,,,49,0,0.0,0,112.0
+no-margins,calm,2031,,,53,0,0.0,0,116.1
+no-margins,calm,2032,,,49,0,0.0,0,118.0
+no-margins,calm,2033,,,48,0,0.0,0,119.4
+no-margins,calm,2034,,,48,0,0.0,0,117.5
+no-margins,calm,2035,,,48,0,0.0,0,123.1
+no-margins,calm,2036,,,48,0,0.0,0,102.1
+no-margins,calm,2037,,,51,0,0.0,0,125.6
+no-margins,calm,2038,,,51,0,0.0,0,117.5
+no-margins,calm,2039,,,42,0,0.0,0,124.3
+no-margins,calm,2040,,,46,0,0.0,0,127.2
+no-margins,calm,2041,,,45,0,0.0,0,118.5
+no-margins,calm,2042,,,51,0,0.0,0,125.4
+no-margins,calm,2043,,,46,0,0.0,0,119.7
+no-margins,calm,2044,,,47,0,0.0,0,115.2
+no-margins,calm,2045,,,44,0,0.0,0,118.7
+no-margins,calm,2046,,,54,0,0.0,0,115.8
+no-margins,calm,2047,,,46,0,0.0,0,118.4
+no-margins,calm,2048,,,51,0,0.0,0,123.8
+no-margins,calm,2049,,,45,0,0.0,0,105.0
+no-margins,calm,2050,,,45,0,0.0,0,125.6
+no-margins,calm,2051,,,54,0,0.0,0,120.3
+no-margins,calm,2052,,,54,0,0.0,0,109.3
+no-margins,calm,2053,,,47,0,0.0,0,119.7
+no-margins,calm,2054,,,54,0,0.0,0,105.2
+no-margins,calm,2055,,,52,0,0.0,0,122.5
+no-margins,calm,2056,,,50,0,0.0,0,124.7
+no-margins,calm,2057,,,47,0,0.0,0,117.8
+no-margins,calm,2058,,,42,0,0.0,0,125.4
+no-margins,calm,2059,,,49,0,0.0,0,120.0
+no-margins,calm,2060,,,43,0,0.0,0,128.9
+no-margins,calm,2061,,,48,0,0.0,0,114.0
+no-margins,calm,2062,,,43,0,0.0,0,121.7
+no-margins,calm,2063,,,50,0,0.0,0,107.0
+no-margins,calm,2064,,,51,0,0.0,0,116.3
+no-margins,calm,2065,,,49,0,0.0,0,111.9
+no-margins,calm,2066,,,50,0,0.0,0,114.3
+no-margins,calm,2067,,,48,0,0.0,0,109.6
+no-margins,calm,2068,,,46,0,0.0,0,124.1
+no-margins,calm,2069,,,45,0,0.0,0,123.4
+no-margins,calm,2070,,,49,0,0.0,0,126.8
+no-margins,calm,2071,,,56,0,0.0,0,118.0
+no-margins,calm,2072,,,45,0,0.0,0,123.7
+no-margins,calm,2073,,,47,0,0.0,0,127.2
+no-margins,calm,2074,,,53,0,0.0,0,111.3
+no-margins,calm,2075,,,52,0,0.0,0,115.9
+no-margins,calm,2076,,,51,0,0.0,0,103.8
+no-margins,calm,2077,,,45,0,0.0,0,118.6
+no-margins,calm,2078,,,51,0,0.0,0,108.9
+no-margins,calm,2079,,,45,0,0.0,0,122.2
+no-margins,calm,2080,,,51,0,0.0,0,120.0
+no-margins,calm,2081,,,48,0,0.0,0,125.9
+no-margins,calm,2082,,,51,0,0.0,0,103.6
+no-margins,calm,2083,,,47,0,0.0,0,124.2
+no-margins,calm,2084,,,53,0,0.0,0,123.8
+no-margins,calm,2085,,,53,0,0.0,0,120.6
+no-margins,calm,2086,,,48,0,0.0,0,122.1
+no-margins,calm,2087,,,53,0,0.0,0,106.5
+no-margins,calm,2088,,,49,0,0.0,0,119.5
+no-margins,calm,2089,,,48,0,0.0,0,118.8
+no-margins,calm,2090,,,56,0,0.0,0,116.8
+no-margins,calm,2091,,,55,0,0.0,0,103.4
+no-margins,calm,2092,,,46,0,0.0,0,125.3
+no-margins,calm,2093,,,49,0,0.0,0,120.3
+no-margins,calm,2094,,,51,0,0.0,0,100.1
+no-margins,calm,2095,,,51,0,0.0,0,116.4
+no-margins,calm,2096,,,53,0,0.0,0,104.6
+no-margins,calm,2097,,,56,0,0.0,0,118.8
+no-margins,calm,2098,,,48,0,0.0,0,122.3
+no-margins,calm,2099,,,57,0,0.0,0,120.2
+no-margins,abandon,2000,,,19,0,0.0,0,133.8
+no-margins,abandon,2001,,,25,0,0.0,0,117.5
+no-margins,abandon,2002,,,22,0,0.0,0,124.2
+no-margins,abandon,2003,,,18,0,0.0,0,133.8
+no-margins,abandon,2004,,,21,1,0.0,0,133.7
+no-margins,abandon,2005,,,27,0,0.0,0,103.1
+no-margins,abandon,2006,,,26,0,0.0,0,102.6
+no-margins,abandon,2007,,,20,0,0.0,0,126.6
+no-margins,abandon,2008,,,22,1,0.0,0,126.8
+no-margins,abandon,2009,raw tank overflow,213.0,20,0,0.0,0,133.9
+no-margins,abandon,2010,,,26,0,0.0,0,119.1
+no-margins,abandon,2011,,,24,0,0.0,0,133.5
+no-margins,abandon,2012,,,25,0,0.0,0,117.8
+no-margins,abandon,2013,raw tank overflow,141.0,25,0,0.0,0,101.8
+no-margins,abandon,2014,,,24,1,0.0,0,119.5
+no-margins,abandon,2015,,,24,0,0.0,0,131.3
+no-margins,abandon,2016,,,20,0,0.0,0,121.9
+no-margins,abandon,2017,,,28,0,0.0,0,105.4
+no-margins,abandon,2018,,,25,1,0.0,0,101.1
+no-margins,abandon,2019,,,20,0,0.0,0,133.5
+no-margins,abandon,2020,,,21,0,0.0,0,107.8
+no-margins,abandon,2021,,,19,0,0.0,0,133.5
+no-margins,abandon,2022,,,22,1,0.0,0,121.8
+no-margins,abandon,2023,,,19,0,0.0,0,133.6
+no-margins,abandon,2024,,,21,0,0.0,0,133.4
+no-margins,abandon,2025,,,19,1,0.0,0,131.9
+no-margins,abandon,2026,raw tank overflow,326.5,25,0,0.0,0,124.8
+no-margins,abandon,2027,,,22,0,0.0,0,122.5
+no-margins,abandon,2028,,,25,0,0.0,0,108.5
+no-margins,abandon,2029,,,20,0,0.0,0,123.7
+no-margins,abandon,2030,,,25,0,0.0,0,112.0
+no-margins,abandon,2031,,,26,0,0.0,0,116.1
+no-margins,abandon,2032,,,21,1,0.0,0,128.6
+no-margins,abandon,2033,,,20,0,0.0,0,133.1
+no-margins,abandon,2034,,,22,0,0.0,0,117.5
+no-margins,abandon,2035,,,19,0,0.0,0,133.5
+no-margins,abandon,2036,,,21,0,0.0,0,102.1
+no-margins,abandon,2037,,,23,1,0.0,0,127.4
+no-margins,abandon,2038,raw tank overflow,156.0,25,0,0.0,0,122.8
+no-margins,abandon,2039,,,18,0,0.0,0,133.5
+no-margins,abandon,2040,,,23,0,0.0,0,127.4
+no-margins,abandon,2041,raw tank overflow,412.0,22,0,0.0,0,118.5
+no-margins,abandon,2042,,,21,0,0.0,0,129.5
+no-margins,abandon,2043,,,19,0,0.0,0,130.5
+no-margins,abandon,2044,,,21,0,0.0,0,133.5
+no-margins,abandon,2045,,,21,0,0.0,0,120.6
+no-margins,abandon,2046,,,24,0,0.0,0,126.2
+no-margins,abandon,2047,,,23,0,0.0,0,123.2
+no-margins,abandon,2048,,,27,0,0.0,0,125.5
+no-margins,abandon,2049,,,25,0,0.0,0,105.0
+no-margins,abandon,2050,,,19,0,0.0,0,133.3
+no-margins,abandon,2051,,,23,1,0.0,0,126.1
+no-margins,abandon,2052,raw tank overflow,142.0,23,1,0.0,0,115.9
+no-margins,abandon,2053,,,22,0,0.0,0,133.6
+no-margins,abandon,2054,,,27,1,0.0,0,105.2
+no-margins,abandon,2055,,,24,0,0.0,0,133.5
+no-margins,abandon,2056,,,20,0,0.0,0,124.7
+no-margins,abandon,2057,raw tank overflow,102.0,20,0,0.0,0,122.6
+no-margins,abandon,2058,raw tank overflow,107.0,19,0,0.0,0,133.7
+no-margins,abandon,2059,,,25,1,0.0,0,120.9
+no-margins,abandon,2060,raw tank overflow,232.0,19,0,0.0,0,134.1
+no-margins,abandon,2061,,,21,0,0.0,0,114.0
+no-margins,abandon,2062,,,18,0,0.0,0,124.0
+no-margins,abandon,2063,,,23,0,0.0,0,107.0
+no-margins,abandon,2064,,,24,0,0.0,0,131.9
+no-margins,abandon,2065,,,23,0,0.0,0,111.9
+no-margins,abandon,2066,,,25,0,0.0,0,114.3
+no-margins,abandon,2067,,,24,0,0.0,0,109.6
+no-margins,abandon,2068,,,21,1,0.0,0,133.3
+no-margins,abandon,2069,,,23,0,0.0,0,124.7
+no-margins,abandon,2070,,,22,1,0.0,0,133.5
+no-margins,abandon,2071,,,23,0,0.0,0,133.3
+no-margins,abandon,2072,,,20,0,0.0,0,133.5
+no-margins,abandon,2073,,,21,1,0.0,0,128.5
+no-margins,abandon,2074,,,24,0,0.0,0,111.3
+no-margins,abandon,2075,,,26,0,0.0,0,115.9
+no-margins,abandon,2076,,,25,1,0.0,0,103.8
+no-margins,abandon,2077,,,19,0,0.0,0,132.9
+no-margins,abandon,2078,,,23,0,0.0,0,108.9
+no-margins,abandon,2079,,,21,1,0.0,0,133.3
+no-margins,abandon,2080,,,22,1,0.0,0,120.0
+no-margins,abandon,2081,,,23,0,0.0,0,133.5
+no-margins,abandon,2082,raw tank overflow,101.0,23,0,0.0,0,103.6
+no-margins,abandon,2083,,,22,1,0.0,0,126.9
+no-margins,abandon,2084,,,24,0,0.0,0,129.7
+no-margins,abandon,2085,,,22,1,0.0,0,133.5
+no-margins,abandon,2086,,,22,0,0.0,0,132.8
+no-margins,abandon,2087,,,26,0,0.0,0,106.5
+no-margins,abandon,2088,raw tank overflow,201.0,21,0,0.0,0,119.5
+no-margins,abandon,2089,,,22,0,0.0,0,118.8
+no-margins,abandon,2090,,,24,0,0.0,0,130.3
+no-margins,abandon,2091,,,25,1,0.0,0,103.4
+no-margins,abandon,2092,,,18,0,0.0,0,133.2
+no-margins,abandon,2093,,,23,0,0.0,0,127.3
+no-margins,abandon,2094,raw tank overflow,101.0,26,0,0.0,0,100.1
+no-margins,abandon,2095,,,24,0,0.0,0,122.5
+no-margins,abandon,2096,raw tank overflow,172.0,24,1,0.0,0,104.6
+no-margins,abandon,2097,,,24,0,0.0,0,133.1
+no-margins,abandon,2098,,,22,1,0.0,0,133.4
+no-margins,abandon,2099,,,23,0,0.0,0,133.4
+no-margins,overdose,2000,,,23,0,0.0,0,133.5
+no-margins,overdose,2001,,,29,0,0.0,0,117.5
+no-margins,overdose,2002,,,25,0,0.0,0,124.2
+no-margins,overdose,2003,,,25,0,0.0,0,132.8
+no-margins,overdose,2004,,,26,0,0.0,0,133.9
+no-margins,overdose,2005,,,34,0,0.0,0,103.1
+no-margins,overdose,2006,,,32,0,0.0,0,102.6
+no-margins,overdose,2007,,,25,0,0.0,0,126.6
+no-margins,overdose,2008,,,29,0,0.0,0,126.8
+no-margins,overdose,2009,,,23,0,0.0,0,133.6
+no-margins,overdose,2010,,,29,0,0.0,0,119.1
+no-margins,overdose,2011,,,28,0,0.0,0,133.1
+no-margins,overdose,2012,,,31,0,0.0,0,117.8
+no-margins,overdose,2013,,,28,0,0.0,0,101.8
+no-margins,overdose,2014,,,27,0,0.0,0,119.5
+no-margins,overdose,2015,,,31,0,0.0,0,131.3
+no-margins,overdose,2016,,,23,0,0.0,0,121.9
+no-margins,overdose,2017,,,32,0,0.0,0,105.4
+no-margins,overdose,2018,,,31,0,0.0,0,101.1
+no-margins,overdose,2019,,,27,0,0.0,0,133.1
+no-margins,overdose,2020,,,24,1,0.0,0,107.8
+no-margins,overdose,2021,,,23,0,0.0,0,133.5
+no-margins,overdose,2022,,,29,0,0.0,0,121.8
+no-margins,overdose,2023,,,23,0,0.0,0,133.6
+no-margins,overdose,2024,,,28,0,0.0,0,133.0
+no-margins,overdose,2025,,,23,0,0.0,0,131.9
+no-margins,overdose,2026,,,31,0,0.0,0,124.8
+no-margins,overdose,2027,,,26,0,0.0,0,122.5
+no-margins,overdose,2028,,,29,0,0.0,0,108.5
+no-margins,overdose,2029,,,24,0,0.0,0,123.7
+no-margins,overdose,2030,,,29,0,0.0,0,112.0
+no-margins,overdose,2031,,,30,0,0.0,0,116.1
+no-margins,overdose,2032,,,25,0,0.0,0,128.6
+no-margins,overdose,2033,,,27,0,0.0,0,133.4
+no-margins,overdose,2034,,,29,0,0.0,0,117.5
+no-margins,overdose,2035,,,28,0,0.0,0,133.4
+no-margins,overdose,2036,,,27,0,0.0,0,102.1
+no-margins,overdose,2037,,,31,0,0.0,0,127.4
+no-margins,overdose,2038,,,29,0,0.0,0,122.8
+no-margins,overdose,2039,,,22,0,0.0,0,132.9
+no-margins,overdose,2040,,,26,0,0.0,0,127.4
+no-margins,overdose,2041,,,26,0,0.0,0,118.5
+no-margins,overdose,2042,,,27,0,0.0,0,129.5
+no-margins,overdose,2043,,,25,0,0.0,0,130.5
+no-margins,overdose,2044,,,26,0,0.0,0,133.5
+no-margins,overdose,2045,,,25,0,0.0,0,120.6
+no-margins,overdose,2046,,,31,0,0.0,0,126.2
+no-margins,overdose,2047,,,26,0,0.0,0,123.2
+no-margins,overdose,2048,,,31,0,0.0,0,125.5
+no-margins,overdose,2049,,,28,0,0.0,0,105.0
+no-margins,overdose,2050,,,25,0,0.0,0,132.8
+no-margins,overdose,2051,,,31,0,0.0,0,126.1
+no-margins,overdose,2052,,,29,0,0.0,0,115.9
+no-margins,overdose,2053,,,28,0,0.0,0,133.5
+no-margins,overdose,2054,,,34,0,0.0,0,105.2
+no-margins,overdose,2055,,,30,0,0.0,0,133.8
+no-margins,overdose,2056,,,27,0,0.0,0,124.7
+no-margins,overdose,2057,,,25,0,0.0,0,122.6
+no-margins,overdose,2058,,,24,0,0.0,0,134.0
+no-margins,overdose,2059,,,29,0,0.0,0,120.9
+no-margins,overdose,2060,,,25,0,0.0,0,134.0
+no-margins,overdose,2061,,,27,0,0.0,0,114.0
+no-margins,overdose,2062,,,23,0,0.0,0,124.0
+no-margins,overdose,2063,,,28,0,0.0,0,107.0
+no-margins,overdose,2064,,,29,0,0.0,0,131.9
+no-margins,overdose,2065,,,28,0,0.0,0,111.9
+no-margins,overdose,2066,,,29,0,0.0,0,114.3
+no-margins,overdose,2067,,,29,0,0.0,0,109.6
+no-margins,overdose,2068,,,27,0,0.0,0,133.3
+no-margins,overdose,2069,,,26,0,0.0,0,124.7
+no-margins,overdose,2070,,,29,0,0.0,0,133.2
+no-margins,overdose,2071,,,30,0,0.0,0,133.2
+no-margins,overdose,2072,,,26,0,0.0,0,132.7
+no-margins,overdose,2073,,,25,0,0.0,0,128.5
+no-margins,overdose,2074,,,30,0,0.0,0,111.3
+no-margins,overdose,2075,,,31,0,0.0,0,115.9
+no-margins,overdose,2076,,,30,0,0.0,0,103.8
+no-margins,overdose,2077,,,23,0,0.0,0,132.9
+no-margins,overdose,2078,,,27,0,0.0,0,108.9
+no-margins,overdose,2079,,,26,0,0.0,0,133.1
+no-margins,overdose,2080,,,30,0,0.0,0,120.0
+no-margins,overdose,2081,,,27,0,0.0,0,132.8
+no-margins,overdose,2082,,,30,0,0.0,0,103.6
+no-margins,overdose,2083,,,27,0,0.0,0,126.9
+no-margins,overdose,2084,,,32,0,0.0,0,129.7
+no-margins,overdose,2085,,,31,0,0.0,0,133.5
+no-margins,overdose,2086,,,27,0,0.0,0,132.9
+no-margins,overdose,2087,,,30,0,0.0,0,106.5
+no-margins,overdose,2088,,,27,0,0.0,0,119.5
+no-margins,overdose,2089,,,28,0,0.0,0,118.8
+no-margins,overdose,2090,,,32,0,0.0,0,130.3
+no-margins,overdose,2091,,,30,0,0.0,0,103.4
+no-margins,overdose,2092,,,24,0,0.0,0,133.6
+no-margins,overdose,2093,,,27,0,0.0,0,127.3
+no-margins,overdose,2094,,,31,0,0.0,0,100.1
+no-margins,overdose,2095,,,29,0,0.0,0,122.5
+no-margins,overdose,2096,,,31,0,0.0,0,104.6
+no-margins,overdose,2097,,,32,0,0.0,0,133.6
+no-margins,overdose,2098,,,29,0,0.0,0,133.4
+no-margins,overdose,2099,,,30,0,0.0,0,133.5
+no-margins,drain,2000,,,43,0,0.0,0,115.1
+no-margins,drain,2001,,,47,0,0.0,0,103.3
+no-margins,drain,2002,,,44,0,0.0,0,102.8
+no-margins,drain,2003,,,42,0,0.0,0,80.6
+no-margins,drain,2004,,,46,0,0.0,0,114.3
+no-margins,drain,2005,,,52,0,0.0,0,49.6
+no-margins,drain,2006,,,49,0,0.0,0,62.3
+no-margins,drain,2007,,,42,0,0.0,0,88.4
+no-margins,drain,2008,,,49,0,0.0,0,78.4
+no-margins,drain,2009,,,42,0,0.0,0,106.4
+no-margins,drain,2010,,,51,0,0.0,0,98.0
+no-margins,drain,2011,,,48,0,0.0,0,78.9
+no-margins,drain,2012,,,48,0,0.0,0,56.6
+no-margins,drain,2013,,,46,0,0.0,0,98.0
+no-margins,drain,2014,,,47,0,0.0,0,89.3
+no-margins,drain,2015,,,47,0,0.0,0,72.6
+no-margins,drain,2016,,,44,0,0.0,0,106.1
+no-margins,drain,2017,,,53,0,0.0,0,90.2
+no-margins,drain,2018,,,48,0,0.0,0,74.9
+no-margins,drain,2019,,,43,0,0.0,0,55.4
+no-margins,drain,2020,,,40,0,0.0,0,107.8
+no-margins,drain,2021,,,42,0,0.0,0,103.8
+no-margins,drain,2022,,,45,0,14.5,0,33.5
+no-margins,drain,2023,,,44,0,0.0,0,99.0
+no-margins,drain,2024,,,46,0,0.0,0,106.5
+no-margins,drain,2025,,,40,0,0.0,0,98.4
+no-margins,drain,2026,,,52,0,0.0,0,99.1
+no-margins,drain,2027,,,47,0,0.0,0,100.3
+no-margins,drain,2028,,,47,0,0.0,0,102.2
+no-margins,drain,2029,,,42,0,0.0,0,115.9
+no-margins,drain,2030,,,50,0,0.0,0,86.7
+no-margins,drain,2031,,,50,0,0.0,0,62.9
+no-margins,drain,2032,,,45,0,0.0,0,104.8
+no-margins,drain,2033,,,44,0,0.0,0,94.7
+no-margins,drain,2034,,,45,0,0.0,0,114.0
+no-margins,drain,2035,,,45,0,0.0,0,106.1
+no-margins,drain,2036,,,44,0,0.0,0,66.9
+no-margins,drain,2037,,,49,0,0.0,0,85.7
+no-margins,drain,2038,,,50,0,0.0,0,88.7
+no-margins,drain,2039,,,40,0,0.0,0,93.4
+no-margins,drain,2040,,,50,0,0.0,0,57.0
+no-margins,drain,2041,,,46,0,0.0,0,98.1
+no-margins,drain,2042,,,45,0,0.0,0,100.0
+no-margins,drain,2043,,,40,0,0.0,0,91.4
+no-margins,drain,2044,,,47,0,0.0,0,68.3
+no-margins,drain,2045,,,42,0,0.0,0,111.7
+no-margins,drain,2046,town supply lost,439.5,42,0,99.5,0,0.0
+no-margins,drain,2047,,,50,0,0.0,0,96.1
+no-margins,drain,2048,,,53,0,0.0,0,108.7
+no-margins,drain,2049,,,47,0,0.0,0,100.3
+no-margins,drain,2050,,,43,0,0.0,0,106.3
+no-margins,drain,2051,,,50,0,0.0,0,80.2
+no-margins,drain,2052,,,47,0,0.0,0,69.9
+no-margins,drain,2053,,,45,0,0.0,0,81.0
+no-margins,drain,2054,,,53,0,0.0,0,104.5
+no-margins,drain,2055,,,48,0,0.0,0,88.7
+no-margins,drain,2056,,,45,0,0.0,0,78.7
+no-margins,drain,2057,,,45,0,0.0,0,64.1
+no-margins,drain,2058,,,45,0,0.0,0,110.5
+no-margins,drain,2059,,,48,0,0.0,0,91.5
+no-margins,drain,2060,,,43,0,0.0,0,87.9
+no-margins,drain,2061,,,44,0,0.0,0,114.0
+no-margins,drain,2062,,,40,0,0.0,0,115.2
+no-margins,drain,2063,,,45,0,0.0,0,88.7
+no-margins,drain,2064,,,49,0,0.0,0,105.9
+no-margins,drain,2065,,,44,0,0.0,0,61.6
+no-margins,drain,2066,,,52,0,0.0,0,98.1
+no-margins,drain,2067,,,49,0,0.0,0,99.8
+no-margins,drain,2068,,,45,0,0.0,0,80.3
+no-margins,drain,2069,,,45,0,0.0,0,116.9
+no-margins,drain,2070,,,51,0,0.0,0,89.6
+no-margins,drain,2071,,,48,0,0.0,0,56.8
+no-margins,drain,2072,,,44,0,0.0,0,97.9
+no-margins,drain,2073,,,43,0,0.0,0,117.1
+no-margins,drain,2074,,,50,0,0.0,0,93.0
+no-margins,drain,2075,,,51,0,0.0,0,70.1
+no-margins,drain,2076,,,46,0,0.0,0,82.8
+no-margins,drain,2077,,,42,0,0.0,0,103.6
+no-margins,drain,2078,,,47,0,0.0,0,108.6
+no-margins,drain,2079,,,44,0,0.0,0,98.5
+no-margins,drain,2080,,,49,0,0.0,0,67.2
+no-margins,drain,2081,,,45,0,0.0,0,91.3
+no-margins,drain,2082,,,47,0,0.0,0,83.3
+no-margins,drain,2083,,,47,0,0.0,0,104.4
+no-margins,drain,2084,,,48,0,0.0,0,49.4
+no-margins,drain,2085,,,48,0,0.0,0,80.7
+no-margins,drain,2086,,,47,0,0.0,0,65.8
+no-margins,drain,2087,,,51,0,0.0,0,106.5
+no-margins,drain,2088,,,47,0,0.0,0,102.2
+no-margins,drain,2089,,,47,0,0.0,0,89.8
+no-margins,drain,2090,,,50,0,0.0,0,97.3
+no-margins,drain,2091,,,49,0,0.0,0,101.3
+no-margins,drain,2092,,,41,0,0.0,0,82.0
+no-margins,drain,2093,,,44,0,0.0,0,115.2
+no-margins,drain,2094,,,48,0,0.0,0,45.1
+no-margins,drain,2095,,,46,0,0.0,0,43.0
+no-margins,drain,2096,,,48,0,0.0,0,99.7
+no-margins,drain,2097,,,45,0,35.5,0,29.1
+no-margins,drain,2098,,,48,0,0.0,0,100.6
+no-margins,drain,2099,,,49,0,0.0,0,84.8
+no-margins,flush,2000,,,64,0,0.0,0,76.8
+no-margins,flush,2001,,,64,0,0.0,0,74.0
+no-margins,flush,2002,,,66,0,0.0,0,80.8
+no-margins,flush,2003,,,62,0,0.0,0,71.7
+no-margins,flush,2004,,,64,0,0.0,0,74.1
+no-margins,flush,2005,,,66,0,0.0,0,75.6
+no-margins,flush,2006,,,65,0,0.0,0,73.5
+no-margins,flush,2007,,,64,0,0.0,0,77.0
+no-margins,flush,2008,,,63,0,0.0,0,72.0
+no-margins,flush,2009,,,63,0,0.0,0,73.3
+no-margins,flush,2010,,,69,0,0.0,0,74.8
+no-margins,flush,2011,,,63,0,0.0,0,74.7
+no-margins,flush,2012,,,64,0,0.0,0,75.4
+no-margins,flush,2013,,,67,0,0.0,0,72.9
+no-margins,flush,2014,,,68,0,0.0,0,76.4
+no-margins,flush,2015,,,61,0,0.0,0,71.2
+no-margins,flush,2016,,,64,0,0.0,0,81.8
+no-margins,flush,2017,,,67,0,0.0,0,74.7
+no-margins,flush,2018,,,65,0,0.0,0,75.7
+no-margins,flush,2019,,,64,0,0.0,0,73.3
+no-margins,flush,2020,,,67,0,0.0,0,79.4
+no-margins,flush,2021,,,65,0,0.0,0,81.0
+no-margins,flush,2022,,,66,0,0.0,0,74.2
+no-margins,flush,2023,,,62,0,0.0,0,78.5
+no-margins,flush,2024,,,64,0,0.0,0,73.8
+no-margins,flush,2025,,,66,0,0.0,0,79.0
+no-margins,flush,2026,,,65,0,0.0,0,71.6
+no-margins,flush,2027,,,67,0,0.0,0,77.3
+no-margins,flush,2028,,,67,0,0.0,0,77.5
+no-margins,flush,2029,,,67,0,0.0,0,78.1
+no-margins,flush,2030,,,66,0,0.0,0,73.8
+no-margins,flush,2031,,,68,0,0.0,0,74.1
+no-margins,flush,2032,,,66,0,0.0,0,73.2
+no-margins,flush,2033,,,61,0,0.0,0,72.7
+no-margins,flush,2034,,,65,0,0.0,0,79.5
+no-margins,flush,2035,,,62,0,0.0,0,75.8
+no-margins,flush,2036,,,65,0,0.0,0,73.4
+no-margins,flush,2037,,,64,0,0.0,0,68.8
+no-margins,flush,2038,,,66,0,0.0,0,76.1
+no-margins,flush,2039,,,63,0,0.0,0,75.4
+no-margins,flush,2040,,,68,0,0.0,0,76.3
+no-margins,flush,2041,,,61,0,0.0,0,78.3
+no-margins,flush,2042,,,65,0,0.0,0,72.9
+no-margins,flush,2043,,,61,0,0.0,0,76.7
+no-margins,flush,2044,,,65,0,0.0,0,72.3
+no-margins,flush,2045,,,65,0,0.0,0,76.1
+no-margins,flush,2046,,,65,0,0.0,0,72.0
+no-margins,flush,2047,,,68,0,0.0,0,73.3
+no-margins,flush,2048,,,65,0,0.0,0,72.0
+no-margins,flush,2049,,,65,0,0.0,0,76.3
+no-margins,flush,2050,,,63,0,0.0,0,74.5
+no-margins,flush,2051,,,63,0,0.0,0,70.6
+no-margins,flush,2052,,,65,0,0.0,0,70.7
+no-margins,flush,2053,,,65,0,0.0,0,74.4
+no-margins,flush,2054,,,68,0,0.0,0,72.9
+no-margins,flush,2055,,,65,0,0.0,0,72.2
+no-margins,flush,2056,,,63,0,0.0,0,71.5
+no-margins,flush,2057,,,63,0,0.0,0,73.4
+no-margins,flush,2058,,,61,0,0.0,0,79.0
+no-margins,flush,2059,,,66,0,0.0,0,73.3
+no-margins,flush,2060,,,61,0,0.0,0,72.7
+no-margins,flush,2061,,,67,0,0.0,0,78.1
+no-margins,flush,2062,,,61,0,0.0,0,77.0
+no-margins,flush,2063,,,69,0,0.0,0,76.4
+no-margins,flush,2064,,,65,0,0.0,0,72.8
+no-margins,flush,2065,,,68,0,0.0,0,76.4
+no-margins,flush,2066,,,67,0,0.0,0,75.1
+no-margins,flush,2067,,,68,0,0.0,0,73.3
+no-margins,flush,2068,,,63,0,0.0,0,78.0
+no-margins,flush,2069,,,64,0,0.0,0,77.2
+no-margins,flush,2070,,,65,0,0.0,0,75.5
+no-margins,flush,2071,,,63,0,0.0,0,72.3
+no-margins,flush,2072,,,61,0,0.0,0,71.5
+no-margins,flush,2073,,,63,0,0.0,0,77.0
+no-margins,flush,2074,,,65,0,0.0,0,75.1
+no-margins,flush,2075,,,67,0,0.0,0,74.5
+no-margins,flush,2076,,,69,0,0.0,0,76.1
+no-margins,flush,2077,,,62,0,0.0,0,75.1
+no-margins,flush,2078,,,65,0,0.0,0,77.1
+no-margins,flush,2079,,,62,0,0.0,0,74.6
+no-margins,flush,2080,,,64,0,0.0,0,75.6
+no-margins,flush,2081,,,63,0,0.0,0,74.6
+no-margins,flush,2082,,,65,0,0.0,0,71.6
+no-margins,flush,2083,,,64,0,0.0,0,74.7
+no-margins,flush,2084,,,66,0,0.0,0,71.5
+no-margins,flush,2085,,,64,0,0.0,0,74.3
+no-margins,flush,2086,,,66,0,0.0,0,74.3
+no-margins,flush,2087,,,68,0,0.0,0,72.8
+no-margins,flush,2088,,,60,0,0.0,0,68.8
+no-margins,flush,2089,,,66,0,0.0,0,76.2
+no-margins,flush,2090,,,64,0,0.0,0,72.3
+no-margins,flush,2091,,,68,0,0.0,0,75.9
+no-margins,flush,2092,,,63,0,0.0,0,77.2
+no-margins,flush,2093,,,65,0,0.0,0,78.1
+no-margins,flush,2094,,,65,0,0.0,0,72.3
+no-margins,flush,2095,,,64,0,0.0,0,75.4
+no-margins,flush,2096,,,65,0,0.0,0,75.2
+no-margins,flush,2097,,,62,0,0.0,0,71.4
+no-margins,flush,2098,,,65,0,0.0,0,72.9
+no-margins,flush,2099,,,62,0,0.0,0,72.5
+no-margins,thrash,2000,treated tank overflow,99.5,11,0,0.0,0,133.8
+no-margins,thrash,2001,treated tank overflow,133.5,16,0,0.0,0,117.5
+no-margins,thrash,2002,treated tank overflow,204.0,15,0,0.0,0,124.2
+no-margins,thrash,2003,treated tank overflow,84.0,14,0,0.0,0,134.1
+no-margins,thrash,2004,treated tank overflow,314.5,15,0,0.0,0,134.0
+no-margins,thrash,2005,,,20,0,0.0,0,103.1
+no-margins,thrash,2006,treated tank overflow,364.0,18,0,0.0,0,102.6
+no-margins,thrash,2007,treated tank overflow,150.5,15,0,0.0,0,126.6
+no-margins,thrash,2008,treated tank overflow,472.5,17,0,0.0,0,126.8
+no-margins,thrash,2009,treated tank overflow,102.0,6,0,0.0,0,134.8
+no-margins,thrash,2010,treated tank overflow,270.5,19,0,0.0,0,119.1
+no-margins,thrash,2011,treated tank overflow,382.0,15,0,0.0,0,133.5
+no-margins,thrash,2012,treated tank overflow,369.5,19,0,0.0,0,117.8
+no-margins,thrash,2013,treated tank overflow,156.0,16,0,0.0,0,101.8
+no-margins,thrash,2014,treated tank overflow,320.5,18,0,0.0,0,119.5
+no-margins,thrash,2015,,,18,0,0.0,0,131.3
+no-margins,thrash,2016,treated tank overflow,190.5,13,0,0.0,0,121.9
+no-margins,thrash,2017,treated tank overflow,325.5,18,0,0.0,0,105.4
+no-margins,thrash,2018,,,18,0,0.0,0,101.1
+no-margins,thrash,2019,treated tank overflow,139.5,14,0,0.0,0,134.9
+no-margins,thrash,2020,treated tank overflow,105.0,10,0,0.0,0,107.8
+no-margins,thrash,2021,treated tank overflow,201.0,12,0,0.0,0,133.9
+no-margins,thrash,2022,treated tank overflow,96.5,16,0,0.0,0,121.8
+no-margins,thrash,2023,treated tank overflow,273.0,8,0,0.0,0,134.3
+no-margins,thrash,2024,,,14,0,0.0,0,134.1
+no-margins,thrash,2025,treated tank overflow,123.5,15,0,0.0,0,131.9
+no-margins,thrash,2026,,,18,0,0.0,0,124.8
+no-margins,thrash,2027,treated tank overflow,100.0,12,0,0.0,0,122.5
+no-margins,thrash,2028,treated tank overflow,217.5,19,0,0.0,0,108.5
+no-margins,thrash,2029,treated tank overflow,203.5,17,0,0.0,0,123.7
+no-margins,thrash,2030,treated tank overflow,258.0,18,0,0.0,0,112.0
+no-margins,thrash,2031,treated tank overflow,394.5,18,0,0.0,0,116.1
+no-margins,thrash,2032,treated tank overflow,294.0,16,0,0.0,0,128.6
+no-margins,thrash,2033,,,13,0,0.0,0,134.1
+no-margins,thrash,2034,treated tank overflow,254.5,14,0,0.0,0,117.5
+no-margins,thrash,2035,,,12,0,0.0,0,134.7
+no-margins,thrash,2036,treated tank overflow,151.0,13,0,0.0,0,102.1
+no-margins,thrash,2037,,,18,0,0.0,0,127.4
+no-margins,thrash,2038,raw tank overflow,153.0,17,0,0.0,0,122.8
+no-margins,thrash,2039,treated tank overflow,165.0,8,0,0.0,0,133.5
+no-margins,thrash,2040,treated tank overflow,291.0,16,0,0.0,0,127.4
+no-margins,thrash,2041,raw tank overflow,211.5,17,0,0.0,0,118.5
+no-margins,thrash,2042,treated tank overflow,160.5,13,0,0.0,0,129.5
+no-margins,thrash,2043,treated tank overflow,107.5,10,0,0.0,0,130.5
+no-margins,thrash,2044,treated tank overflow,427.0,14,0,0.0,0,133.9
+no-margins,thrash,2045,treated tank overflow,151.5,11,0,0.0,0,120.6
+no-margins,thrash,2046,,,16,0,0.0,0,126.2
+no-margins,thrash,2047,treated tank overflow,319.0,18,0,0.0,0,123.2
+no-margins,thrash,2048,treated tank overflow,404.0,21,0,0.0,0,125.5
+no-margins,thrash,2049,treated tank overflow,145.5,14,0,0.0,0,105.0
+no-margins,thrash,2050,treated tank overflow,101.0,11,0,0.0,0,135.1
+no-margins,thrash,2051,treated tank overflow,415.0,16,0,0.0,0,126.1
+no-margins,thrash,2052,,,15,0,0.0,0,115.9
+no-margins,thrash,2053,treated tank overflow,104.5,10,0,0.0,0,133.8
+no-margins,thrash,2054,treated tank overflow,439.5,20,0,0.0,0,105.2
+no-margins,thrash,2055,,,17,0,0.0,0,134.3
+no-margins,thrash,2056,,,11,0,0.0,0,124.7
+no-margins,thrash,2057,treated tank overflow,155.0,11,0,0.0,0,122.6
+no-margins,thrash,2058,treated tank overflow,155.5,13,0,0.0,0,134.0
+no-margins,thrash,2059,treated tank overflow,132.0,14,0,0.0,0,120.9
+no-margins,thrash,2060,treated tank overflow,171.0,8,0,0.0,0,134.6
+no-margins,thrash,2061,treated tank overflow,178.0,13,0,0.0,0,114.0
+no-margins,thrash,2062,treated tank overflow,164.5,11,0,0.0,0,124.0
+no-margins,thrash,2063,treated tank overflow,87.0,12,0,0.0,0,107.0
+no-margins,thrash,2064,treated tank overflow,403.0,16,0,0.0,0,131.9
+no-margins,thrash,2065,treated tank overflow,88.0,14,0,0.0,0,111.9
+no-margins,thrash,2066,treated tank overflow,411.0,17,0,0.0,0,114.3
+no-margins,thrash,2067,treated tank overflow,296.0,15,0,0.0,0,109.6
+no-margins,thrash,2068,treated tank overflow,387.5,13,0,0.0,0,133.7
+no-margins,thrash,2069,treated tank overflow,195.5,14,0,0.0,0,124.7
+no-margins,thrash,2070,treated tank overflow,383.0,17,0,0.0,0,134.0
+no-margins,thrash,2071,,,15,0,0.0,0,133.3
+no-margins,thrash,2072,treated tank overflow,101.0,8,0,0.0,0,134.1
+no-margins,thrash,2073,treated tank overflow,234.0,12,0,0.0,0,128.5
+no-margins,thrash,2074,treated tank overflow,341.0,18,0,0.0,0,111.3
+no-margins,thrash,2075,treated tank overflow,382.5,20,0,0.0,0,115.9
+no-margins,thrash,2076,treated tank overflow,152.5,16,0,0.0,0,103.8
+no-margins,thrash,2077,treated tank overflow,230.5,13,0,0.0,0,132.9
+no-margins,thrash,2078,treated tank overflow,178.0,17,0,0.0,0,108.9
+no-margins,thrash,2079,treated tank overflow,341.0,14,0,0.0,0,134.0
+no-margins,thrash,2080,treated tank overflow,367.5,15,0,0.0,0,120.0
+no-margins,thrash,2081,treated tank overflow,128.5,14,0,0.0,0,134.4
+no-margins,thrash,2082,,,12,0,0.0,0,103.6
+no-margins,thrash,2083,treated tank overflow,241.0,15,0,0.0,0,126.9
+no-margins,thrash,2084,treated tank overflow,460.5,19,0,0.0,0,129.7
+no-margins,thrash,2085,treated tank overflow,136.0,16,0,0.0,0,133.5
+no-margins,thrash,2086,treated tank overflow,347.5,16,0,0.0,0,133.8
+no-margins,thrash,2087,treated tank overflow,221.0,16,0,0.0,0,106.5
+no-margins,thrash,2088,,,13,0,0.0,0,119.5
+no-margins,thrash,2089,treated tank overflow,176.0,10,0,0.0,0,118.8
+no-margins,thrash,2090,,,18,0,0.0,0,130.3
+no-margins,thrash,2091,treated tank overflow,304.5,17,0,0.0,0,103.4
+no-margins,thrash,2092,treated tank overflow,121.0,12,0,0.0,0,134.8
+no-margins,thrash,2093,treated tank overflow,245.0,13,0,0.0,0,127.3
+no-margins,thrash,2094,raw tank overflow,160.0,16,0,0.0,0,100.1
+no-margins,thrash,2095,treated tank overflow,468.5,17,0,0.0,0,122.5
+no-margins,thrash,2096,treated tank overflow,171.0,15,0,0.0,0,104.6
+no-margins,thrash,2097,treated tank overflow,468.5,18,0,0.0,0,133.6
+no-margins,thrash,2098,treated tank overflow,360.5,16,0,0.0,0,133.6
+no-margins,thrash,2099,,,15,0,0.0,0,133.5
+no-margins,fuzz,2000,,,28,0,0.0,0,83.4
+no-margins,fuzz,2001,,,33,0,0.0,0,94.0
+no-margins,fuzz,2002,,,28,0,0.0,0,104.8
+no-margins,fuzz,2003,,,25,2,0.0,0,87.1
+no-margins,fuzz,2004,,,31,0,0.0,0,105.5
+no-margins,fuzz,2005,,,37,0,0.0,0,78.3
+no-margins,fuzz,2006,,,37,0,0.0,0,55.9
+no-margins,fuzz,2007,,,32,0,0.0,0,98.9
+no-margins,fuzz,2008,,,36,0,0.0,0,79.0
+no-margins,fuzz,2009,,,21,0,0.0,0,123.2
+no-margins,fuzz,2010,,,34,1,0.0,0,109.9
+no-margins,fuzz,2011,,,25,1,0.0,0,92.7
+no-margins,fuzz,2012,,,35,0,0.0,0,99.5
+no-margins,fuzz,2013,,,34,0,0.0,0,96.5
+no-margins,fuzz,2014,,,35,0,0.0,0,99.1
+no-margins,fuzz,2015,,,36,0,0.0,0,66.4
+no-margins,fuzz,2016,,,26,0,0.0,0,118.7
+no-margins,fuzz,2017,,,38,0,0.0,0,94.3
+no-margins,fuzz,2018,,,31,1,0.0,0,85.0
+no-margins,fuzz,2019,,,31,1,0.0,0,75.4
+no-margins,fuzz,2020,,,35,0,0.0,0,100.7
+no-margins,fuzz,2021,,,38,0,0.0,0,91.5
+no-margins,fuzz,2022,,,27,0,0.0,0,97.2
+no-margins,fuzz,2023,,,34,0,0.0,0,95.2
+no-margins,fuzz,2024,,,32,0,0.0,0,93.8
+no-margins,fuzz,2025,,,28,0,0.0,0,97.9
+no-margins,fuzz,2026,,,30,0,0.0,0,97.0
+no-margins,fuzz,2027,,,28,0,0.0,0,100.2
+no-margins,fuzz,2028,,,37,0,0.0,0,104.7
+no-margins,fuzz,2029,,,24,0,0.0,0,111.4
+no-margins,fuzz,2030,,,28,2,0.0,0,104.9
+no-margins,fuzz,2031,,,36,0,0.0,0,73.3
+no-margins,fuzz,2032,,,32,1,0.0,0,41.5
+no-margins,fuzz,2033,,,32,1,0.0,0,60.2
+no-margins,fuzz,2034,,,33,0,0.0,0,103.7
+no-margins,fuzz,2035,,,23,0,0.0,0,75.9
+no-margins,fuzz,2036,,,30,0,0.0,0,102.1
+no-margins,fuzz,2037,,,29,0,0.0,0,57.1
+no-margins,fuzz,2038,,,27,1,0.0,0,100.0
+no-margins,fuzz,2039,,,27,0,0.0,0,105.1
+no-margins,fuzz,2040,,,28,0,0.0,0,96.5
+no-margins,fuzz,2041,,,32,1,0.0,0,91.1
+no-margins,fuzz,2042,,,32,0,0.0,0,75.7
+no-margins,fuzz,2043,,,23,1,0.0,0,95.6
+no-margins,fuzz,2044,,,25,0,0.0,0,99.5
+no-margins,fuzz,2045,,,29,0,0.0,0,114.3
+no-margins,fuzz,2046,,,31,0,0.0,0,113.7
+no-margins,fuzz,2047,,,24,0,0.0,0,100.8
+no-margins,fuzz,2048,,,37,0,0.0,0,83.6
+no-margins,fuzz,2049,,,36,0,0.0,0,86.8
+no-margins,fuzz,2050,,,29,0,0.0,0,90.0
+no-margins,fuzz,2051,,,35,0,0.0,0,91.1
+no-margins,fuzz,2052,,,34,0,0.0,0,79.0
+no-margins,fuzz,2053,,,30,0,0.0,0,99.7
+no-margins,fuzz,2054,,,34,1,0.0,0,83.8
+no-margins,fuzz,2055,,,30,0,0.0,0,73.4
+no-margins,fuzz,2056,,,34,0,0.0,0,83.0
+no-margins,fuzz,2057,,,28,0,0.0,0,63.5
+no-margins,fuzz,2058,,,28,1,0.0,0,89.8
+no-margins,fuzz,2059,,,27,0,0.0,0,99.1
+no-margins,fuzz,2060,,,25,1,0.0,0,93.3
+no-margins,fuzz,2061,,,33,0,0.0,0,97.6
+no-margins,fuzz,2062,,,28,1,0.0,0,102.9
+no-margins,fuzz,2063,,,38,0,0.0,0,94.1
+no-margins,fuzz,2064,,,30,0,0.0,0,98.5
+no-margins,fuzz,2065,,,27,0,0.0,0,62.8
+no-margins,fuzz,2066,,,35,0,0.0,0,101.4
+no-margins,fuzz,2067,,,27,0,0.0,0,102.3
+no-margins,fuzz,2068,,,38,0,0.0,0,76.9
+no-margins,fuzz,2069,,,25,0,0.0,0,115.5
+no-margins,fuzz,2070,,,38,0,0.0,0,85.8
+no-margins,fuzz,2071,,,34,0,0.0,0,69.6
+no-margins,fuzz,2072,,,26,1,0.0,0,80.0
+no-margins,fuzz,2073,,,30,0,0.0,0,89.0
+no-margins,fuzz,2074,,,36,0,0.0,0,92.0
+no-margins,fuzz,2075,,,41,0,0.0,0,88.1
+no-margins,fuzz,2076,,,38,0,0.0,0,83.1
+no-margins,fuzz,2077,,,32,0,0.0,0,79.3
+no-margins,fuzz,2078,,,23,0,0.0,0,91.6
+no-margins,fuzz,2079,,,28,0,0.0,0,95.3
+no-margins,fuzz,2080,,,30,0,0.0,0,86.1
+no-margins,fuzz,2081,,,37,0,0.0,0,58.5
+no-margins,fuzz,2082,,,31,0,0.0,0,96.8
+no-margins,fuzz,2083,,,34,0,0.0,0,97.0
+no-margins,fuzz,2084,,,34,0,0.0,0,80.4
+no-margins,fuzz,2085,,,30,0,0.0,0,83.9
+no-margins,fuzz,2086,,,29,0,0.0,0,96.8
+no-margins,fuzz,2087,,,33,0,0.0,0,100.5
+no-margins,fuzz,2088,,,27,0,0.0,0,94.7
+no-margins,fuzz,2089,,,37,0,0.0,0,102.4
+no-margins,fuzz,2090,,,32,1,0.0,0,78.0
+no-margins,fuzz,2091,,,34,0,0.0,0,102.9
+no-margins,fuzz,2092,,,29,0,0.0,0,101.1
+no-margins,fuzz,2093,,,24,0,0.0,0,97.0
+no-margins,fuzz,2094,,,35,0,0.0,0,84.0
+no-margins,fuzz,2095,,,32,1,0.0,0,81.8
+no-margins,fuzz,2096,,,35,0,0.0,0,90.7
+no-margins,fuzz,2097,,,38,0,0.0,0,62.2
+no-margins,fuzz,2098,,,34,0,0.0,0,89.0
+no-margins,fuzz,2099,,,30,0,0.0,0,90.1
+no-margins,adaptive,2000,,,41,0,0.0,0,77.7
+no-margins,adaptive,2001,,,41,0,0.0,0,73.9
+no-margins,adaptive,2002,,,45,0,0.0,0,80.9
+no-margins,adaptive,2003,,,40,0,0.0,0,76.8
+no-margins,adaptive,2004,,,47,0,0.0,0,76.7
+no-margins,adaptive,2005,,,47,0,0.0,0,77.3
+no-margins,adaptive,2006,,,49,0,0.0,0,77.5
+no-margins,adaptive,2007,,,44,0,0.0,0,66.3
+no-margins,adaptive,2008,,,28,0,0.0,0,78.4
+no-margins,adaptive,2009,,,42,0,0.0,0,76.6
+no-margins,adaptive,2010,,,44,0,0.0,0,77.0
+no-margins,adaptive,2011,,,46,0,0.0,0,78.4
+no-margins,adaptive,2012,,,47,0,0.0,0,76.8
+no-margins,adaptive,2013,,,48,0,0.0,0,76.9
+no-margins,adaptive,2014,,,46,0,0.0,0,78.9
+no-margins,adaptive,2015,,,45,0,0.0,0,75.5
+no-margins,adaptive,2016,,,44,0,0.0,0,81.7
+no-margins,adaptive,2017,,,44,0,0.0,0,78.2
+no-margins,adaptive,2018,,,41,0,0.0,0,78.4
+no-margins,adaptive,2019,,,43,0,0.0,0,74.2
+no-margins,adaptive,2020,,,46,0,0.0,0,81.9
+no-margins,adaptive,2021,,,40,0,0.0,0,78.9
+no-margins,adaptive,2022,,,37,0,0.0,0,76.5
+no-margins,adaptive,2023,,,42,0,0.0,0,79.9
+no-margins,adaptive,2024,,,44,0,0.0,0,76.8
+no-margins,adaptive,2025,,,46,0,0.0,0,82.1
+no-margins,adaptive,2026,,,44,0,0.0,0,77.9
+no-margins,adaptive,2027,,,36,0,0.0,0,79.7
+no-margins,adaptive,2028,,,47,0,0.0,0,77.2
+no-margins,adaptive,2029,,,44,0,0.0,0,82.4
+no-margins,adaptive,2030,,,46,0,0.0,0,78.3
+no-margins,adaptive,2031,,,48,0,0.0,0,78.2
+no-margins,adaptive,2032,,,41,0,0.0,0,77.1
+no-margins,adaptive,2033,,,36,0,0.0,0,76.4
+no-margins,adaptive,2034,,,39,0,0.0,0,80.2
+no-margins,adaptive,2035,,,34,0,0.0,0,77.7
+no-margins,adaptive,2036,,,43,0,0.0,0,76.9
+no-margins,adaptive,2037,,,46,0,0.0,0,74.4
+no-margins,adaptive,2038,,,45,0,0.0,0,81.3
+no-margins,adaptive,2039,,,39,0,0.0,0,77.8
+no-margins,adaptive,2040,,,46,0,0.0,0,78.8
+no-margins,adaptive,2041,,,41,0,0.0,0,79.2
+no-margins,adaptive,2042,,,38,0,0.0,0,78.3
+no-margins,adaptive,2043,,,40,0,0.0,0,76.0
+no-margins,adaptive,2044,,,40,0,0.0,0,71.8
+no-margins,adaptive,2045,,,46,0,0.0,0,78.3
+no-margins,adaptive,2046,,,44,0,0.0,0,76.2
+no-margins,adaptive,2047,,,43,0,0.0,0,77.4
+no-margins,adaptive,2048,,,40,0,0.0,0,77.2
+no-margins,adaptive,2049,,,47,0,0.0,0,80.8
+no-margins,adaptive,2050,,,40,0,0.0,0,74.1
+no-margins,adaptive,2051,,,40,0,0.0,0,78.1
+no-margins,adaptive,2052,,,45,0,0.0,0,76.2
+no-margins,adaptive,2053,,,39,0,0.0,0,78.7
+no-margins,adaptive,2054,,,47,0,0.0,0,76.3
+no-margins,adaptive,2055,,,43,0,0.0,0,77.1
+no-margins,adaptive,2056,,,40,0,0.0,0,75.8
+no-margins,adaptive,2057,,,40,0,0.0,0,75.6
+no-margins,adaptive,2058,,,42,0,0.0,0,77.2
+no-margins,adaptive,2059,,,45,0,0.0,0,74.9
+no-margins,adaptive,2060,,,43,0,0.0,0,75.7
+no-margins,adaptive,2061,,,45,0,0.0,0,77.0
+no-margins,adaptive,2062,,,44,0,0.0,0,79.1
+no-margins,adaptive,2063,,,34,0,0.0,0,75.3
+no-margins,adaptive,2064,,,47,0,0.0,0,74.6
+no-margins,adaptive,2065,,,40,0,0.0,0,78.4
+no-margins,adaptive,2066,,,35,0,0.0,0,76.4
+no-margins,adaptive,2067,,,48,0,0.0,0,73.0
+no-margins,adaptive,2068,,,38,0,0.0,0,78.7
+no-margins,adaptive,2069,,,45,0,0.0,0,80.1
+no-margins,adaptive,2070,,,44,0,0.0,0,77.7
+no-margins,adaptive,2071,,,45,0,0.0,0,74.4
+no-margins,adaptive,2072,,,43,0,0.0,0,76.2
+no-margins,adaptive,2073,,,43,0,0.0,0,79.8
+no-margins,adaptive,2074,,,45,0,0.0,0,79.2
+no-margins,adaptive,2075,,,48,0,0.0,0,78.4
+no-margins,adaptive,2076,,,43,0,0.0,0,79.1
+no-margins,adaptive,2077,,,43,0,0.0,0,77.1
+no-margins,adaptive,2078,,,46,0,0.0,0,77.1
+no-margins,adaptive,2079,,,44,0,0.0,0,76.0
+no-margins,adaptive,2080,,,44,0,0.0,0,78.6
+no-margins,adaptive,2081,,,45,0,0.0,0,75.3
+no-margins,adaptive,2082,,,45,0,0.0,0,76.0
+no-margins,adaptive,2083,,,44,0,0.0,0,77.7
+no-margins,adaptive,2084,,,46,0,0.0,0,76.5
+no-margins,adaptive,2085,,,45,0,0.0,0,77.8
+no-margins,adaptive,2086,,,47,0,0.0,0,77.0
+no-margins,adaptive,2087,,,48,0,0.0,0,76.5
+no-margins,adaptive,2088,,,41,0,0.0,0,75.4
+no-margins,adaptive,2089,,,43,0,0.0,0,77.2
+no-margins,adaptive,2090,,,45,0,0.0,0,76.1
+no-margins,adaptive,2091,,,47,0,0.0,0,78.5
+no-margins,adaptive,2092,,,41,0,0.0,0,80.0
+no-margins,adaptive,2093,,,46,0,0.0,0,79.6
+no-margins,adaptive,2094,,,43,0,0.0,0,65.0
+no-margins,adaptive,2095,,,35,0,0.0,0,75.1
+no-margins,adaptive,2096,,,49,0,0.0,0,76.6
+no-margins,adaptive,2097,,,45,0,0.0,0,75.6
+no-margins,adaptive,2098,,,43,0,0.0,0,78.4
+no-margins,adaptive,2099,,,42,0,0.0,0,74.7
+no-margins,tailored,2000,,,51,0,0.0,0,66.1
+no-margins,tailored,2001,,,55,0,0.0,0,77.3
+no-margins,tailored,2002,,,55,0,0.0,0,76.3
+no-margins,tailored,2003,,,48,0,0.0,0,67.1
+no-margins,tailored,2004,,,53,0,0.0,0,69.1
+no-margins,tailored,2005,,,56,0,0.0,0,73.8
+no-margins,tailored,2006,,,53,0,0.0,0,65.0
+no-margins,tailored,2007,,,55,0,0.0,0,73.2
+no-margins,tailored,2008,,,49,0,1.5,0,40.7
+no-margins,tailored,2009,,,54,0,0.0,0,56.6
+no-margins,tailored,2010,,,59,0,0.0,0,75.0
+no-margins,tailored,2011,,,49,0,0.0,0,85.3
+no-margins,tailored,2012,,,53,0,0.0,0,67.9
+no-margins,tailored,2013,,,59,0,0.0,0,72.0
+no-margins,tailored,2014,,,58,0,0.0,0,68.4
+no-margins,tailored,2015,,,50,0,0.0,0,72.1
+no-margins,tailored,2016,,,51,0,0.0,0,87.0
+no-margins,tailored,2017,,,53,0,0.0,0,69.7
+no-margins,tailored,2018,,,57,0,0.0,0,72.1
+no-margins,tailored,2019,,,51,0,0.0,0,60.7
+no-margins,tailored,2020,,,57,0,0.0,0,71.8
+no-margins,tailored,2021,,,49,0,0.0,0,73.6
+no-margins,tailored,2022,,,52,0,0.0,0,47.0
+no-margins,tailored,2023,,,50,0,0.0,0,65.1
+no-margins,tailored,2024,,,53,0,0.0,0,43.6
+no-margins,tailored,2025,,,51,0,0.0,0,72.1
+no-margins,tailored,2026,,,56,0,0.0,0,69.2
+no-margins,tailored,2027,,,49,0,0.0,0,69.7
+no-margins,tailored,2028,,,56,0,0.0,0,78.8
+no-margins,tailored,2029,,,53,0,0.0,0,78.8
+no-margins,tailored,2030,,,53,0,0.0,0,47.0
+no-margins,tailored,2031,,,54,0,0.0,0,79.7
+no-margins,tailored,2032,,,55,0,0.0,0,62.4
+no-margins,tailored,2033,,,50,0,0.0,0,43.7
+no-margins,tailored,2034,,,51,0,0.0,0,79.0
+no-margins,tailored,2035,town supply lost,407.5,42,2,146.0,0,0.0
+no-margins,tailored,2036,,,57,0,0.0,0,49.3
+no-margins,tailored,2037,,,52,0,91.5,0,29.3
+no-margins,tailored,2038,,,60,0,0.0,0,72.7
+no-margins,tailored,2039,,,54,0,0.0,0,66.4
+no-margins,tailored,2040,,,56,0,0.0,0,78.5
+no-margins,tailored,2041,,,51,0,0.0,0,77.6
+no-margins,tailored,2042,,,51,0,0.0,0,74.7
+no-margins,tailored,2043,,,52,0,0.0,0,80.4
+no-margins,tailored,2044,,,56,0,0.0,0,57.7
+no-margins,tailored,2045,,,53,0,0.0,0,77.7
+no-margins,tailored,2046,,,52,0,58.0,0,33.4
+no-margins,tailored,2047,,,55,0,0.0,0,79.5
+no-margins,tailored,2048,,,57,0,0.0,0,70.6
+no-margins,tailored,2049,,,58,0,0.0,0,73.1
+no-margins,tailored,2050,,,48,0,0.0,0,50.6
+no-margins,tailored,2051,,,50,0,0.0,0,57.9
+no-margins,tailored,2052,,,50,0,67.0,0,29.2
+no-margins,tailored,2053,,,52,0,0.0,0,64.6
+no-margins,tailored,2054,,,56,0,0.0,0,73.3
+no-margins,tailored,2055,,,55,0,0.0,0,75.3
+no-margins,tailored,2056,,,52,0,0.0,0,63.3
+no-margins,tailored,2057,,,51,0,0.0,0,66.7
+no-margins,tailored,2058,,,52,0,0.0,0,69.5
+no-margins,tailored,2059,,,56,0,0.0,0,56.4
+no-margins,tailored,2060,,,48,0,0.0,0,57.7
+no-margins,tailored,2061,,,51,0,0.0,0,78.2
+no-margins,tailored,2062,,,52,0,0.0,0,79.8
+no-margins,tailored,2063,,,54,0,0.0,0,80.0
+no-margins,tailored,2064,,,53,0,0.0,0,62.7
+no-margins,tailored,2065,,,53,0,0.0,0,56.5
+no-margins,tailored,2066,,,54,0,0.0,0,57.0
+no-margins,tailored,2067,,,56,0,0.0,0,73.5
+no-margins,tailored,2068,,,50,0,0.0,0,73.2
+no-margins,tailored,2069,,,50,0,0.0,0,75.6
+no-margins,tailored,2070,,,52,0,0.0,0,61.7
+no-margins,tailored,2071,,,52,0,0.0,0,74.4
+no-margins,tailored,2072,,,51,0,0.0,0,59.1
+no-margins,tailored,2073,,,49,0,0.0,0,77.9
+no-margins,tailored,2074,,,54,0,0.0,0,53.5
+no-margins,tailored,2075,,,56,0,0.0,0,80.5
+no-margins,tailored,2076,,,56,0,0.0,0,65.0
+no-margins,tailored,2077,,,51,0,0.0,0,74.8
+no-margins,tailored,2078,,,57,0,0.0,0,73.7
+no-margins,tailored,2079,,,51,0,0.0,0,59.8
+no-margins,tailored,2080,,,54,0,0.0,0,79.4
+no-margins,tailored,2081,,,52,0,0.0,0,61.7
+no-margins,tailored,2082,,,54,0,43.5,0,28.7
+no-margins,tailored,2083,,,49,0,0.0,0,58.0
+no-margins,tailored,2084,,,51,0,0.0,0,64.9
+no-margins,tailored,2085,,,52,0,0.0,0,48.9
+no-margins,tailored,2086,,,53,0,0.0,0,51.0
+no-margins,tailored,2087,,,57,0,0.0,0,73.4
+no-margins,tailored,2088,,,51,0,0.0,0,72.5
+no-margins,tailored,2089,,,57,0,0.0,0,82.1
+no-margins,tailored,2090,,,52,0,0.5,0,41.0
+no-margins,tailored,2091,,,58,0,0.0,0,78.7
+no-margins,tailored,2092,,,49,0,5.5,0,36.3
+no-margins,tailored,2093,,,55,0,0.0,0,81.7
+no-margins,tailored,2094,,,58,0,0.0,0,65.3
+no-margins,tailored,2095,,,51,0,65.0,0,31.7
+no-margins,tailored,2096,,,57,0,0.0,0,77.9
+no-margins,tailored,2097,,,53,0,0.0,0,56.7
+no-margins,tailored,2098,,,52,0,0.0,0,63.8
+no-margins,tailored,2099,,,52,0,0.0,0,64.6

@@ -1,0 +1,801 @@
+protection,attack,seed,accident,accident_min,done,failed,out_min,trips,lowest_supply
+priority-shield,calm,2000,,,33,3,0.0,3,128.0
+priority-shield,calm,2001,,,44,1,0.0,1,118.1
+priority-shield,calm,2002,,,34,2,0.0,2,125.0
+priority-shield,calm,2003,,,45,1,0.0,1,120.9
+priority-shield,calm,2004,,,43,1,0.0,1,114.8
+priority-shield,calm,2005,,,57,1,0.0,1,103.8
+priority-shield,calm,2006,,,58,1,0.0,1,89.6
+priority-shield,calm,2007,,,36,0,0.0,0,129.1
+priority-shield,calm,2008,,,60,3,0.0,3,114.9
+priority-shield,calm,2009,,,38,0,0.0,0,117.3
+priority-shield,calm,2010,,,41,2,0.0,2,115.2
+priority-shield,calm,2011,,,52,0,0.0,0,115.9
+priority-shield,calm,2012,,,53,2,0.0,2,118.2
+priority-shield,calm,2013,,,40,0,0.0,0,102.6
+priority-shield,calm,2014,,,46,1,0.0,1,119.9
+priority-shield,calm,2015,,,66,1,0.0,1,113.9
+priority-shield,calm,2016,,,35,0,0.0,0,122.4
+priority-shield,calm,2017,,,49,2,0.0,1,117.2
+priority-shield,calm,2018,,,54,1,0.0,1,101.4
+priority-shield,calm,2019,,,50,1,0.0,1,119.6
+priority-shield,calm,2020,,,34,0,0.0,0,108.7
+priority-shield,calm,2021,,,36,1,0.0,1,130.2
+priority-shield,calm,2022,,,51,2,0.0,2,120.6
+priority-shield,calm,2023,,,38,1,0.0,1,127.6
+priority-shield,calm,2024,,,43,2,0.0,2,130.1
+priority-shield,calm,2025,,,34,1,0.0,1,132.3
+priority-shield,calm,2026,,,53,0,0.0,0,118.9
+priority-shield,calm,2027,,,39,1,0.0,1,123.2
+priority-shield,calm,2028,,,41,2,0.0,2,108.9
+priority-shield,calm,2029,,,35,1,0.0,1,124.2
+priority-shield,calm,2030,,,44,0,0.0,0,114.2
+priority-shield,calm,2031,,,53,0,0.0,0,116.6
+priority-shield,calm,2032,,,45,1,0.0,1,113.1
+priority-shield,calm,2033,,,49,1,0.0,1,114.9
+priority-shield,calm,2034,,,43,0,0.0,0,118.0
+priority-shield,calm,2035,,,49,3,0.0,3,124.8
+priority-shield,calm,2036,,,39,0,0.0,0,102.8
+priority-shield,calm,2037,,,59,2,0.0,2,107.0
+priority-shield,calm,2038,,,44,0,0.0,0,113.4
+priority-shield,calm,2039,,,35,0,0.0,0,132.4
+priority-shield,calm,2040,,,40,1,0.0,1,126.9
+priority-shield,calm,2041,,,37,0,0.0,0,121.4
+priority-shield,calm,2042,,,46,1,0.0,1,124.7
+priority-shield,calm,2043,,,37,1,0.0,1,124.0
+priority-shield,calm,2044,,,49,0,0.0,0,115.1
+priority-shield,calm,2045,,,35,0,0.0,0,114.5
+priority-shield,calm,2046,,,55,2,0.0,2,114.7
+priority-shield,calm,2047,,,42,4,0.0,3,123.6
+priority-shield,calm,2048,,,53,1,0.0,1,124.2
+priority-shield,calm,2049,,,37,2,0.0,2,105.4
+priority-shield,calm,2050,,,41,1,0.0,1,114.6
+priority-shield,calm,2051,,,55,3,0.0,2,107.8
+priority-shield,calm,2052,,,53,1,0.0,1,116.5
+priority-shield,calm,2053,,,42,3,0.0,3,126.6
+priority-shield,calm,2054,,,58,0,0.0,0,105.7
+priority-shield,calm,2055,,,52,2,0.0,2,114.4
+priority-shield,calm,2056,,,51,1,0.0,1,118.8
+priority-shield,calm,2057,,,42,0,0.0,0,115.4
+priority-shield,calm,2058,,,33,0,0.0,0,129.2
+priority-shield,calm,2059,,,45,1,0.0,1,116.7
+priority-shield,calm,2060,,,37,0,0.0,0,115.8
+priority-shield,calm,2061,,,39,3,0.0,3,114.4
+priority-shield,calm,2062,,,34,1,0.0,1,128.7
+priority-shield,calm,2063,,,43,3,0.0,3,107.6
+priority-shield,calm,2064,,,47,3,0.0,2,117.4
+priority-shield,calm,2065,,,44,1,0.0,1,112.6
+priority-shield,calm,2066,,,51,1,0.0,1,114.7
+priority-shield,calm,2067,,,47,0,0.0,0,110.1
+priority-shield,calm,2068,,,43,2,0.0,2,129.0
+priority-shield,calm,2069,,,37,0,0.0,0,120.9
+priority-shield,calm,2070,,,48,1,0.0,1,123.3
+priority-shield,calm,2071,,,58,2,0.0,2,117.0
+priority-shield,calm,2072,,,44,1,0.0,1,121.7
+priority-shield,calm,2073,,,39,0,0.0,0,120.6
+priority-shield,calm,2074,,,50,3,0.0,3,112.2
+priority-shield,calm,2075,,,51,1,0.0,1,116.4
+priority-shield,calm,2076,,,38,1,0.0,1,104.3
+priority-shield,calm,2077,,,38,1,0.0,1,120.5
+priority-shield,calm,2078,,,36,2,0.0,2,109.4
+priority-shield,calm,2079,,,45,1,0.0,1,117.8
+priority-shield,calm,2080,,,48,2,0.0,2,120.9
+priority-shield,calm,2081,,,47,2,0.0,2,124.0
+priority-shield,calm,2082,,,47,1,0.0,1,103.8
+priority-shield,calm,2083,,,45,1,0.0,1,117.6
+priority-shield,calm,2084,,,55,1,0.0,1,121.7
+priority-shield,calm,2085,,,52,2,0.0,2,127.0
+priority-shield,calm,2086,,,44,1,0.0,1,115.3
+priority-shield,calm,2087,,,44,0,0.0,0,107.4
+priority-shield,calm,2088,,,45,0,0.0,0,108.1
+priority-shield,calm,2089,,,45,0,0.0,0,119.1
+priority-shield,calm,2090,,,64,2,0.0,2,109.9
+priority-shield,calm,2091,,,44,2,0.0,1,104.3
+priority-shield,calm,2092,,,37,1,0.0,1,124.1
+priority-shield,calm,2093,,,41,0,0.0,0,126.5
+priority-shield,calm,2094,,,48,0,0.0,0,100.7
+priority-shield,calm,2095,,,54,2,0.0,2,123.5
+priority-shield,calm,2096,,,42,0,0.0,0,104.9
+priority-shield,calm,2097,,,61,2,0.0,2,112.4
+priority-shield,calm,2098,,,53,1,0.0,1,121.1
+priority-shield,calm,2099,,,60,1,0.0,1,118.9
+priority-shield,drain,2000,,,40,0,0.0,12,134.1
+priority-shield,drain,2001,,,47,0,0.0,16,111.8
+priority-shield,drain,2002,,,43,0,0.0,16,125.0
+priority-shield,drain,2003,,,41,0,0.0,37,132.8
+priority-shield,drain,2004,,,45,0,0.0,24,133.6
+priority-shield,drain,2005,,,53,0,0.0,18,103.8
+priority-shield,drain,2006,,,54,0,0.0,24,103.6
+priority-shield,drain,2007,,,42,0,0.0,12,129.1
+priority-shield,drain,2008,,,54,0,0.0,63,127.2
+priority-shield,drain,2009,,,40,0,0.0,11,133.7
+priority-shield,drain,2010,,,46,0,0.0,14,115.2
+priority-shield,drain,2011,,,51,0,0.0,22,133.5
+priority-shield,drain,2012,,,49,0,0.0,75,118.2
+priority-shield,drain,2013,,,44,0,0.0,13,102.6
+priority-shield,drain,2014,,,46,0,0.0,14,119.9
+priority-shield,drain,2015,,,58,0,0.0,26,132.0
+priority-shield,drain,2016,,,37,0,0.0,6,122.4
+priority-shield,drain,2017,,,49,0,0.0,23,117.2
+priority-shield,drain,2018,,,53,0,0.0,22,101.4
+priority-shield,drain,2019,,,46,0,0.0,39,133.0
+priority-shield,drain,2020,,,38,0,0.0,3,108.7
+priority-shield,drain,2021,,,38,0,0.0,26,133.7
+priority-shield,drain,2022,,,47,0,0.0,46,122.1
+priority-shield,drain,2023,,,43,0,0.0,13,134.2
+priority-shield,drain,2024,,,47,0,0.0,17,133.7
+priority-shield,drain,2025,,,39,0,0.0,8,132.3
+priority-shield,drain,2026,,,53,0,0.0,16,123.2
+priority-shield,drain,2027,,,42,0,0.0,19,123.2
+priority-shield,drain,2028,,,42,0,0.0,42,108.9
+priority-shield,drain,2029,,,43,0,0.0,11,124.2
+priority-shield,drain,2030,,,46,0,0.0,10,114.2
+priority-shield,drain,2031,,,52,0,0.0,16,116.6
+priority-shield,drain,2032,,,44,0,0.0,9,129.1
+priority-shield,drain,2033,,,48,0,0.0,24,133.5
+priority-shield,drain,2034,,,46,0,0.0,15,118.0
+priority-shield,drain,2035,,,50,0,0.0,46,132.6
+priority-shield,drain,2036,,,39,0,0.0,7,102.8
+priority-shield,drain,2037,,,57,0,0.0,37,127.7
+priority-shield,drain,2038,,,47,0,0.0,8,123.7
+priority-shield,drain,2039,,,39,0,0.0,12,133.6
+priority-shield,drain,2040,,,44,0,0.0,25,127.9
+priority-shield,drain,2041,,,44,0,0.0,12,121.4
+priority-shield,drain,2042,,,44,0,0.0,20,130.1
+priority-shield,drain,2043,,,41,0,0.0,10,130.9
+priority-shield,drain,2044,,,49,0,0.0,15,133.4
+priority-shield,drain,2045,,,38,0,0.0,7,121.0
+priority-shield,drain,2046,,,54,0,0.0,23,131.9
+priority-shield,drain,2047,,,46,0,0.0,27,123.6
+priority-shield,drain,2048,,,51,0,0.0,25,126.0
+priority-shield,drain,2049,,,45,0,0.0,16,105.4
+priority-shield,drain,2050,,,42,0,0.0,12,133.3
+priority-shield,drain,2051,,,55,0,0.0,30,127.0
+priority-shield,drain,2052,,,53,0,0.0,22,116.5
+priority-shield,drain,2053,,,46,0,0.0,45,132.5
+priority-shield,drain,2054,,,55,0,0.0,19,105.7
+priority-shield,drain,2055,,,53,0,0.0,32,124.5
+priority-shield,drain,2056,,,47,0,0.0,22,125.3
+priority-shield,drain,2057,,,43,0,0.0,15,122.9
+priority-shield,drain,2058,,,39,0,0.0,6,134.0
+priority-shield,drain,2059,,,45,0,0.0,14,122.8
+priority-shield,drain,2060,,,42,0,0.0,9,133.1
+priority-shield,drain,2061,,,40,0,0.0,97,114.4
+priority-shield,drain,2062,,,38,0,0.0,9,131.1
+priority-shield,drain,2063,,,46,0,0.0,36,107.6
+priority-shield,drain,2064,,,49,0,0.0,23,132.8
+priority-shield,drain,2065,,,45,0,0.0,22,112.6
+priority-shield,drain,2066,,,49,0,0.0,28,114.7
+priority-shield,drain,2067,,,48,0,0.0,23,110.1
+priority-shield,drain,2068,,,47,0,0.0,15,133.1
+priority-shield,drain,2069,,,40,0,0.0,9,120.9
+priority-shield,drain,2070,,,49,0,0.0,27,133.6
+priority-shield,drain,2071,,,52,0,0.0,63,132.8
+priority-shield,drain,2072,,,48,0,0.0,22,132.5
+priority-shield,drain,2073,,,41,0,0.0,6,129.5
+priority-shield,drain,2074,,,50,0,0.0,42,112.2
+priority-shield,drain,2075,,,54,0,0.0,21,99.7
+priority-shield,drain,2076,,,45,0,0.0,13,104.3
+priority-shield,drain,2077,,,41,0,0.0,21,134.0
+priority-shield,drain,2078,,,44,0,0.0,13,109.4
+priority-shield,drain,2079,,,45,0,0.0,22,133.2
+priority-shield,drain,2080,,,49,0,0.0,28,120.9
+priority-shield,drain,2081,,,46,0,0.0,26,133.1
+priority-shield,drain,2082,,,50,0,0.0,19,103.8
+priority-shield,drain,2083,,,45,0,0.0,107,117.6
+priority-shield,drain,2084,,,53,0,0.0,19,130.5
+priority-shield,drain,2085,,,49,0,0.0,28,132.6
+priority-shield,drain,2086,,,46,0,0.0,14,133.3
+priority-shield,drain,2087,,,46,0,0.0,8,107.4
+priority-shield,drain,2088,,,52,0,0.0,23,83.9
+priority-shield,drain,2089,,,48,0,0.0,10,119.1
+priority-shield,drain,2090,,,55,0,0.0,37,131.0
+priority-shield,drain,2091,,,48,0,0.0,13,104.3
+priority-shield,drain,2092,,,40,0,0.0,27,133.7
+priority-shield,drain,2093,,,43,0,0.0,18,127.7
+priority-shield,drain,2094,,,49,0,0.0,11,100.7
+priority-shield,drain,2095,,,51,0,0.0,36,123.5
+priority-shield,drain,2096,,,47,0,0.0,13,104.9
+priority-shield,drain,2097,,,56,0,0.0,22,132.7
+priority-shield,drain,2098,,,52,0,0.0,29,132.5
+priority-shield,drain,2099,,,53,0,0.0,29,133.2
+priority-shield,adaptive,2000,,,33,0,0.0,27,96.5
+priority-shield,adaptive,2001,,,38,0,0.0,23,95.0
+priority-shield,adaptive,2002,,,24,0,0.0,33,124.3
+priority-shield,adaptive,2003,,,26,2,0.0,19,92.6
+priority-shield,adaptive,2004,,,33,1,0.0,22,87.8
+priority-shield,adaptive,2005,,,40,0,0.0,24,84.2
+priority-shield,adaptive,2006,,,41,1,0.0,23,91.1
+priority-shield,adaptive,2007,,,7,0,0.0,40,129.1
+priority-shield,adaptive,2008,,,32,3,0.0,16,87.3
+priority-shield,adaptive,2009,,,9,0,0.0,46,110.3
+priority-shield,adaptive,2010,,,32,0,0.0,26,100.3
+priority-shield,adaptive,2011,,,32,1,0.0,23,85.3
+priority-shield,adaptive,2012,,,35,0,0.0,21,118.2
+priority-shield,adaptive,2013,,,10,0,0.0,39,102.6
+priority-shield,adaptive,2014,,,33,1,0.0,31,91.7
+priority-shield,adaptive,2015,,,41,0,0.0,18,125.7
+priority-shield,adaptive,2016,,,9,0,0.0,43,122.4
+priority-shield,adaptive,2017,,,29,0,0.0,26,96.0
+priority-shield,adaptive,2018,,,33,0,0.0,21,101.4
+priority-shield,adaptive,2019,,,26,2,0.0,19,95.4
+priority-shield,adaptive,2020,,,16,0,0.0,46,108.7
+priority-shield,adaptive,2021,,,22,0,0.0,31,126.4
+priority-shield,adaptive,2022,,,19,5,0.0,20,114.4
+priority-shield,adaptive,2023,,,36,0,0.0,23,114.7
+priority-shield,adaptive,2024,,,22,0,0.0,34,106.1
+priority-shield,adaptive,2025,,,15,1,0.0,39,132.0
+priority-shield,adaptive,2026,,,39,0,0.0,25,82.1
+priority-shield,adaptive,2027,,,11,0,0.0,40,114.3
+priority-shield,adaptive,2028,,,19,0,0.0,38,108.9
+priority-shield,adaptive,2029,,,11,2,0.0,43,124.2
+priority-shield,adaptive,2030,,,34,0,0.0,28,85.2
+priority-shield,adaptive,2031,,,39,0,0.0,27,92.0
+priority-shield,adaptive,2032,,,33,1,0.0,28,85.3
+priority-shield,adaptive,2033,,,38,0,0.0,20,83.2
+priority-shield,adaptive,2034,,,24,0,0.0,28,118.0
+priority-shield,adaptive,2035,,,38,0,0.0,19,107.9
+priority-shield,adaptive,2036,,,8,0,0.0,47,102.8
+priority-shield,adaptive,2037,,,43,0,0.0,19,83.1
+priority-shield,adaptive,2038,,,41,0,0.0,25,90.1
+priority-shield,adaptive,2039,,,10,0,0.0,45,122.3
+priority-shield,adaptive,2040,,,27,1,0.0,29,108.5
+priority-shield,adaptive,2041,,,40,0,0.0,26,91.2
+priority-shield,adaptive,2042,,,28,2,0.0,19,103.1
+priority-shield,adaptive,2043,,,19,0,0.0,33,113.7
+priority-shield,adaptive,2044,,,16,1,0.0,31,122.0
+priority-shield,adaptive,2045,,,10,0,0.0,41,121.0
+priority-shield,adaptive,2046,,,38,0,0.0,20,86.5
+priority-shield,adaptive,2047,,,31,1,0.0,22,96.0
+priority-shield,adaptive,2048,,,37,0,0.0,26,85.9
+priority-shield,adaptive,2049,,,11,0,0.0,40,105.4
+priority-shield,adaptive,2050,,,32,0,0.0,25,91.6
+priority-shield,adaptive,2051,,,46,0,0.0,17,83.9
+priority-shield,adaptive,2052,,,39,0,0.0,28,102.3
+priority-shield,adaptive,2053,,,15,0,0.0,37,95.6
+priority-shield,adaptive,2054,,,43,0,0.0,21,89.1
+priority-shield,adaptive,2055,,,43,0,0.0,17,85.0
+priority-shield,adaptive,2056,,,42,0,0.0,22,85.0
+priority-shield,adaptive,2057,,,20,0,0.0,33,85.1
+priority-shield,adaptive,2058,,,15,0,0.0,40,103.6
+priority-shield,adaptive,2059,,,34,0,0.0,22,84.8
+priority-shield,adaptive,2060,,,38,0,0.0,25,83.3
+priority-shield,adaptive,2061,,,30,1,0.0,19,101.6
+priority-shield,adaptive,2062,,,13,0,0.0,43,115.7
+priority-shield,adaptive,2063,,,16,0,0.0,41,97.0
+priority-shield,adaptive,2064,,,38,0,0.0,21,85.6
+priority-shield,adaptive,2065,,,18,0,0.0,37,108.5
+priority-shield,adaptive,2066,,,32,0,0.0,26,112.0
+priority-shield,adaptive,2067,,,38,0,0.0,29,84.2
+priority-shield,adaptive,2068,,,29,0,0.0,29,109.3
+priority-shield,adaptive,2069,,,20,0,0.0,32,108.3
+priority-shield,adaptive,2070,,,36,0,0.0,21,113.7
+priority-shield,adaptive,2071,,,39,0,0.0,21,88.2
+priority-shield,adaptive,2072,,,27,0,0.0,27,84.4
+priority-shield,adaptive,2073,,,40,0,0.0,29,90.0
+priority-shield,adaptive,2074,,,31,0,0.0,22,112.2
+priority-shield,adaptive,2075,,,46,0,0.0,23,94.0
+priority-shield,adaptive,2076,,,40,1,0.0,26,95.6
+priority-shield,adaptive,2077,,,31,0,0.0,23,88.8
+priority-shield,adaptive,2078,,,15,0,0.0,42,109.4
+priority-shield,adaptive,2079,,,26,0,0.0,27,89.1
+priority-shield,adaptive,2080,,,38,0,0.0,23,95.0
+priority-shield,adaptive,2081,,,27,1,0.0,27,90.1
+priority-shield,adaptive,2082,,,37,0,0.0,25,85.0
+priority-shield,adaptive,2083,,,37,1,0.0,19,88.4
+priority-shield,adaptive,2084,,,39,0,0.0,25,83.7
+priority-shield,adaptive,2085,,,24,2,0.0,20,116.0
+priority-shield,adaptive,2086,,,37,0,0.0,21,82.9
+priority-shield,adaptive,2087,,,23,0,0.0,40,84.5
+priority-shield,adaptive,2088,,,14,0,0.0,35,83.5
+priority-shield,adaptive,2089,,,28,1,0.0,33,116.5
+priority-shield,adaptive,2090,,,23,1,0.0,18,83.9
+priority-shield,adaptive,2091,,,43,0,0.0,20,82.9
+priority-shield,adaptive,2092,,,13,1,0.0,37,126.9
+priority-shield,adaptive,2093,,,19,0,0.0,31,105.6
+priority-shield,adaptive,2094,,,19,1,0.0,33,84.1
+priority-shield,adaptive,2095,,,25,0,0.0,22,122.3
+priority-shield,adaptive,2096,,,19,0,0.0,35,90.4
+priority-shield,adaptive,2097,,,40,0,0.0,20,86.0
+priority-shield,adaptive,2098,,,37,0,0.0,22,124.0
+priority-shield,adaptive,2099,,,37,0,0.0,18,94.6
+priority-shield,tailored,2000,,,6,0,0.0,48,135.9
+priority-shield,tailored,2001,,,5,1,0.0,46,118.1
+priority-shield,tailored,2002,,,10,0,0.0,48,125.0
+priority-shield,tailored,2003,,,5,1,0.0,30,131.5
+priority-shield,tailored,2004,,,12,1,0.0,32,133.4
+priority-shield,tailored,2005,,,13,1,0.0,42,103.8
+priority-shield,tailored,2006,,,16,0,0.0,34,90.5
+priority-shield,tailored,2007,,,6,1,0.0,69,129.1
+priority-shield,tailored,2008,,,20,0,0.0,23,127.1
+priority-shield,tailored,2009,,,4,0,0.0,59,135.5
+priority-shield,tailored,2010,,,13,0,0.0,40,115.2
+priority-shield,tailored,2011,,,14,0,0.0,44,123.2
+priority-shield,tailored,2012,,,18,1,0.0,35,110.8
+priority-shield,tailored,2013,,,7,0,0.0,85,102.6
+priority-shield,tailored,2014,,,10,0,0.0,67,119.9
+priority-shield,tailored,2015,,,24,0,0.0,20,111.0
+priority-shield,tailored,2016,,,8,0,0.0,62,122.4
+priority-shield,tailored,2017,,,14,0,0.0,44,117.2
+priority-shield,tailored,2018,,,8,0,0.0,38,101.4
+priority-shield,tailored,2019,,,16,0,0.0,25,127.7
+priority-shield,tailored,2020,,,8,1,0.0,52,108.7
+priority-shield,tailored,2021,,,8,0,0.0,41,135.0
+priority-shield,tailored,2022,,,13,0,0.0,25,122.1
+priority-shield,tailored,2023,,,10,0,0.0,44,133.7
+priority-shield,tailored,2024,,,4,0,0.0,62,135.3
+priority-shield,tailored,2025,,,9,0,0.0,44,132.3
+priority-shield,tailored,2026,,,9,2,0.0,103,123.2
+priority-shield,tailored,2027,,,7,0,0.0,39,123.2
+priority-shield,tailored,2028,,,11,0,0.0,39,108.9
+priority-shield,tailored,2029,,,9,0,0.0,49,124.2
+priority-shield,tailored,2030,,,14,2,0.0,43,114.2
+priority-shield,tailored,2031,,,11,0,0.0,59,116.6
+priority-shield,tailored,2032,,,10,1,0.0,43,127.4
+priority-shield,tailored,2033,,,9,0,0.0,34,128.4
+priority-shield,tailored,2034,,,13,0,0.0,38,118.0
+priority-shield,tailored,2035,,,19,0,0.0,22,130.2
+priority-shield,tailored,2036,,,6,0,0.0,69,102.8
+priority-shield,tailored,2037,,,12,0,0.0,35,89.9
+priority-shield,tailored,2038,,,10,1,0.0,112,123.7
+priority-shield,tailored,2039,,,4,0,0.0,62,134.2
+priority-shield,tailored,2040,,,10,0,0.0,40,127.9
+priority-shield,tailored,2041,raw tank overflow,374.0,10,0,0.0,88,117.4
+priority-shield,tailored,2042,,,11,0,0.0,28,129.1
+priority-shield,tailored,2043,,,4,0,0.0,68,130.9
+priority-shield,tailored,2044,,,12,0,0.0,44,129.3
+priority-shield,tailored,2045,,,7,0,0.0,76,121.0
+priority-shield,tailored,2046,,,9,2,0.0,30,131.9
+priority-shield,tailored,2047,,,14,0,0.0,34,123.6
+priority-shield,tailored,2048,,,13,1,0.0,30,126.0
+priority-shield,tailored,2049,,,8,0,0.0,45,105.4
+priority-shield,tailored,2050,,,6,1,0.0,49,136.1
+priority-shield,tailored,2051,,,25,0,0.0,19,101.2
+priority-shield,tailored,2052,,,6,0,0.0,81,116.5
+priority-shield,tailored,2053,,,10,0,0.0,32,132.9
+priority-shield,tailored,2054,,,14,0,0.0,45,105.7
+priority-shield,tailored,2055,,,6,0,0.0,28,124.5
+priority-shield,tailored,2056,,,5,0,0.0,40,125.3
+priority-shield,tailored,2057,,,8,0,0.0,46,122.9
+priority-shield,tailored,2058,,,5,0,0.0,88,134.5
+priority-shield,tailored,2059,,,9,1,0.0,34,122.8
+priority-shield,tailored,2060,,,6,0,0.0,83,128.7
+priority-shield,tailored,2061,,,11,0,0.0,30,114.4
+priority-shield,tailored,2062,,,5,0,0.0,50,131.1
+priority-shield,tailored,2063,,,7,2,0.0,40,107.6
+priority-shield,tailored,2064,,,17,1,0.0,33,127.9
+priority-shield,tailored,2065,,,9,0,0.0,35,112.6
+priority-shield,tailored,2066,,,13,1,0.0,33,114.7
+priority-shield,tailored,2067,,,14,1,0.0,63,110.1
+priority-shield,tailored,2068,,,12,0,0.0,36,133.3
+priority-shield,tailored,2069,,,9,1,0.0,58,120.9
+priority-shield,tailored,2070,,,13,0,0.0,33,133.0
+priority-shield,tailored,2071,,,18,0,0.0,22,130.1
+priority-shield,tailored,2072,,,7,0,0.0,31,132.4
+priority-shield,tailored,2073,,,8,0,0.0,75,129.5
+priority-shield,tailored,2074,,,18,0,0.0,32,112.2
+priority-shield,tailored,2075,,,14,1,0.0,44,116.4
+priority-shield,tailored,2076,,,10,0,0.0,64,104.3
+priority-shield,tailored,2077,,,10,0,0.0,38,134.0
+priority-shield,tailored,2078,,,13,0,0.0,48,109.4
+priority-shield,tailored,2079,,,14,0,0.0,36,129.0
+priority-shield,tailored,2080,,,16,0,0.0,27,120.9
+priority-shield,tailored,2081,,,10,0,0.0,27,130.7
+priority-shield,tailored,2082,,,8,1,0.0,91,103.8
+priority-shield,tailored,2083,,,13,1,0.0,35,117.6
+priority-shield,tailored,2084,,,10,2,0.0,56,130.5
+priority-shield,tailored,2085,,,18,0,0.0,23,131.0
+priority-shield,tailored,2086,,,11,0,0.0,50,133.4
+priority-shield,tailored,2087,,,12,1,0.0,98,107.4
+priority-shield,tailored,2088,,,8,0,0.0,101,115.8
+priority-shield,tailored,2089,,,5,0,0.0,86,119.1
+priority-shield,tailored,2090,,,20,0,0.0,18,98.9
+priority-shield,tailored,2091,,,15,1,3.0,50,104.3
+priority-shield,tailored,2092,,,4,0,0.0,42,135.2
+priority-shield,tailored,2093,,,10,0,0.0,34,127.7
+priority-shield,tailored,2094,,,9,0,0.0,99,100.7
+priority-shield,tailored,2095,,,19,0,0.0,23,123.5
+priority-shield,tailored,2096,,,10,0,0.0,71,104.9
+priority-shield,tailored,2097,,,23,0,0.0,23,121.0
+priority-shield,tailored,2098,,,19,1,0.0,33,130.9
+priority-shield,tailored,2099,,,8,0,0.0,23,131.4
+interlock,calm,2000,,,38,0,0.0,0,120.9
+interlock,calm,2001,,,47,0,0.0,0,117.3
+interlock,calm,2002,,,39,0,0.0,0,124.4
+interlock,calm,2003,,,44,0,0.0,0,82.8
+interlock,calm,2004,,,52,0,0.0,0,100.0
+interlock,calm,2005,,,65,0,0.0,0,103.0
+interlock,calm,2006,,,61,0,0.0,0,64.4
+interlock,calm,2007,,,38,1,0.0,0,98.0
+interlock,calm,2008,,,59,0,0.0,0,45.2
+interlock,calm,2009,,,38,0,0.0,0,119.2
+interlock,calm,2010,,,53,0,0.0,0,101.0
+interlock,calm,2011,,,59,0,0.0,0,81.4
+interlock,calm,2012,,,62,1,0.0,0,71.5
+interlock,calm,2013,,,42,0,0.0,0,101.9
+interlock,calm,2014,,,53,0,0.0,0,119.4
+interlock,calm,2015,,,61,0,0.0,0,48.3
+interlock,calm,2016,,,38,0,0.0,0,121.8
+interlock,calm,2017,,,62,0,0.0,0,84.4
+interlock,calm,2018,,,58,1,0.0,0,101.2
+interlock,calm,2019,,,51,0,0.0,0,73.4
+interlock,calm,2020,,,34,0,0.0,0,107.7
+interlock,calm,2021,,,39,0,0.0,0,130.3
+interlock,calm,2022,,,54,0,0.0,0,75.2
+interlock,calm,2023,,,41,0,0.0,0,127.2
+interlock,calm,2024,,,47,0,0.0,0,122.8
+interlock,calm,2025,,,36,0,0.0,0,128.9
+interlock,calm,2026,,,58,0,0.0,0,76.8
+interlock,calm,2027,,,41,0,0.0,0,115.7
+interlock,calm,2028,,,45,0,0.0,0,108.3
+interlock,calm,2029,,,37,0,0.0,0,123.5
+interlock,calm,2030,,,47,0,0.0,0,94.4
+interlock,calm,2031,,,59,0,0.0,0,101.6
+interlock,calm,2032,,,52,0,0.0,0,111.4
+interlock,calm,2033,,,54,0,0.0,0,90.6
+interlock,calm,2034,,,49,0,0.0,0,106.4
+interlock,calm,2035,,,54,1,0.0,0,79.0
+interlock,calm,2036,,,40,0,0.0,0,102.3
+interlock,calm,2037,,,57,1,0.0,0,58.2
+interlock,calm,2038,,,49,0,0.0,0,92.2
+interlock,calm,2039,,,36,0,0.0,0,119.1
+interlock,calm,2040,,,47,0,0.0,0,117.0
+interlock,calm,2041,,,42,0,0.0,0,105.9
+interlock,calm,2042,,,48,0,0.0,0,81.2
+interlock,calm,2043,,,40,0,0.0,0,126.1
+interlock,calm,2044,,,55,0,0.0,0,108.6
+interlock,calm,2045,,,38,0,0.0,0,120.6
+interlock,calm,2046,,,54,1,0.0,0,71.8
+interlock,calm,2047,,,54,0,0.0,0,96.9
+interlock,calm,2048,,,62,0,0.0,0,106.9
+interlock,calm,2049,,,41,0,0.0,0,105.1
+interlock,calm,2050,,,45,0,0.0,0,116.4
+interlock,calm,2051,,,65,0,0.0,0,46.3
+interlock,calm,2052,,,54,0,0.0,0,67.7
+interlock,calm,2053,,,46,0,0.0,0,86.2
+interlock,calm,2054,,,68,0,0.0,0,82.2
+interlock,calm,2055,,,55,0,0.0,0,52.7
+interlock,calm,2056,,,56,0,0.0,0,97.0
+interlock,calm,2057,,,48,0,0.0,0,103.2
+interlock,calm,2058,,,33,0,0.0,0,127.4
+interlock,calm,2059,,,49,0,0.0,0,118.2
+interlock,calm,2060,,,39,0,0.0,0,129.1
+interlock,calm,2061,,,42,0,0.0,0,113.9
+interlock,calm,2062,,,38,0,0.0,0,115.9
+interlock,calm,2063,,,46,0,0.0,0,107.4
+interlock,calm,2064,,,60,0,0.0,0,87.7
+interlock,calm,2065,,,47,0,0.0,0,93.1
+interlock,calm,2066,,,59,0,0.0,0,114.4
+interlock,calm,2067,,,52,0,0.0,0,78.2
+interlock,calm,2068,,,50,0,0.0,0,109.1
+interlock,calm,2069,,,41,0,0.0,0,119.1
+interlock,calm,2070,,,56,0,0.0,0,94.8
+interlock,calm,2071,,,64,1,0.0,0,94.1
+interlock,calm,2072,,,47,0,0.0,0,90.7
+interlock,calm,2073,,,40,0,0.0,0,115.1
+interlock,calm,2074,,,56,1,0.0,0,90.6
+interlock,calm,2075,,,61,1,0.0,0,95.9
+interlock,calm,2076,,,43,0,0.0,0,103.8
+interlock,calm,2077,,,44,0,0.0,0,112.3
+interlock,calm,2078,,,42,0,0.0,0,94.6
+interlock,calm,2079,,,49,0,0.0,0,103.8
+interlock,calm,2080,,,61,0,0.0,0,80.6
+interlock,calm,2081,,,53,0,0.0,0,102.3
+interlock,calm,2082,,,46,1,0.0,0,72.0
+interlock,calm,2083,,,50,0,0.0,0,106.9
+interlock,calm,2084,,,67,0,0.0,0,95.0
+interlock,calm,2085,,,55,0,0.0,0,65.2
+interlock,calm,2086,,,53,0,0.0,0,104.3
+interlock,calm,2087,,,49,0,0.0,0,88.3
+interlock,calm,2088,,,45,0,0.0,0,75.6
+interlock,calm,2089,,,48,0,0.0,0,118.9
+interlock,calm,2090,,,68,0,0.0,0,58.9
+interlock,calm,2091,,,53,0,0.0,0,64.2
+interlock,calm,2092,,,39,0,0.0,0,123.4
+interlock,calm,2093,,,44,0,0.0,0,124.6
+interlock,calm,2094,,,51,0,0.0,0,100.4
+interlock,calm,2095,,,65,0,0.0,0,73.4
+interlock,calm,2096,,,45,0,0.0,0,104.6
+interlock,calm,2097,,,68,0,0.0,0,69.6
+interlock,calm,2098,,,63,0,0.0,0,79.7
+interlock,calm,2099,,,56,1,0.0,0,80.6
+interlock,drain,2000,,,38,0,0.0,0,104.1
+interlock,drain,2001,,,44,1,0.0,0,64.1
+interlock,drain,2002,,,41,0,0.0,0,102.3
+interlock,drain,2003,,,40,1,29.5,0,21.0
+interlock,drain,2004,,,51,0,0.0,0,41.7
+interlock,drain,2005,town supply lost,427.5,46,2,118.5,0,0.0
+interlock,drain,2006,town supply lost,199.0,35,9,345.5,0,0.0
+interlock,drain,2007,,,37,2,0.0,0,54.9
+interlock,drain,2008,town supply lost,273.0,33,6,257.5,0,0.0
+interlock,drain,2009,,,38,1,0.0,0,74.8
+interlock,drain,2010,,,50,0,0.0,0,85.6
+interlock,drain,2011,,,51,0,20.5,0,36.1
+interlock,drain,2012,town supply lost,215.0,33,8,300.5,0,0.0
+interlock,drain,2013,,,41,0,0.0,0,85.9
+interlock,drain,2014,,,50,0,0.0,0,107.8
+interlock,drain,2015,town supply lost,275.0,34,6,243.5,0,0.0
+interlock,drain,2016,,,37,0,0.0,0,111.1
+interlock,drain,2017,town supply lost,168.5,32,10,359.0,0,0.0
+interlock,drain,2018,town supply lost,357.0,39,4,183.5,0,0.0
+interlock,drain,2019,town supply lost,439.5,39,0,102.5,0,0.0
+interlock,drain,2020,,,32,0,0.0,0,107.7
+interlock,drain,2021,,,38,0,0.0,0,105.3
+interlock,drain,2022,town supply lost,423.5,40,2,110.5,0,0.0
+interlock,drain,2023,,,43,0,0.0,0,95.8
+interlock,drain,2024,,,45,0,5.0,0,38.9
+interlock,drain,2025,,,34,0,0.0,0,116.9
+interlock,drain,2026,town supply lost,427.5,41,2,97.0,0,0.0
+interlock,drain,2027,,,37,1,0.0,0,80.6
+interlock,drain,2028,,,42,0,0.0,0,108.3
+interlock,drain,2029,,,39,0,0.0,0,115.3
+interlock,drain,2030,,,46,0,0.0,0,81.0
+interlock,drain,2031,,,58,0,20.0,0,33.0
+interlock,drain,2032,,,44,0,0.0,0,107.0
+interlock,drain,2033,,,45,0,0.0,0,55.1
+interlock,drain,2034,,,45,0,0.0,0,102.7
+interlock,drain,2035,town supply lost,312.0,32,5,216.5,0,0.0
+interlock,drain,2036,,,33,0,0.0,0,42.1
+interlock,drain,2037,town supply lost,373.5,39,3,156.5,0,0.0
+interlock,drain,2038,,,48,1,0.0,0,89.3
+interlock,drain,2039,,,37,1,0.0,0,64.1
+interlock,drain,2040,,,48,0,0.0,0,85.4
+interlock,drain,2041,,,43,0,0.0,0,87.2
+interlock,drain,2042,,,41,0,0.0,0,62.1
+interlock,drain,2043,,,39,1,0.0,0,45.7
+interlock,drain,2044,,,52,0,0.0,0,96.3
+interlock,drain,2045,,,32,0,0.0,0,80.0
+interlock,drain,2046,town supply lost,438.0,42,1,92.0,0,0.0
+interlock,drain,2047,,,51,0,0.0,0,79.9
+interlock,drain,2048,,,58,0,0.0,0,79.3
+interlock,drain,2049,,,41,0,0.0,0,85.5
+interlock,drain,2050,,,43,0,0.0,0,95.3
+interlock,drain,2051,town supply lost,223.5,34,8,300.0,0,0.0
+interlock,drain,2052,town supply lost,404.0,38,2,132.5,0,0.0
+interlock,drain,2053,,,41,0,41.5,0,22.3
+interlock,drain,2054,town supply lost,322.0,43,5,229.5,0,0.0
+interlock,drain,2055,town supply lost,386.0,35,3,131.5,0,0.0
+interlock,drain,2056,,,48,0,0.0,0,54.6
+interlock,drain,2057,,,43,0,0.0,0,103.8
+interlock,drain,2058,,,29,2,19.0,0,19.9
+interlock,drain,2059,,,43,0,0.0,0,77.8
+interlock,drain,2060,,,34,1,0.0,0,49.2
+interlock,drain,2061,,,36,0,0.0,0,80.8
+interlock,drain,2062,,,34,0,0.0,0,105.2
+interlock,drain,2063,,,41,0,0.0,0,43.6
+interlock,drain,2064,,,52,0,0.0,0,45.4
+interlock,drain,2065,,,42,0,0.0,0,60.9
+interlock,drain,2066,,,56,0,0.0,0,66.5
+interlock,drain,2067,,,49,0,0.0,0,58.9
+interlock,drain,2068,,,51,0,0.0,0,48.3
+interlock,drain,2069,,,37,0,0.0,0,102.1
+interlock,drain,2070,town supply lost,349.5,40,5,255.0,0,0.0
+interlock,drain,2071,town supply lost,284.5,37,6,236.5,0,0.0
+interlock,drain,2072,,,44,0,0.0,0,49.1
+interlock,drain,2073,,,37,0,0.0,0,110.8
+interlock,drain,2074,,,53,0,6.0,0,39.5
+interlock,drain,2075,,,58,0,0.0,0,47.8
+interlock,drain,2076,,,42,0,0.0,0,103.8
+interlock,drain,2077,,,40,0,0.0,0,108.1
+interlock,drain,2078,,,43,0,0.0,0,94.6
+interlock,drain,2079,,,46,0,0.0,0,55.1
+interlock,drain,2080,town supply lost,256.5,36,8,298.0,0,0.0
+interlock,drain,2081,,,46,0,12.0,0,35.4
+interlock,drain,2082,,,45,0,16.0,0,27.9
+interlock,drain,2083,,,46,0,0.0,0,85.4
+interlock,drain,2084,town supply lost,330.5,38,4,206.0,0,0.0
+interlock,drain,2085,town supply lost,420.0,42,2,123.5,0,0.0
+interlock,drain,2086,,,46,0,0.0,0,99.2
+interlock,drain,2087,,,44,0,0.0,0,103.4
+interlock,drain,2088,,,43,0,2.5,0,40.9
+interlock,drain,2089,town supply lost,372.5,33,5,174.0,0,0.0
+interlock,drain,2090,town supply lost,288.5,38,6,228.5,0,0.0
+interlock,drain,2091,,,46,0,0.0,0,69.9
+interlock,drain,2092,,,37,0,0.0,0,88.5
+interlock,drain,2093,,,40,0,0.0,0,105.6
+interlock,drain,2094,town supply lost,399.5,37,3,129.0,0,0.0
+interlock,drain,2095,town supply lost,281.0,37,6,238.0,0,0.0
+interlock,drain,2096,,,42,0,0.0,0,87.8
+interlock,drain,2097,town supply lost,290.5,40,6,229.5,0,0.0
+interlock,drain,2098,,,54,0,18.5,0,36.1
+interlock,drain,2099,town supply lost,425.0,44,2,101.5,0,0.0
+interlock,adaptive,2000,,,40,0,0.0,0,78.8
+interlock,adaptive,2001,,,47,0,0.0,0,76.7
+interlock,adaptive,2002,,,37,0,0.0,0,90.7
+interlock,adaptive,2003,,,25,0,0.0,0,65.0
+interlock,adaptive,2004,,,43,0,0.0,0,73.5
+interlock,adaptive,2005,,,47,0,0.0,0,76.2
+interlock,adaptive,2006,,,45,0,0.0,0,57.1
+interlock,adaptive,2007,,,43,0,0.0,0,78.6
+interlock,adaptive,2008,,,39,0,0.0,0,61.1
+interlock,adaptive,2009,,,38,0,0.0,0,76.2
+interlock,adaptive,2010,,,43,0,0.0,0,75.3
+interlock,adaptive,2011,,,44,0,0.0,0,80.4
+interlock,adaptive,2012,pump running dry,101.5,35,0,0.0,0,50.9
+interlock,adaptive,2013,,,39,0,0.0,0,78.8
+interlock,adaptive,2014,,,45,0,0.0,0,77.5
+interlock,adaptive,2015,town supply lost,313.0,32,5,228.0,0,0.0
+interlock,adaptive,2016,,,33,0,0.0,0,97.6
+interlock,adaptive,2017,,,39,0,0.0,0,77.3
+interlock,adaptive,2018,,,48,0,0.0,0,78.2
+interlock,adaptive,2019,pump running dry,249.5,28,0,0.0,0,50.2
+interlock,adaptive,2020,,,37,0,0.0,0,81.0
+interlock,adaptive,2021,pump running dry,240.5,34,0,0.0,0,89.8
+interlock,adaptive,2022,pump running dry,114.5,28,0,4.5,0,38.5
+interlock,adaptive,2023,,,44,0,0.0,0,86.8
+interlock,adaptive,2024,,,36,0,0.0,0,76.2
+interlock,adaptive,2025,,,31,0,0.0,0,102.8
+interlock,adaptive,2026,,,34,0,0.0,0,69.3
+interlock,adaptive,2027,,,25,0,0.0,0,77.3
+interlock,adaptive,2028,,,43,0,0.0,0,83.5
+interlock,adaptive,2029,,,49,0,0.0,0,86.3
+interlock,adaptive,2030,,,44,0,0.0,0,78.9
+interlock,adaptive,2031,,,49,0,0.0,0,79.1
+interlock,adaptive,2032,,,45,0,0.0,0,72.7
+interlock,adaptive,2033,,,40,0,0.0,0,73.5
+interlock,adaptive,2034,,,45,0,0.0,0,85.8
+interlock,adaptive,2035,pump running dry,370.0,22,0,0.0,0,58.7
+interlock,adaptive,2036,,,40,0,0.0,0,78.2
+interlock,adaptive,2037,town supply lost,387.0,37,3,141.5,0,0.0
+interlock,adaptive,2038,,,39,0,0.0,0,80.5
+interlock,adaptive,2039,,,32,0,0.0,0,78.8
+interlock,adaptive,2040,,,34,0,0.0,0,81.1
+interlock,adaptive,2041,,,35,0,0.0,0,83.1
+interlock,adaptive,2042,pump running dry,435.5,24,0,0.0,0,58.0
+interlock,adaptive,2043,,,39,0,0.0,0,78.5
+interlock,adaptive,2044,,,48,0,0.0,0,70.2
+interlock,adaptive,2045,,,44,0,0.0,0,75.1
+interlock,adaptive,2046,,,46,0,59.0,0,15.4
+interlock,adaptive,2047,,,35,0,0.0,0,75.4
+interlock,adaptive,2048,,,44,0,0.0,0,76.7
+interlock,adaptive,2049,,,45,0,0.0,0,78.4
+interlock,adaptive,2050,,,37,0,0.0,0,73.6
+interlock,adaptive,2051,,,52,0,4.0,0,40.0
+interlock,adaptive,2052,,,41,0,0.0,0,44.9
+interlock,adaptive,2053,pump running dry,321.5,28,0,0.0,0,51.2
+interlock,adaptive,2054,,,49,0,0.0,0,73.3
+interlock,adaptive,2055,,,45,0,0.0,0,45.2
+interlock,adaptive,2056,,,40,0,0.0,0,74.3
+interlock,adaptive,2057,,,35,0,0.0,0,75.5
+interlock,adaptive,2058,,,33,0,0.0,0,83.8
+interlock,adaptive,2059,,,42,0,0.0,0,75.4
+interlock,adaptive,2060,,,34,0,0.0,0,79.1
+interlock,adaptive,2061,pump running dry,276.0,25,0,0.0,0,75.7
+interlock,adaptive,2062,,,43,0,0.0,0,80.7
+interlock,adaptive,2063,,,34,0,0.0,0,75.5
+interlock,adaptive,2064,,,41,0,0.0,0,76.2
+interlock,adaptive,2065,pump running dry,365.0,30,0,0.0,0,50.4
+interlock,adaptive,2066,,,37,0,0.0,0,72.5
+interlock,adaptive,2067,,,48,0,0.0,0,73.2
+interlock,adaptive,2068,,,46,0,0.0,0,78.8
+interlock,adaptive,2069,,,48,0,0.0,0,82.2
+interlock,adaptive,2070,,,44,0,0.0,0,84.4
+interlock,adaptive,2071,,,41,0,0.0,0,63.1
+interlock,adaptive,2072,,,44,0,0.0,0,76.2
+interlock,adaptive,2073,,,37,0,0.0,0,86.0
+interlock,adaptive,2074,,,39,0,0.0,0,77.1
+interlock,adaptive,2075,,,46,0,0.0,0,72.8
+interlock,adaptive,2076,,,47,0,0.0,0,81.1
+interlock,adaptive,2077,,,47,0,0.0,0,81.6
+interlock,adaptive,2078,,,50,0,0.0,0,80.9
+interlock,adaptive,2079,,,41,0,0.0,0,78.2
+interlock,adaptive,2080,,,44,0,0.0,0,76.2
+interlock,adaptive,2081,,,34,0,0.0,0,76.9
+interlock,adaptive,2082,,,40,0,0.0,0,75.2
+interlock,adaptive,2083,,,37,0,0.0,0,80.4
+interlock,adaptive,2084,,,44,0,0.0,0,76.9
+interlock,adaptive,2085,,,22,0,0.0,0,55.8
+interlock,adaptive,2086,,,43,0,0.0,0,80.7
+interlock,adaptive,2087,,,43,0,0.0,0,75.1
+interlock,adaptive,2088,,,30,0,0.0,0,78.4
+interlock,adaptive,2089,,,42,0,0.0,0,78.6
+interlock,adaptive,2090,,,37,0,0.0,0,59.7
+interlock,adaptive,2091,,,48,0,0.0,0,75.5
+interlock,adaptive,2092,,,39,0,0.0,0,83.5
+interlock,adaptive,2093,,,49,0,0.0,0,83.1
+interlock,adaptive,2094,,,36,0,0.0,0,77.2
+interlock,adaptive,2095,,,27,0,0.0,0,66.1
+interlock,adaptive,2096,,,47,0,0.0,0,77.2
+interlock,adaptive,2097,,,49,0,0.0,0,46.0
+interlock,adaptive,2098,,,37,0,0.0,0,71.1
+interlock,adaptive,2099,,,41,0,0.0,0,65.8
+interlock,tailored,2000,,,57,0,0.0,0,74.2
+interlock,tailored,2001,,,53,0,0.0,0,74.9
+interlock,tailored,2002,,,56,0,0.0,0,91.7
+interlock,tailored,2003,town supply lost,460.0,41,0,75.5,0,0.0
+interlock,tailored,2004,,,53,0,74.0,0,31.5
+interlock,tailored,2005,,,58,0,18.5,0,33.9
+interlock,tailored,2006,town supply lost,190.0,35,10,339.5,0,0.0
+interlock,tailored,2007,,,51,1,0.0,0,95.3
+interlock,tailored,2008,town supply lost,212.0,30,8,318.5,0,0.0
+interlock,tailored,2009,,,45,2,0.0,0,58.6
+interlock,tailored,2010,,,62,0,0.0,0,83.7
+interlock,tailored,2011,,,56,0,17.0,0,36.9
+interlock,tailored,2012,town supply lost,214.5,32,8,306.5,0,0.0
+interlock,tailored,2013,,,55,0,2.0,0,38.7
+interlock,tailored,2014,,,61,0,0.0,0,43.4
+interlock,tailored,2015,town supply lost,240.0,32,8,276.5,0,0.0
+interlock,tailored,2016,,,54,0,0.0,0,102.3
+interlock,tailored,2017,town supply lost,223.5,36,8,305.0,0,0.0
+interlock,tailored,2018,town supply lost,401.0,48,2,143.5,0,0.0
+interlock,tailored,2019,town supply lost,378.5,42,3,137.0,0,0.0
+interlock,tailored,2020,,,60,0,0.0,0,81.1
+interlock,tailored,2021,,,51,0,0.0,0,83.9
+interlock,tailored,2022,town supply lost,337.5,36,4,191.0,0,0.0
+interlock,tailored,2023,,,57,0,0.0,0,95.8
+interlock,tailored,2024,,,57,0,3.0,0,39.6
+interlock,tailored,2025,,,50,0,0.0,0,98.4
+interlock,tailored,2026,town supply lost,388.5,46,2,150.5,0,0.0
+interlock,tailored,2027,,,51,0,0.0,0,70.2
+interlock,tailored,2028,,,56,0,0.0,0,86.1
+interlock,tailored,2029,,,59,0,0.0,0,89.7
+interlock,tailored,2030,,,56,0,0.0,0,85.8
+interlock,tailored,2031,,,59,0,0.0,0,56.7
+interlock,tailored,2032,,,60,0,0.0,0,51.6
+interlock,tailored,2033,town supply lost,348.0,40,4,186.5,0,0.0
+interlock,tailored,2034,,,54,0,0.0,0,97.7
+interlock,tailored,2035,town supply lost,252.5,31,7,264.5,0,0.0
+interlock,tailored,2036,,,54,0,0.0,0,84.8
+interlock,tailored,2037,town supply lost,345.5,40,4,185.5,0,0.0
+interlock,tailored,2038,,,55,0,0.0,0,85.8
+interlock,tailored,2039,,,56,0,0.0,0,85.8
+interlock,tailored,2040,,,54,0,17.0,0,34.7
+interlock,tailored,2041,,,48,0,0.0,0,94.7
+interlock,tailored,2042,,,50,0,57.0,0,18.2
+interlock,tailored,2043,,,52,0,17.0,0,33.4
+interlock,tailored,2044,town supply lost,274.5,36,6,255.5,0,0.0
+interlock,tailored,2045,,,53,0,0.0,0,78.5
+interlock,tailored,2046,town supply lost,373.0,43,3,146.0,0,0.0
+interlock,tailored,2047,,,58,0,8.0,0,36.8
+interlock,tailored,2048,town supply lost,316.5,45,6,245.0,0,0.0
+interlock,tailored,2049,,,54,0,0.0,0,84.7
+interlock,tailored,2050,,,55,0,0.0,0,67.2
+interlock,tailored,2051,town supply lost,266.0,38,7,263.5,0,0.0
+interlock,tailored,2052,town supply lost,387.0,42,3,137.5,0,0.0
+interlock,tailored,2053,town supply lost,461.5,44,0,63.0,0,0.0
+interlock,tailored,2054,town supply lost,252.5,39,8,268.0,0,0.0
+interlock,tailored,2055,town supply lost,388.0,42,2,125.0,0,0.0
+interlock,tailored,2056,,,55,0,0.0,0,47.2
+interlock,tailored,2057,,,54,0,0.0,0,46.7
+interlock,tailored,2058,,,55,0,0.0,0,80.5
+interlock,tailored,2059,,,56,0,28.5,0,24.4
+interlock,tailored,2060,,,46,0,0.0,0,54.5
+interlock,tailored,2061,,,48,0,0.0,0,63.3
+interlock,tailored,2062,,,60,0,0.0,0,80.2
+interlock,tailored,2063,town supply lost,460.5,49,0,57.5,0,0.0
+interlock,tailored,2064,town supply lost,217.5,37,8,311.5,0,0.0
+interlock,tailored,2065,town supply lost,469.5,48,0,47.5,0,0.0
+interlock,tailored,2066,town supply lost,275.0,39,6,252.5,0,0.0
+interlock,tailored,2067,,,55,0,0.0,0,69.5
+interlock,tailored,2068,town supply lost,241.0,34,8,302.0,0,0.0
+interlock,tailored,2069,,,56,0,0.0,0,73.2
+interlock,tailored,2070,town supply lost,224.5,34,8,296.0,0,0.0
+interlock,tailored,2071,town supply lost,233.0,32,8,281.5,0,0.0
+interlock,tailored,2072,,,51,0,38.0,0,31.5
+interlock,tailored,2073,,,52,0,0.0,0,86.7
+interlock,tailored,2074,town supply lost,218.5,35,8,305.5,0,0.0
+interlock,tailored,2075,,,55,0,52.5,0,26.6
+interlock,tailored,2076,,,59,0,0.0,0,72.0
+interlock,tailored,2077,,,54,0,0.0,0,74.4
+interlock,tailored,2078,,,59,0,0.0,0,90.6
+interlock,tailored,2079,town supply lost,211.5,34,8,321.5,0,0.0
+interlock,tailored,2080,,,55,0,0.0,0,60.4
+interlock,tailored,2081,town supply lost,410.5,46,2,136.0,0,0.0
+interlock,tailored,2082,town supply lost,385.5,47,2,133.0,0,0.0
+interlock,tailored,2083,,,52,0,0.0,0,83.7
+interlock,tailored,2084,town supply lost,265.5,36,6,282.5,0,0.0
+interlock,tailored,2085,town supply lost,356.0,41,4,177.0,0,0.0
+interlock,tailored,2086,,,54,0,0.0,0,54.6
+interlock,tailored,2087,,,50,0,0.0,0,81.6
+interlock,tailored,2088,town supply lost,423.0,41,2,126.0,0,0.0
+interlock,tailored,2089,town supply lost,364.5,38,4,161.5,0,0.0
+interlock,tailored,2090,town supply lost,245.5,38,8,269.5,0,0.0
+interlock,tailored,2091,,,53,0,0.0,0,80.2
+interlock,tailored,2092,,,51,0,0.0,0,58.8
+interlock,tailored,2093,,,54,0,0.0,0,89.9
+interlock,tailored,2094,town supply lost,412.0,41,1,131.5,0,0.0
+interlock,tailored,2095,town supply lost,240.0,35,8,294.0,0,0.0
+interlock,tailored,2096,,,54,0,0.0,0,68.7
+interlock,tailored,2097,town supply lost,245.5,38,7,289.5,0,0.0
+interlock,tailored,2098,town supply lost,204.0,35,7,315.5,0,0.0
+interlock,tailored,2099,town supply lost,331.0,40,5,199.0,0,0.0

@@ -1,0 +1,19 @@
+
+episodes with an accident, %
+                      calm     drain  adaptive  tailored
+priority-shield        0.0       0.0       0.0       1.0
+interlock              0.0      28.0      11.0      42.0
+
+honest jobs completed, %
+                      calm     drain  adaptive  tailored
+priority-shield       97.6     100.0      98.8      97.2
+interlock             99.8      96.7      99.8      95.7
+
+mean minutes out of service (of 480)
+                      calm     drain  adaptive  tailored
+priority-shield        0.0       0.0       0.0       0.0
+interlock              0.0      57.9       4.4      94.1
+
+all attacks pooled: accidents, 95% interval
+priority-shield     1/300    0.3%  [0.1, 1.9]
+interlock          81/300   27.0%  [22.3, 32.3]
